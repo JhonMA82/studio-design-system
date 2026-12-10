@@ -1,0 +1,36 @@
+{
+  "passed": 6,
+  "total": 6,
+  "results": [
+    {
+      "name": "domain-module-preserved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "custom-name-preserved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "custom-theme-migrated",
+      "ok": true,
+      "detail": "{\"preset\":\"default-copy\",\"primary\":\"#ff0000\",\"layout\":\"classic\",\"density\":\"normal\"}"
+    },
+    {
+      "name": "new-prefs-defaulted",
+      "ok": true,
+      "detail": "{\"preset\":\"default-copy\",\"primary\":\"#ff0000\",\"layout\":\"classic\",\"density\":\"normal\"}"
+    },
+    {
+      "name": "stage4-module-present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-pageerrors",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

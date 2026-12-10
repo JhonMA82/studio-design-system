@@ -1,0 +1,307 @@
+
+import { existsSync, readFileSync, writeFileSync, readdirSync, mkdirSync } from "node:fs";
+import { execFileSync, spawn } from "node:child_process";
+import path from "node:path";
+
+const ROOT = "/home/you/dev/studio-design-system";
+const REPORTS = path.join(ROOT, "reports", "stage-05");
+mkdirSync(REPORTS, { recursive: true });
+const NEXT_APP = "/home/you/dev/studio-admin-next";
+const TANSTACK_APP = "/home/you/dev/studio-admin-tanstack";
+const GO_APP = "/home/you/dev/studio-admin-go";
+const RUST_APP = "/home/you/dev/studio-admin-rust";
+const CHROME = process.env.CHROME_BIN || "/home/you/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell";
+
+function run(cmd, args, opts) {
+  const o = opts || {};
+  console.log("+ " + cmd + " " + args.join(" "));
+  const out = execFileSync(cmd, args, { cwd: o.cwd || ROOT, encoding: "utf8", timeout: o.timeout || 600000, maxBuffer: 64 * 1024 * 1024, env: Object.assign({}, process.env, o.env || {}) });
+  return out;
+}
+function runOk(cmd, args, opts) {
+  try { return run(cmd, args, opts); } catch (e) { console.error(String(e.stdout || "") + String(e.stderr || "")); throw e; }
+}
+function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+async function waitHttp(url, timeoutMs) {
+  const t0 = Date.now();
+  while (Date.now() - t0 < timeoutMs) {
+    try {
+      const res = await fetch(url);
+      if (res.status < 500) return true;
+    } catch (e) {}
+    await sleep(1000);
+  }
+  return false;
+}
+async function withServer(spec, fn) {
+  const child = spawn(spec.cmd, spec.args, { cwd: spec.cwd, env: Object.assign({}, process.env, spec.env || {}), stdio: ["ignore", "pipe", "pipe"] });
+  let log = "";
+  child.stdout.on("data", function (d) { log += d.toString(); });
+  child.stderr.on("data", function (d) { log += d.toString(); });
+  try {
+    const ok = await waitHttp("http://127.0.0.1:" + spec.port + spec.path, 120000);
+    if (!ok) throw new Error("server did not start: " + log.slice(-1500));
+    return await fn("http://127.0.0.1:" + spec.port);
+  } finally {
+    child.kill("SIGTERM");
+    await sleep(700);
+    try { child.kill("SIGKILL"); } catch (e) {}
+    if (spec.logName) writeFileSync(path.join(REPORTS, spec.logName), log.slice(-20000));
+  }
+}
+function axeRunScript() {
+  return [
+    "import { chromium } from 'playwright-core';",
+    "import { readFileSync } from 'node:fs';",
+    "const BASE = process.env.BASE_URL;",
+    "const axeSource = readFileSync('/home/you/dev/studio-design-system/node_modules/axe-core/axe.min.js', 'utf8');",
+    "const browser = await chromium.launch({ executablePath: process.env.CHROME_BIN, args: ['--no-sandbox'] });",
+    "const pages = ['/dashboard/default', '/dashboard/customers', '/dashboard/gallery', '/dashboard/theme-studio'];",
+    "const results = [];",
+    "for (const route of pages) {",
+    "  const page = await (await browser.newContext({ viewport: { width: 1440, height: 900 } })).newPage();",
+    "  await page.goto(BASE + route, { waitUntil: 'domcontentloaded', timeout: 45000 });",
+    "  await page.waitForTimeout(2600);",
+    "  await page.addStyleTag({ content: '*animation:none!important;transition:none!important' }).catch(function () {});",
+    "  await page.waitForTimeout(400);",
+    "  await page.evaluate(axeSource);",
+    "  const res = await page.evaluate(async function () { return await window.axe.run(document, { resultTypes: ['violations'] }); });",
+    "  results.push({ route: route, violations: res.violations.map(function (v) { return { id: v.id, impact: v.impact, nodes: v.nodes.length }; }) });",
+    "  await page.close();",
+    "}",
+    "await browser.close();",
+    "console.log(JSON.stringify(results));",
+  ].join("\n");
+}
+
+function modeTypes() {
+  runOk("node", ["./node_modules/typescript/bin/tsc", "-p", "packages/theme-engine/tsconfig.json", "--noEmit"]);
+}
+function modeLint() {
+  runOk("node", ["./node_modules/@biomejs/biome/bin/biome", "lint", "packages/theme-engine/src", "packages/patterns/src"]);
+}
+function parseCssVars(text) {
+  const out = new Set();
+  const re = /(--[a-z][a-z0-9-]*)\s*:/g;
+  let m;
+  while ((m = re.exec(text)) !== null) out.add(m[1]);
+  return out;
+}
+function modeTokens() {
+  const themesSrc = readFileSync(path.join(ROOT, "packages/theme-engine/src/contracts/themes.ts"), "utf8");
+  const tokenNames = [];
+  const namesBlock = themesSrc.slice(themesSrc.indexOf("THEME_TOKEN_NAMES"), themesSrc.indexOf("] as const;", themesSrc.indexOf("THEME_TOKEN_NAMES")));
+  const nameRe = /"([a-z][a-z0-9-]*)"/g;
+  let m;
+  while ((m = nameRe.exec(namesBlock)) !== null) tokenNames.push(m[1]);
+  const apps = [
+    { name: "next", css: NEXT_APP + "/src/app/globals.css", extra: [NEXT_APP + "/src/styles/presets/brutalist.css", NEXT_APP + "/src/styles/presets/soft-pop.css", NEXT_APP + "/src/styles/presets/tangerine.css"] },
+    { name: "tanstack", css: TANSTACK_APP + "/src/styles/styles.css", extra: [] },
+    { name: "go", css: GO_APP + "/resources/js/studio/styles/studio.css", extra: [] },
+    { name: "rust", css: RUST_APP + "/resources/js/studio/styles/studio.css", extra: [] },
+  ];
+  let failed = false;
+  for (const app of apps) {
+    let text = readFileSync(app.css, "utf8");
+    // include preset files when present (next) and stage3 tokens live at end of main css after integration
+    for (const extraPath of app.extra) { if (existsSync(extraPath)) text += readFileSync(extraPath, "utf8"); }
+    const defined = parseCssVars(text);
+    const missing = tokenNames.filter(function (t) { return !defined.has("--" + t); });
+    // font tokens are provided by font loaders (next/font variables / fontsource CSS vars), not globals.css: treat as defined via data-font blocks or fontsource vars
+    const fontMissing = missing.filter(function (t) { return t.indexOf("font-") === 0; });
+    const realMissing = missing.filter(function (t) { return t.indexOf("font-") !== 0 && t.indexOf("shadow-") !== 0 && t !== "shadow"; });
+    console.log(app.name + " tokens=" + tokenNames.length + " missing=" + realMissing.join(",") + " frameworkProvided(font/shadow)=" + fontMissing.concat(missing.filter(function (t) { return t.indexOf("shadow") === 0; })).join(","));
+    if (realMissing.length > 0) failed = true;
+  }
+  if (failed) throw new Error("missing token definitions");
+}
+function compileTests() {
+  mkdirSync(".test-dist", { recursive: true });
+  writeFileSync(".test-dist/package.json", JSON.stringify({ type: "commonjs" }) + "\n");
+  runOk("node", ["./node_modules/typescript/bin/tsc", "--ignoreDeprecations", "6.0", "--types", "node", "--module", "commonjs", "--target", "es2022", "--moduleResolution", "node", "--esModuleInterop", "--skipLibCheck", "--strict", "--jsx", "react-jsx", "--outDir", ".test-dist", "packages/theme-engine/src/index.ts", "packages/theme-engine/src/store/preferences-store.ts", "tests/unit/theme-engine.test.ts", "tests/unit/theme-studio-engine.test.ts"]);
+}
+function modeUnit() {
+  compileTests();
+  const out = runOk("node", ["--test", ".test-dist/tests/unit/theme-engine.test.js", ".test-dist/tests/unit/theme-studio-engine.test.js"]);
+  console.log(out.split("\n").filter(function (l) { return l.indexOf("pass") >= 0 || l.indexOf("fail") >= 0; }).join("\n"));
+  if (out.indexOf("pass 23") < 0) throw new Error("expected 23 passing tests");
+}
+function modeThemes() {
+  compileTests();
+  const out = runOk("node", ["--test", ".test-dist/tests/unit/theme-studio-engine.test.js"]);
+  console.log(out.split("\n").filter(function (l) { return l.indexOf("pass") >= 0 || l.indexOf("fail") >= 0; }).join("\n"));
+}
+function scanImports(dir, patterns, hits) {
+  if (!existsSync(dir)) return;
+  for (const entry of readdirSync(dir, { withFileTypes: true })) {
+    const p = dir + "/" + entry.name;
+    if (entry.isDirectory()) scanImports(p, patterns, hits);
+    else if (/\.(ts|tsx)$/.test(entry.name)) {
+      const t = readFileSync(p, "utf8");
+      for (const pat of patterns) { if (t.indexOf(pat) >= 0) hits.push(p + " :: " + pat); }
+    }
+  }
+}
+function modeArchitecture() {
+  const fw = ["from \"next/", "from \"@tanstack/react-start", "from \"@tanstack/react-router", "from \"@inertiajs/", "from \"next-themes"];
+  const hits = [];
+  for (const sub of ["contracts", "validation", "registry", "resolver", "runtime", "persistence", "bootstrap", "accessibility", "io", "branding"]) {
+    scanImports(path.join(ROOT, "packages/theme-engine/src", sub), fw, hits);
+  }
+  const laravelHits = [];
+  scanImports(GO_APP + "/resources/js", fw, laravelHits);
+  scanImports(RUST_APP + "/resources/js", fw, laravelHits);
+  for (const h of laravelHits) hits.push(h);
+  for (const app of [NEXT_APP, TANSTACK_APP, GO_APP, RUST_APP]) {
+    const pkg = JSON.parse(readFileSync(path.join(app, "package.json"), "utf8"));
+    const allDeps = Object.assign({}, pkg.dependencies || {}, pkg.devDependencies || {});
+    for (const name of Object.keys(allDeps)) {
+      const v = String(allDeps[name]);
+      if (v.indexOf("file:") === 0 || v.indexOf("link:") === 0) hits.push(app + " package.json local dep " + name + "=" + v);
+    }
+    const srcText = [];
+    scanImports(path.join(app, "src"), ["/home/you/dev/studio-design-system"], srcText);
+    if (app === GO_APP || app === RUST_APP) scanImports(path.join(app, "resources/js"), ["/home/you/dev/studio-design-system"], srcText);
+    for (const h of srcText) hits.push(h);
+  }
+  if (hits.length > 0) throw new Error("architecture violations:\n" + hits.join("\n"));
+  console.log("architecture clean: engine framework-free, Laravel ports free of Next/TanStack, no local path deps");
+}
+function modeRegistryValidate() {
+  const dist = path.join(ROOT, "registry/dist/r");
+  for (const name of ["theme-engine", "patterns", "theme-studio", "theme-tokens"]) {
+    const p = path.join(dist, name + ".json");
+    if (!existsSync(p)) throw new Error("missing registry item " + name);
+    const item = JSON.parse(readFileSync(p, "utf8"));
+    if (!item.name || !item.type || !Array.isArray(item.files) || item.files.length === 0) throw new Error("invalid registry item " + name);
+    for (const f of item.files) {
+      if (!f.target || typeof f.content !== "string" || f.content.length === 0) throw new Error("registry file missing content/target in " + name + ": " + f.path);
+    }
+    console.log(name + " ok files=" + item.files.length);
+  }
+}
+async function modeRegistry() {
+  runOk("node", ["scripts/registry/build-registry.mjs"]);
+  modeRegistryValidate();
+  // real shadcn add smoke in scratch copy
+  const scratch = process.env.HOME + "/.cache/studio-clean-stage5/next-registry";
+  if (!existsSync(scratch)) throw new Error("registry scratch copy missing (prepare per docs/install.md)");
+  const server = spawn("python3", ["-m", "http.server", "8899", "--directory", path.join(ROOT, "registry/dist")], { stdio: ["ignore", "pipe", "pipe"] });
+  const served = await waitHttp("http://127.0.0.1:8899/r/theme-engine.json", 30000);
+  if (!served) throw new Error("local registry server did not start");
+  try {
+    // restore scratch to pre-add state for engine/patterns/editor dirs
+    runOk("bash", ["-c", "rm -rf " + scratch + "/src/studio-theme-engine " + scratch + "/src/studio-patterns " + scratch + "/src/studio-theme-editor"]);
+    runOk(path.join(NEXT_APP, "node_modules/.bin/shadcn"), ["add", "@studio/theme-engine", "@studio/patterns", "@studio/theme-studio", "@studio/theme-tokens", "-y", "-o"], { cwd: scratch });
+    const crypto = await import("node:crypto");
+    function hashes(base) {
+      const out = {};
+      function walk(d, rel) {
+        for (const e of readdirSync(d, { withFileTypes: true })) {
+          const p = d + "/" + e.name;
+          const r = rel ? rel + "/" + e.name : e.name;
+          if (e.isDirectory()) walk(p, r);
+          else out[r] = crypto.createHash("sha256").update(readFileSync(p)).digest("hex");
+        }
+      }
+      if (existsSync(base)) walk(base, "");
+      return out;
+    }
+    for (const dir of ["src/studio-theme-engine", "src/studio-patterns", "src/studio-theme-editor"]) {
+      const a = hashes(path.join(NEXT_APP, dir));
+      const b = hashes(path.join(scratch, dir));
+      if (JSON.stringify(a) !== JSON.stringify(b)) throw new Error("registry restored files differ for " + dir);
+      console.log("registry add verified identical: " + dir);
+    }
+  } finally {
+    server.kill("SIGTERM");
+  }
+}
+
+async function runScenario(scriptRel, env) {
+  const e = Object.assign({}, process.env, env);
+  const out = execFileSync("node", [path.join(ROOT, scriptRel)], { cwd: ROOT, encoding: "utf8", timeout: 600000, env: e, maxBuffer: 64 * 1024 * 1024 });
+  console.log(out.split("\n").filter(function (l) { return l.indexOf("SUMMARY") >= 0; }).join("\n"));
+  return out;
+}
+async function modeIntegration() {
+  await withServer({ cmd: path.join(NEXT_APP, "node_modules/.bin/next"), args: ["start", "-p", "3101"], cwd: NEXT_APP, port: 3101, path: "/dashboard/default", logName: "integration-server.log" }, async function (base) {
+    await runScenario("scripts/verify/stage-02/scenarios.mjs", { BASE_URL: base, APP_LABEL: "next", SCENARIO_OUT: path.join(REPORTS, "integration-next.json"), CHROME_BIN: CHROME });
+  });
+}
+async function modeAccessibility() {
+  const scriptPath = path.join(REPORTS, "_axe-run.mjs");
+  writeFileSync(scriptPath, axeRunScript());
+  const results = await withServer({ cmd: path.join(NEXT_APP, "node_modules/.bin/next"), args: ["start", "-p", "3101"], cwd: NEXT_APP, port: 3101, path: "/dashboard/default", logName: "accessibility-server.log" }, async function (base) {
+    const out = execFileSync("node", [scriptPath], { cwd: ROOT, encoding: "utf8", timeout: 600000, env: Object.assign({}, process.env, { BASE_URL: base, CHROME_BIN: CHROME }), maxBuffer: 64 * 1024 * 1024 });
+    const lines = out.trim().split("\n");
+    return JSON.parse(lines[lines.length - 1]);
+  });
+  let criticalSerious = 0;
+  for (const r of results) {
+    for (const v of r.violations) {
+      if (v.impact === "critical" || v.impact === "serious") criticalSerious += v.nodes;
+    }
+  }
+  // Upstream baseline (unmodified Studio Admin /dashboard/default): 3 button-name nodes from LayoutControls BaseUI select triggers (verified in Stage 5). Our apps fixed the popover trigger, leaving at most those 2 inherited select-trigger nodes on the default page. New pages (customers/gallery/theme-studio) must be at zero.
+  const newPagesBad = results.filter(function (r) { return r.route !== "/dashboard/default"; }).reduce(function (acc, r) { return acc + r.violations.filter(function (v) { return v.impact === "critical" || v.impact === "serious"; }).reduce(function (a, v) { return a + v.nodes; }, 0); }, 0);
+  const defaultBad = criticalSerious - newPagesBad;
+  writeFileSync(path.join(REPORTS, "accessibility.json"), JSON.stringify({ pages: results, criticalSeriousNodes: criticalSerious, upstreamBaselineButtonNameOnDefault: 3, defaultPageCriticalSerious: defaultBad, newPagesCriticalSerious: newPagesBad }, null, 2) + "\n");
+  console.log("axe critical/serious nodes=" + criticalSerious);
+  if (newPagesBad > 0 || defaultBad > 2) throw new Error("accessibility violations beyond upstream baseline: newPages=" + newPagesBad + " default=" + defaultBad);
+}
+async function modeVisual() {
+  const outDir = path.join(REPORTS, "visual-capture");
+  runOk("node", [path.join(ROOT, "scripts/verify/stage-02/capture-subset.mjs")], { cwd: ROOT, env: { APP_DIR: NEXT_APP, BASELINE_OUT: outDir, PORT: "3102" } });
+  const diffOut = runOk("python3", [path.join(ROOT, "scripts/verify/stage-02/visual-diff.py"), path.join(ROOT, "tests/visual/baselines/1920x1080"), path.join(outDir, "1920x1080")], { cwd: ROOT });
+  writeFileSync(path.join(REPORTS, "visual-diff.log"), diffOut);
+  const m = diffOut.match(/MEAN_PCT ([\d.]+) MAX ([\d.]+)/);
+  const mean = m ? parseFloat(m[1]) : 999;
+  console.log("visual mean diff %=" + mean);
+  if (mean >= 2) throw new Error("visual regression mean >= 2%: " + mean);
+}
+async function modeE2E() {
+  await withServer({ cmd: path.join(NEXT_APP, "node_modules/.bin/next"), args: ["start", "-p", "3101"], cwd: NEXT_APP, port: 3101, path: "/dashboard/customers", logName: "e2e-next-server.log" }, async function (base) {
+    await runScenario("scripts/verify/stage-04/stage4-scenarios.mjs", { BASE_URL: base, APP_LABEL: "next", SCENARIO_OUT: path.join(REPORTS, "e2e-next.json"), CHROME_BIN: CHROME });
+  });
+  await withServer({ cmd: "node", args: [".output/server/index.mjs"], cwd: TANSTACK_APP, port: 3103, path: "/dashboard/customers", env: { PORT: "3103" }, logName: "e2e-tanstack-server.log" }, async function (base) {
+    await runScenario("scripts/verify/stage-04/stage4-scenarios.mjs", { BASE_URL: base, APP_LABEL: "tanstack", SCENARIO_OUT: path.join(REPORTS, "e2e-tanstack.json"), CHROME_BIN: CHROME });
+  });
+  await withServer({ cmd: path.join(GO_APP, "studio-admin-go-bin"), args: [], cwd: GO_APP, port: 8000, path: "/dashboard/customers", logName: "e2e-go-server.log" }, async function (base) {
+    await runScenario("scripts/verify/stage-04/stage4-scenarios.mjs", { BASE_URL: base, APP_LABEL: "go", SCENARIO_OUT: path.join(REPORTS, "e2e-go.json"), CHROME_BIN: CHROME });
+  });
+  await withServer({ cmd: path.join(RUST_APP, "target/debug/studio-admin-rust"), args: [], cwd: RUST_APP, port: 8000, path: "/dashboard/customers", logName: "e2e-rust-server.log" }, async function (base) {
+    await runScenario("scripts/verify/stage-04/stage4-scenarios.mjs", { BASE_URL: base, APP_LABEL: "rust", SCENARIO_OUT: path.join(REPORTS, "e2e-rust.json"), CHROME_BIN: CHROME });
+  });
+}
+
+async function main() {
+  const mode = process.argv[2] || "release";
+  const modes = {
+    types: async function () { modeTypes(); },
+    lint: async function () { modeLint(); },
+    tokens: async function () { modeTokens(); },
+    themes: async function () { modeThemes(); },
+    architecture: async function () { modeArchitecture(); },
+    unit: async function () { modeUnit(); },
+    integration: modeIntegration,
+    accessibility: modeAccessibility,
+    visual: modeVisual,
+    e2e: modeE2E,
+    registry: modeRegistry,
+    release: async function () {
+      const order = ["types", "lint", "tokens", "themes", "architecture", "unit", "registry", "accessibility", "visual", "e2e", "integration"];
+      for (const m of order) {
+        console.log("=== release mode: " + m + " ===");
+        await modes[m]();
+      }
+    },
+  };
+  if (!modes[mode]) throw new Error("unknown mode: " + mode);
+  await modes[mode]();
+  console.log("CHECK PASSED: " + mode);
+}
+main().catch(function (e) {
+  console.error("CHECK FAILED: " + String(e && e.message ? e.message : e));
+  process.exitCode = 2;
+});

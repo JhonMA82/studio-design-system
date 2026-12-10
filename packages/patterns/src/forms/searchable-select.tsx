@@ -32,6 +32,7 @@ export function SearchableSelect(props: SearchableSelectProps) {
         aria-expanded={open}
         aria-haspopup="listbox"
         disabled={props.disabled}
+        aria-label={props.placeholder || (selected ? selected.label : "Select")}
         data-testid={props.testId || "searchable-select"}
         className="border-input bg-transparent hover:bg-accent flex h-8 w-full items-center justify-between gap-2 rounded-lg border px-2.5 text-sm disabled:opacity-50"
         onClick={function () { setOpen(!open); }}
@@ -44,13 +45,16 @@ export function SearchableSelect(props: SearchableSelectProps) {
           <div className="border-b p-2">
             <Input autoFocus value={query} placeholder={props.searchPlaceholder || "Search..."} onChange={function (e) { setQuery(e.target.value); }} onKeyDown={function (e) { if (e.key === "Escape") setOpen(false); }} />
           </div>
+          {/* biome-ignore lint/a11y/noNoninteractiveElementToInteractiveRole: options are native buttons inside, keyboard focus stays on real controls */}
           <ul role="listbox" className="max-h-52 overflow-y-auto p-1">
             {filtered.map(function (option) {
               const active = option.value === props.value;
               return (
-                <li key={option.value} role="option" aria-selected={active}>
+                <li key={option.value}>
                   <button
                     type="button"
+                    role="option"
+                    aria-selected={active}
                     className="hover:bg-accent flex w-full items-center gap-2 rounded-md px-2 py-1.5 text-left text-sm"
                     onMouseDown={function (e) { e.preventDefault(); props.onChange(option.value); setOpen(false); setQuery(""); }}
                   >

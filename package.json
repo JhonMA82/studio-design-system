@@ -1,0 +1,34 @@
+{
+  "name": "studio-design-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One design system. Multiple stacks.",
+  "scripts": {
+    "verify:types": "node scripts/verify/stage-05/checks.mjs types",
+    "verify:lint": "node scripts/verify/stage-05/checks.mjs lint",
+    "verify:tokens": "node scripts/verify/stage-05/checks.mjs tokens",
+    "verify:themes": "node scripts/verify/stage-05/checks.mjs themes",
+    "verify:architecture": "node scripts/verify/stage-05/checks.mjs architecture",
+    "test:unit": "node scripts/verify/stage-05/checks.mjs unit",
+    "test:integration": "node scripts/verify/stage-05/checks.mjs integration",
+    "test:accessibility": "node scripts/verify/stage-05/checks.mjs accessibility",
+    "test:visual": "node scripts/verify/stage-05/checks.mjs visual",
+    "test:e2e": "node scripts/verify/stage-05/checks.mjs e2e",
+    "verify:registry": "node scripts/verify/stage-05/checks.mjs registry",
+    "verify:release": "node scripts/verify/stage-05/checks.mjs release"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.0.0",
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.3.0",
+    "axe-core": "^4.10.0",
+    "playwright-core": "1.65.2",
+    "react": "^19.3.1",
+    "typescript": "^6.0.3",
+    "zustand": "^5.1.0"
+  },
+  "engines": {
+    "node": "^22.18.0 || ^24.11.0 || >=26.0.0"
+  }
+}

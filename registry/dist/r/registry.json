@@ -1,0 +1,400 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "studio",
+  "homepage": "https://localhost/studio-design-system",
+  "items": [
+    {
+      "name": "theme-engine",
+      "type": "registry:lib",
+      "title": "Studio Theme Engine",
+      "description": "Portable theme engine: contracts, resolver, runtime, persistence adapters, bootstrap and React bindings (framework-agnostic core).",
+      "dependencies": [
+        "zustand"
+      ],
+      "files": [
+        {
+          "path": "../packages/theme-engine/src/accessibility/contrast.ts",
+          "target": "src/studio-theme-engine/accessibility/contrast.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/bootstrap/boot-script.ts",
+          "target": "src/studio-theme-engine/bootstrap/boot-script.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/branding/branding.ts",
+          "target": "src/studio-theme-engine/branding/branding.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/contracts/fonts.ts",
+          "target": "src/studio-theme-engine/contracts/fonts.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/contracts/layout.ts",
+          "target": "src/studio-theme-engine/contracts/layout.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/contracts/preferences.ts",
+          "target": "src/studio-theme-engine/contracts/preferences.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/contracts/themes.ts",
+          "target": "src/studio-theme-engine/contracts/themes.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/index.ts",
+          "target": "src/studio-theme-engine/index.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/io/theme-io.ts",
+          "target": "src/studio-theme-engine/io/theme-io.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/persistence/adapters.ts",
+          "target": "src/studio-theme-engine/persistence/adapters.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/persistence/custom-themes.ts",
+          "target": "src/studio-theme-engine/persistence/custom-themes.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/persistence/persist.ts",
+          "target": "src/studio-theme-engine/persistence/persist.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/react/branding.ts",
+          "target": "src/studio-theme-engine/react/branding.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/react/provider.tsx",
+          "target": "src/studio-theme-engine/react/provider.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/registry/theme-registry.ts",
+          "target": "src/studio-theme-engine/registry/theme-registry.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/resolver/resolve.ts",
+          "target": "src/studio-theme-engine/resolver/resolve.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/runtime/apply.ts",
+          "target": "src/studio-theme-engine/runtime/apply.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/store/preferences-store.ts",
+          "target": "src/studio-theme-engine/store/preferences-store.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/validation/theme-definition.ts",
+          "target": "src/studio-theme-engine/validation/theme-definition.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/validation/validate.ts",
+          "target": "src/studio-theme-engine/validation/validate.ts",
+          "type": "registry:file"
+        }
+      ]
+    },
+    {
+      "name": "patterns",
+      "type": "registry:lib",
+      "title": "Studio Patterns",
+      "description": "Composite patterns: AppShell, DataTable, forms, dashboards, states and communication components built on shadcn/ui primitives.",
+      "dependencies": [
+        "@tanstack/react-table"
+      ],
+      "files": [
+        {
+          "path": "../packages/patterns/src/communication/inline-alert.tsx",
+          "target": "src/studio-patterns/communication/inline-alert.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/communication/notification-center.tsx",
+          "target": "src/studio-patterns/communication/notification-center.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/communication/toast.ts",
+          "target": "src/studio-patterns/communication/toast.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/dashboards/activity-feed.tsx",
+          "target": "src/studio-patterns/dashboards/activity-feed.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/dashboards/chart-container.tsx",
+          "target": "src/studio-patterns/dashboards/chart-container.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/dashboards/dashboard-grid.tsx",
+          "target": "src/studio-patterns/dashboards/dashboard-grid.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/dashboards/date-period-selector.tsx",
+          "target": "src/studio-patterns/dashboards/date-period-selector.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/dashboards/metric-card.tsx",
+          "target": "src/studio-patterns/dashboards/metric-card.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/dashboards/stat-card.tsx",
+          "target": "src/studio-patterns/dashboards/stat-card.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/data/bulk-actions.tsx",
+          "target": "src/studio-patterns/data/bulk-actions.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/data/column-visibility.tsx",
+          "target": "src/studio-patterns/data/column-visibility.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/data/data-export-action.tsx",
+          "target": "src/studio-patterns/data/data-export-action.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/data/data-table.tsx",
+          "target": "src/studio-patterns/data/data-table.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/data/filter-bar.tsx",
+          "target": "src/studio-patterns/data/filter-bar.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/data/pagination.tsx",
+          "target": "src/studio-patterns/data/pagination.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/data/search-input.tsx",
+          "target": "src/studio-patterns/data/search-input.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/data/table-features.ts",
+          "target": "src/studio-patterns/data/table-features.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/forms/date-picker.tsx",
+          "target": "src/studio-patterns/forms/date-picker.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/forms/date-range-picker.tsx",
+          "target": "src/studio-patterns/forms/date-range-picker.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/forms/file-uploader.tsx",
+          "target": "src/studio-patterns/forms/file-uploader.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/forms/form-field.tsx",
+          "target": "src/studio-patterns/forms/form-field.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/forms/form-section.tsx",
+          "target": "src/studio-patterns/forms/form-section.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/forms/multi-select.tsx",
+          "target": "src/studio-patterns/forms/multi-select.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/forms/resource-form.tsx",
+          "target": "src/studio-patterns/forms/resource-form.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/forms/searchable-select.tsx",
+          "target": "src/studio-patterns/forms/searchable-select.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/index.ts",
+          "target": "src/studio-patterns/index.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/states/confirm-dialog.tsx",
+          "target": "src/studio-patterns/states/confirm-dialog.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/states/empty-state.tsx",
+          "target": "src/studio-patterns/states/empty-state.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/states/error-state.tsx",
+          "target": "src/studio-patterns/states/error-state.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/states/loading-state.tsx",
+          "target": "src/studio-patterns/states/loading-state.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/states/permission-gate.tsx",
+          "target": "src/studio-patterns/states/permission-gate.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/states/skeleton.tsx",
+          "target": "src/studio-patterns/states/skeleton.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/structure/app-shell.tsx",
+          "target": "src/studio-patterns/structure/app-shell.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/structure/breadcrumbs.tsx",
+          "target": "src/studio-patterns/structure/breadcrumbs.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/structure/command-palette.tsx",
+          "target": "src/studio-patterns/structure/command-palette.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/structure/page-container.tsx",
+          "target": "src/studio-patterns/structure/page-container.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/structure/page-header.tsx",
+          "target": "src/studio-patterns/structure/page-header.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/structure/responsive-navigation.tsx",
+          "target": "src/studio-patterns/structure/responsive-navigation.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/patterns/src/structure/section.tsx",
+          "target": "src/studio-patterns/structure/section.tsx",
+          "type": "registry:file"
+        }
+      ]
+    },
+    {
+      "name": "theme-studio",
+      "type": "registry:component",
+      "title": "Theme Studio",
+      "description": "Visual theme editor with dynamic themes, density, layouts, branding and real preview gallery. Requires @studio/theme-engine.",
+      "registryDependencies": [
+        "@studio/theme-engine"
+      ],
+      "files": [
+        {
+          "path": ".staging/theme-editor/ThemeStudio.tsx",
+          "target": "src/studio-theme-editor/ThemeStudio.tsx",
+          "type": "registry:file"
+        },
+        {
+          "path": ".staging/theme-editor/index.ts",
+          "target": "src/studio-theme-editor/index.ts",
+          "type": "registry:file"
+        }
+      ]
+    },
+    {
+      "name": "theme-tokens",
+      "type": "registry:theme",
+      "title": "Studio Theme Tokens",
+      "description": "Default semantic tokens (light/dark) plus Stage 3 state tokens and density stylesheet.",
+      "cssVars": {
+        "light": {
+          "background": "oklch(1 0 0)",
+          "card": "oklch(1 0 0)",
+          "popover": "oklch(1 0 0)",
+          "primary": "oklch(0.205 0 0)",
+          "secondary": "oklch(0.97 0 0)",
+          "muted": "oklch(0.97 0 0)",
+          "accent": "oklch(0.97 0 0)",
+          "destructive": "oklch(0.577 0.245 27.325)",
+          "border": "oklch(0.922 0 0)",
+          "chart-1": "oklch(0.87 0 0)",
+          "sidebar": "oklch(0.985 0 0)",
+          "sidebar-primary": "oklch(0.205 0 0)",
+          "sidebar-accent": "oklch(0.97 0 0)",
+          "sidebar-border": "oklch(0.922 0 0)",
+          "success": "oklch(0.45 0.13 163.293)",
+          "warning": "oklch(0.828 0.189 84.429)",
+          "info": "oklch(0.45 0.14 241.966)",
+          "radius": "0.625rem"
+        },
+        "dark": {
+          "background": "oklch(0.145 0 0)",
+          "card": "oklch(0.205 0 0)",
+          "popover": "oklch(0.205 0 0)",
+          "primary": "oklch(0.922 0 0)",
+          "secondary": "oklch(0.269 0 0)",
+          "muted": "oklch(0.269 0 0)",
+          "accent": "oklch(0.269 0 0)",
+          "destructive": "oklch(0.704 0.191 22.216)",
+          "border": "oklch(1 0 0 / 10%)",
+          "chart-1": "oklch(0.87 0 0)",
+          "sidebar": "oklch(0.205 0 0)",
+          "sidebar-primary": "oklch(0.488 0.243 264.376)",
+          "sidebar-accent": "oklch(0.269 0 0)",
+          "sidebar-border": "oklch(1 0 0 / 10%)",
+          "success": "oklch(0.696 0.17 162.48)",
+          "warning": "oklch(0.769 0.188 70.08)",
+          "info": "oklch(0.68 0.17 237.323)",
+          "radius": "0.625rem"
+        }
+      },
+      "files": [
+        {
+          "path": "../packages/theme-engine/styles/stage3.css",
+          "target": "src/styles/studio-stage3.css",
+          "type": "registry:file"
+        }
+      ]
+    }
+  ]
+}

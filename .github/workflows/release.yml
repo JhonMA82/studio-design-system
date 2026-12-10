@@ -1,0 +1,41 @@
+name: Release checks (tags)
+on:
+  push:
+    tags:
+      - "v*"
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run verify:types
+      - run: npm run verify:lint
+      - run: npm run verify:tokens
+      - run: npm run verify:themes
+      - run: npm run verify:architecture
+      - run: npm run test:unit
+  registry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm i -g shadcn@4.24.1
+      - name: Build registry
+        env:
+          SHADCN_BIN: shadcn
+        run: node scripts/registry/build-registry.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: studio-registry
+          path: registry/dist
+# Browser/E2E/visual/accessibility matrices run in each app repo CI plus the
+# local stage-05 evidence (reports/stage-05). See docs/versioning.md.

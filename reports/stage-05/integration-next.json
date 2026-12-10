@@ -1,0 +1,70 @@
+{
+  "app": "next",
+  "base": "http://127.0.0.1:3101",
+  "route": "/dashboard/default",
+  "passed": 12,
+  "total": 12,
+  "results": [
+    {
+      "name": "initial-load",
+      "ok": true,
+      "detail": "{\"preset\":\"default\",\"mode\":\"light\",\"font\":\"geist\",\"sidebarVariant\":\"sidebar\",\"sidebarCollapsible\":\"icon\",\"contentLayout\":\"centered\",\"navbarStyle\":\"sticky\",\"dark\":false,\"primary\":\"lab(7.78201% -.0000149012 0)\"}"
+    },
+    {
+      "name": "layout-controls-open",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "preset-change-brutalist",
+      "ok": true,
+      "detail": "{\"preset\":\"brutalist\",\"mode\":\"light\",\"font\":\"geist\",\"sidebarVariant\":\"sidebar\",\"sidebarCollapsible\":\"icon\",\"contentLayout\":\"centered\",\"navbarStyle\":\"sticky\",\"dark\":false,\"primary\":\"lab(56.9063% 74.6175 52.3075)\"}"
+    },
+    {
+      "name": "mode-dark-toggle",
+      "ok": true,
+      "detail": "{\"preset\":\"brutalist\",\"mode\":\"dark\",\"font\":\"geist\",\"sidebarVariant\":\"sidebar\",\"sidebarCollapsible\":\"icon\",\"contentLayout\":\"centered\",\"navbarStyle\":\"sticky\",\"dark\":true,\"primary\":\"lab(63.8144% 59.3104 31.9492)\"}"
+    },
+    {
+      "name": "font-change-inter",
+      "ok": true,
+      "detail": "{\"preset\":\"brutalist\",\"mode\":\"dark\",\"font\":\"inter\",\"sidebarVariant\":\"sidebar\",\"sidebarCollapsible\":\"icon\",\"contentLayout\":\"centered\",\"navbarStyle\":\"sticky\",\"dark\":true,\"primary\":\"lab(63.8144% 59.3104 31.9492)\"}"
+    },
+    {
+      "name": "layout-variant-floating",
+      "ok": true,
+      "detail": "{\"preset\":\"brutalist\",\"mode\":\"dark\",\"font\":\"inter\",\"sidebarVariant\":\"floating\",\"sidebarCollapsible\":\"offcanvas\",\"contentLayout\":\"full-width\",\"navbarStyle\":\"scroll\",\"dark\":true,\"primary\":\"lab(63.8144% 59.3104 31.9492)\"}"
+    },
+    {
+      "name": "layout-offcanvas-fullwidth-scroll",
+      "ok": true,
+      "detail": "{\"preset\":\"brutalist\",\"mode\":\"dark\",\"font\":\"inter\",\"sidebarVariant\":\"floating\",\"sidebarCollapsible\":\"offcanvas\",\"contentLayout\":\"full-width\",\"navbarStyle\":\"scroll\",\"dark\":true,\"primary\":\"lab(63.8144% 59.3104 31.9492)\"}"
+    },
+    {
+      "name": "reload-persistence",
+      "ok": true,
+      "detail": "{\"preset\":\"brutalist\",\"mode\":\"dark\",\"font\":\"inter\",\"sidebarVariant\":\"floating\",\"sidebarCollapsible\":\"offcanvas\",\"contentLayout\":\"full-width\",\"navbarStyle\":\"scroll\",\"dark\":true,\"primary\":\"lab(63.8144% 59.3104 31.9492)\"}"
+    },
+    {
+      "name": "cross-tab-sync",
+      "ok": true,
+      "detail": "page2 mode=system"
+    },
+    {
+      "name": "system-mode-os-dark",
+      "ok": true,
+      "detail": "dark=true"
+    },
+    {
+      "name": "invalid-cookie-fallback",
+      "ok": true,
+      "detail": "{\"preset\":\"default\",\"mode\":\"system\",\"font\":\"inter\",\"sidebarVariant\":\"floating\",\"sidebarCollapsible\":\"offcanvas\",\"contentLayout\":\"full-width\",\"navbarStyle\":\"scroll\",\"dark\":false,\"primary\":\"lab(7.78201% -.0000149012 0)\"}"
+    },
+    {
+      "name": "no-pageerrors",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "pageErrors": []
+}

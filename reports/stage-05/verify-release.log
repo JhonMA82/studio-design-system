@@ -1,0 +1,86 @@
+npm notice run studio-design-system@1.0.0 verify:release
+npm notice run node scripts/verify/stage-05/checks.mjs release
+=== release mode: types ===
++ node ./node_modules/typescript/bin/tsc -p packages/theme-engine/tsconfig.json --noEmit
+=== release mode: lint ===
++ node ./node_modules/@biomejs/biome/bin/biome lint packages/theme-engine/src packages/patterns/src
+/home/you/dev/studio-design-system/biome.json:2:13 deserialize  DEPRECATED  ━━━━━━━━━━━━━━━━━━━━━━━━
+
+  i The use of the recommended field has been deprecated, and will removed in the next major version of Biome. Use preset instead.
+  
+     1 │ {
+   > 2 │   "linter": {
+       │             ^
+   > 3 │     "enabled": true,
+   > 4 │     "rules": {
+        ...
+   > 8 │     }
+   > 9 │   }
+       │   ^
+    10 │ }
+    11 │ 
+  
+  i Migrate the configuration with the proper command
+  
+  $ biome migrate
+  
+
+Checked 59 files in 289ms. No fixes applied.
+=== release mode: tokens ===
+next tokens=52 missing= frameworkProvided(font/shadow)=
+tanstack tokens=52 missing= frameworkProvided(font/shadow)=font-mono,shadow-2xs,shadow-xs,shadow-sm,shadow,shadow-md,shadow-lg,shadow-xl,shadow-2xl
+go tokens=52 missing= frameworkProvided(font/shadow)=shadow-2xs,shadow-xs,shadow-sm,shadow,shadow-md,shadow-lg,shadow-xl,shadow-2xl
+rust tokens=52 missing= frameworkProvided(font/shadow)=shadow-2xs,shadow-xs,shadow-sm,shadow,shadow-md,shadow-lg,shadow-xl,shadow-2xl
+=== release mode: themes ===
++ node ./node_modules/typescript/bin/tsc --ignoreDeprecations 6.0 --types node --module commonjs --target es2022 --moduleResolution node --esModuleInterop --skipLibCheck --strict --jsx react-jsx --outDir .test-dist packages/theme-engine/src/index.ts packages/theme-engine/src/store/preferences-store.ts tests/unit/theme-engine.test.ts tests/unit/theme-studio-engine.test.ts
++ node --test .test-dist/tests/unit/theme-studio-engine.test.js
+ℹ pass 9
+ℹ fail 0
+=== release mode: architecture ===
+architecture clean: engine framework-free, Laravel ports free of Next/TanStack, no local path deps
+=== release mode: unit ===
++ node ./node_modules/typescript/bin/tsc --ignoreDeprecations 6.0 --types node --module commonjs --target es2022 --moduleResolution node --esModuleInterop --skipLibCheck --strict --jsx react-jsx --outDir .test-dist packages/theme-engine/src/index.ts packages/theme-engine/src/store/preferences-store.ts tests/unit/theme-engine.test.ts tests/unit/theme-studio-engine.test.ts
++ node --test .test-dist/tests/unit/theme-engine.test.js .test-dist/tests/unit/theme-studio-engine.test.js
+✔ localStorage adapter and quota failure propagation (3.030655ms)
+✔ server transport adapter retries once then succeeds; load failure returns null (1.904103ms)
+ℹ pass 23
+ℹ fail 0
+=== release mode: registry ===
++ node scripts/registry/build-registry.mjs
+- Building theme-engine...
+- Building patterns...
+- Building theme-studio...
+- Building theme-tokens...
+✔ Building registry.
+theme-engine ok files=20
+patterns ok files=39
+theme-studio ok files=2
+theme-tokens ok files=1
++ bash -c rm -rf /home/you/.cache/studio-clean-stage5/next-registry/src/studio-theme-engine /home/you/.cache/studio-clean-stage5/next-registry/src/studio-patterns /home/you/.cache/studio-clean-stage5/next-registry/src/studio-theme-editor
++ /home/you/dev/studio-admin-next/node_modules/.bin/shadcn add @studio/theme-engine @studio/patterns @studio/theme-studio @studio/theme-tokens -y -o
+- Checking registry.
+✔ Checking registry.
+- Updating files.
+✔ Created 61 files:
+ℹ Skipped 1 file: (files might be identical, use --overwrite to overwrite)
+- Updating src/app/globals.css
+✔ Updating src/app/globals.css
+registry add verified identical: src/studio-theme-engine
+registry add verified identical: src/studio-patterns
+registry add verified identical: src/studio-theme-editor
+=== release mode: accessibility ===
+axe critical/serious nodes=2
+=== release mode: visual ===
++ node /home/you/dev/studio-design-system/scripts/verify/stage-02/capture-subset.mjs
++ python3 /home/you/dev/studio-design-system/scripts/verify/stage-02/visual-diff.py /home/you/dev/studio-design-system/tests/visual/baselines/1920x1080 /home/you/dev/studio-design-system/reports/stage-05/visual-capture/1920x1080
+/home/you/dev/studio-design-system/scripts/verify/stage-02/visual-diff.py:9: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  pa=list(a.getdata()); pb=list(b.getdata())
+visual mean diff %=1.3288
+=== release mode: e2e ===
+SUMMARY next 14/14
+SUMMARY tanstack 14/14
+SUMMARY go 14/14
+SUMMARY rust 14/14
+=== release mode: integration ===
+SUMMARY next 12/12
+CHECK PASSED: release

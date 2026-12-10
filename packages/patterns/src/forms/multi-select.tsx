@@ -28,6 +28,7 @@ export function MultiSelect(props: MultiSelectProps) {
         aria-expanded={open}
         aria-haspopup="listbox"
         disabled={props.disabled}
+        aria-label={props.placeholder || "Select"}
         data-testid={props.testId || "multi-select"}
         className="border-input bg-transparent hover:bg-accent flex min-h-8 w-full items-center justify-between gap-2 rounded-lg border px-2.5 py-1 text-sm disabled:opacity-50"
         onClick={function () { setOpen(!open); }}
@@ -42,15 +43,16 @@ export function MultiSelect(props: MultiSelectProps) {
       </button>
       {open ? (
         <div className="bg-popover text-popover-foreground absolute top-full z-50 mt-1 w-full rounded-lg border shadow-md">
+          {/* biome-ignore lint/a11y/noNoninteractiveElementToInteractiveRole: options are native buttons inside, keyboard focus stays on real controls */}
           <ul role="listbox" aria-multiselectable="true" className="max-h-52 overflow-y-auto p-1">
             {props.options.map(function (option) {
               const checked = props.values.indexOf(option.value) >= 0;
               return (
-                <li key={option.value} role="option" aria-selected={checked}>
-                  <label className={cn("hover:bg-accent flex cursor-pointer items-center gap-2 rounded-md px-2 py-1.5 text-sm")}>
-                    <input type="checkbox" checked={checked} onChange={function () { toggle(option.value); }} className="accent-[var(--primary)]" />
+                <li key={option.value}>
+                  <button type="button" role="option" aria-selected={checked} className={cn("hover:bg-accent flex w-full cursor-pointer items-center gap-2 rounded-md px-2 py-1.5 text-left text-sm")} onClick={function () { toggle(option.value); }}>
+                    <input type="checkbox" checked={checked} readOnly tabIndex={-1} className="accent-[var(--primary)]" />
                     {option.label}
-                  </label>
+                  </button>
                 </li>
               );
             })}

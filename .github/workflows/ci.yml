@@ -1,0 +1,43 @@
+name: CI
+on:
+  push:
+  pull_request:
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run verify:types
+      - run: npm run verify:lint
+      - run: npm run verify:tokens
+      - run: npm run verify:themes
+      - run: npm run verify:architecture
+      - run: npm run test:unit
+  registry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm i -g shadcn@4.24.1
+      - name: Build and validate registry
+        env:
+          SHADCN_BIN: shadcn
+        run: |
+          node scripts/registry/build-registry.mjs
+          test -f registry/dist/r/theme-engine.json
+          test -f registry/dist/r/patterns.json
+          test -f registry/dist/r/theme-studio.json
+          test -f registry/dist/r/theme-tokens.json
+          test -f registry/dist/r/registry.json

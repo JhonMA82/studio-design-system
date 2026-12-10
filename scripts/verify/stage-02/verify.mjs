@@ -10,7 +10,7 @@ const tscBin = ROOT + "/node_modules/typescript/bin/tsc";
 const engineTsc = sh("cd " + ROOT + " && ./node_modules/typescript/bin/tsc -p packages/theme-engine/tsconfig.json --noEmit");
 checks.engineTypecheck = engineTsc.ok ? "PASSED" : "FAILED";
 writeFileSync(ROOT + "/reports/stage-02/engine-tsc.log", engineTsc.out);
-const testCompile = sh("cd " + ROOT + " && rm -rf .test-dist && ./node_modules/typescript/bin/tsc --ignoreDeprecations 6.0 --types node --module commonjs --target es2022 --moduleResolution node --esModuleInterop --skipLibCheck --strict --jsx react-jsx --outDir .test-dist packages/theme-engine/src/index.ts packages/theme-engine/src/store/preferences-store.ts tests/unit/theme-engine.test.ts && node --test .test-dist/tests/unit/theme-engine.test.js");
+const testCompile = sh("cd " + ROOT + " && rm -rf .test-dist && ./node_modules/typescript/bin/tsc --ignoreDeprecations 6.0 --types node --module commonjs --target es2022 --moduleResolution node --esModuleInterop --skipLibCheck --strict --jsx react-jsx --outDir .test-dist packages/theme-engine/src/index.ts packages/theme-engine/src/store/preferences-store.ts tests/unit/theme-engine.test.ts && printf '{\"type\":\"commonjs\"}\n' > .test-dist/package.json && node --test .test-dist/tests/unit/theme-engine.test.js");
 checks.engineContractTests = testCompile.ok && testCompile.out.indexOf("pass 14") >= 0 ? "PASSED" : "FAILED";
 writeFileSync(ROOT + "/reports/stage-02/engine-tests.log", testCompile.out);
 // 2 manifest identical

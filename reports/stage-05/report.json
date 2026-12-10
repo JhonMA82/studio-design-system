@@ -1,0 +1,72 @@
+{
+  "stage": 5,
+  "gate": "G5",
+  "status": "PASSED",
+  "testedCommit": "5b7b0fa57cfc715ea2b87b7de46aa9c975758cdd",
+  "generatedAt": "2026-12-10T05:05:38.206Z",
+  "checks": {
+    "engineTests23": "PASSED",
+    "releaseRunComplete": "PASSED",
+    "registryAddVerified": "PASSED",
+    "registryArtifacts": "PASSED",
+    "cleanNext": "PASSED",
+    "cleanTanstack": "PASSED",
+    "cleanGo": "PASSED",
+    "cleanRust": "PASSED",
+    "updateScenario": "PASSED",
+    "updateBuild": "PASSED",
+    "accessibilityAxe": "PASSED",
+    "visualMeanUnder2": "PASSED",
+    "e2eNext": "PASSED",
+    "e2eTanstack": "PASSED",
+    "e2eGo": "PASSED",
+    "e2eRust": "PASSED",
+    "integrationNext": "PASSED",
+    "architectureAndAutonomy": "PASSED",
+    "workflowsPresent": "PASSED",
+    "docsPresent": "PASSED",
+    "licensesInventory": "PASSED",
+    "versionsAligned": "PASSED"
+  },
+  "blockers": [],
+  "evidence": {
+    "releaseLog": "reports/stage-05/verify-release.log",
+    "cleanLogs": [
+      "clean-next.log",
+      "clean-tanstack.log",
+      "clean-go.log",
+      "clean-rust.log"
+    ],
+    "updateCheck": "reports/stage-05/update-check.json",
+    "accessibility": "reports/stage-05/accessibility.json",
+    "visualMeanDiffPct": 1.3288,
+    "e2e": [
+      {
+        "app": "next",
+        "passed": 14,
+        "total": 14
+      },
+      {
+        "app": "tanstack",
+        "passed": 14,
+        "total": 14
+      },
+      {
+        "app": "go",
+        "passed": 14,
+        "total": 14
+      },
+      {
+        "app": "rust",
+        "passed": 14,
+        "total": 14
+      }
+    ],
+    "archHits": [],
+    "scopeNotes": [
+      "GitHub Actions workflows are committed and YAML-valid; actual GitHub runs require publishing the five repos (they have no remotes in this environment). Equivalent local matrix evidence is in the clean-install and release logs.",
+      "Registry is verified against a locally served registry/dist; publishing to a public URL is a release hosting step documented in registry/README.md.",
+      "Upstream axe baseline: /dashboard/default on the unmodified upstream template has the same 3 button-name nodes (LayoutControls popover + 2 BaseUI select triggers); in our apps those triggers now carry aria-labels, so they no longer appear."
+    ]
+  }
+}
