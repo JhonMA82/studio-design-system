@@ -34,9 +34,12 @@ for p in editor_dest.rglob('*'):
         p.write_text(t)
 css=css_file.read_text()
 marker='/* Studio Design System Stage 3: semantic state tokens + density system.'
-if marker not in css:
-    css=css.rstrip()+'\n\n'+(CENTRAL/'packages/theme-engine/styles/stage3.css').read_text()
-    css_file.write_text(css)
+fresh=(CENTRAL/'packages/theme-engine/styles/stage3.css').read_text()
+if marker in css:
+    css=css[:css.index(marker)].rstrip()+'\n\n'+fresh
+else:
+    css=css.rstrip()+'\n\n'+fresh
+css_file.write_text(css)
 btn=button_file.read_text()
 if 'data-size={size}' not in btn:
     btn=btn.replace('data-slot="button"','data-slot="button" data-size={size}',1)
@@ -61,7 +64,7 @@ branded = (
     'export function BrandedLogo(props: SVGProps<SVGSVGElement>) {\n'
     '  const branding = useBrandingConfig();\n'
     '  const [dark, setDark] = useState(false);\n'
-    '  useEffect(function () { setDark(document.documentElement.classList.contains("dark")); }, []);\n'
+    '  useEffect(function () { const update = function () { setDark(document.documentElement.classList.contains("dark")); }; update(); const obs = new MutationObserver(update); obs.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] }); return function () { obs.disconnect(); }; }, []);\n'
     '  const logo = branding.logoReduced || (dark ? branding.logoDark : branding.logoLight) || branding.logoLight;\n'
     '  if (logo) {\n'
     '    return <img src={logo} alt="" aria-hidden="true" className={props.className} style={{ width: props.width as never, height: props.height as never }} />;\n'
