@@ -2,7 +2,9 @@
 import { existsSync, readFileSync, writeFileSync, readdirSync } from "node:fs";
 import { execSync } from "node:child_process";
 import path from "node:path";
-const ROOT = "/home/you/dev/studio-design-system";
+import { fileURLToPath } from "node:url";
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../..");
+const SIBLINGS = path.dirname(ROOT);
 const R5 = path.join(ROOT, "reports/stage-05");
 function sh(cmd) { try { return { ok: true, out: execSync(cmd, { cwd: ROOT, encoding: "utf8", timeout: 600000, maxBuffer: 64 * 1024 * 1024 }) }; } catch (e) { return { ok: false, out: String((e && e.stdout) || "") + String((e && e.stderr) || "") }; } }
 function readJson(p) { try { return JSON.parse(readFileSync(p, "utf8")); } catch (e) { return null; } }
@@ -78,10 +80,10 @@ function scanImports(dir, patterns, hits) {
 }
 const fw = ["from \"next/", "from \"@tanstack/react-start", "from \"@tanstack/react-router", "from \"next-themes"];
 const archHits = [];
-scanImports("/home/you/dev/studio-admin-go/resources/js", fw, archHits);
-scanImports("/home/you/dev/studio-admin-rust/resources/js", fw, archHits);
+scanImports(SIBLINGS + "/studio-admin-go/resources/js", fw, archHits);
+scanImports(SIBLINGS + "/studio-admin-rust/resources/js", fw, archHits);
 let localDeps = 0;
-for (const app of ["/home/you/dev/studio-admin-next", "/home/you/dev/studio-admin-tanstack", "/home/you/dev/studio-admin-go", "/home/you/dev/studio-admin-rust"]) {
+for (const app of [path.join(SIBLINGS, "studio-admin-next"), path.join(SIBLINGS, "studio-admin-tanstack"), path.join(SIBLINGS, "studio-admin-go"), path.join(SIBLINGS, "studio-admin-rust")]) {
   const pkg = readJson(path.join(app, "package.json")) || {};
   const all = Object.assign({}, pkg.dependencies || {}, pkg.devDependencies || {});
   for (const v of Object.values(all)) { if (String(v).indexOf("file:") === 0 || String(v).indexOf("link:") === 0) localDeps += 1; }
@@ -90,10 +92,10 @@ checks.architectureAndAutonomy = archHits.length === 0 && localDeps === 0 ? "PAS
 
 // workflows + docs + licenses
 const workflowFiles = [
-  "/home/you/dev/studio-admin-next/.github/workflows/ci.yml",
-  "/home/you/dev/studio-admin-tanstack/.github/workflows/ci.yml",
-  "/home/you/dev/studio-admin-go/.github/workflows/ci.yml",
-  "/home/you/dev/studio-admin-rust/.github/workflows/ci.yml",
+  SIBLINGS + "/studio-admin-next/.github/workflows/ci.yml",
+  SIBLINGS + "/studio-admin-tanstack/.github/workflows/ci.yml",
+  SIBLINGS + "/studio-admin-go/.github/workflows/ci.yml",
+  SIBLINGS + "/studio-admin-rust/.github/workflows/ci.yml",
   path.join(ROOT, ".github/workflows/ci.yml"),
   path.join(ROOT, ".github/workflows/release.yml"),
 ];
@@ -103,7 +105,7 @@ checks.docsPresent = docFiles.every(function (p) { return existsSync(path.join(R
 const licenses = readJson(path.join(ROOT, "docs/licenses.json"));
 checks.licensesInventory = licenses && licenses.countsByLicense && licenses.countsByLicense["next-npm"] && licenses.apps && licenses.apps["next"] ? "PASSED" : "FAILED";
 checks.versionsAligned = ["studio-admin-next", "studio-admin-tanstack", "studio-admin-go", "studio-admin-rust"].every(function (a) {
-  return readText("/home/you/dev/" + a + "/VERSION").indexOf("1.0.0") >= 0;
+  return readText(path.join(SIBLINGS, a, "VERSION")).indexOf("1.0.0") >= 0;
 }) ? "PASSED" : "FAILED";
 
 let head = "unknown";

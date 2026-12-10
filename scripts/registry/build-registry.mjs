@@ -3,10 +3,10 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { execFileSync } from "node:child_process";
 import path from "node:path";
 
-const ROOT = "/home/you/dev/studio-design-system";
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const REG_DIR = path.join(ROOT, "registry");
 const OUT_DIR = path.join(REG_DIR, "dist", "r");
-const SHADCN_BIN = process.env.SHADCN_BIN || "/home/you/dev/studio-admin-next/node_modules/.bin/shadcn";
+const SHADCN_BIN = process.env.SHADCN_BIN || (existsSync(path.join(path.dirname(ROOT), "studio-admin-next/node_modules/.bin/shadcn")) ? path.join(path.dirname(ROOT), "studio-admin-next/node_modules/.bin/shadcn") : "shadcn");
 
 function listFiles(base) {
   const out = [];

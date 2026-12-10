@@ -2,14 +2,16 @@
 import { existsSync, readFileSync, writeFileSync, readdirSync, mkdirSync } from "node:fs";
 import { execFileSync, spawn } from "node:child_process";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const ROOT = "/home/you/dev/studio-design-system";
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../..");
 const REPORTS = path.join(ROOT, "reports", "stage-05");
 mkdirSync(REPORTS, { recursive: true });
-const NEXT_APP = "/home/you/dev/studio-admin-next";
-const TANSTACK_APP = "/home/you/dev/studio-admin-tanstack";
-const GO_APP = "/home/you/dev/studio-admin-go";
-const RUST_APP = "/home/you/dev/studio-admin-rust";
+const SIBLINGS = path.dirname(ROOT);
+const NEXT_APP = path.join(SIBLINGS, "studio-admin-next");
+const TANSTACK_APP = path.join(SIBLINGS, "studio-admin-tanstack");
+const GO_APP = path.join(SIBLINGS, "studio-admin-go");
+const RUST_APP = path.join(SIBLINGS, "studio-admin-rust");
 const CHROME = process.env.CHROME_BIN || "/home/you/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell";
 
 function run(cmd, args, opts) {
@@ -54,7 +56,7 @@ function axeRunScript() {
     "import { chromium } from 'playwright-core';",
     "import { readFileSync } from 'node:fs';",
     "const BASE = process.env.BASE_URL;",
-    "const axeSource = readFileSync('/home/you/dev/studio-design-system/node_modules/axe-core/axe.min.js', 'utf8');",
+    "const axeSource = readFileSync(process.env.AXE_MIN, 'utf8');",
     "const browser = await chromium.launch({ executablePath: process.env.CHROME_BIN, args: ['--no-sandbox'] });",
     "const pages = ['/dashboard/default', '/dashboard/customers', '/dashboard/gallery', '/dashboard/theme-studio'];",
     "const results = [];",
@@ -102,6 +104,7 @@ function modeTokens() {
   ];
   let failed = false;
   for (const app of apps) {
+    if (!existsSync(app.css)) { console.log(app.name + " skipped (app not present in this checkout)"); continue; }
     let text = readFileSync(app.css, "utf8");
     // include preset files when present (next) and stage3 tokens live at end of main css after integration
     for (const extraPath of app.extra) { if (existsSync(extraPath)) text += readFileSync(extraPath, "utf8"); }
@@ -153,6 +156,7 @@ function modeArchitecture() {
   scanImports(RUST_APP + "/resources/js", fw, laravelHits);
   for (const h of laravelHits) hits.push(h);
   for (const app of [NEXT_APP, TANSTACK_APP, GO_APP, RUST_APP]) {
+    if (!existsSync(path.join(app, "package.json"))) { console.log("skip absent app " + app); continue; }
     const pkg = JSON.parse(readFileSync(path.join(app, "package.json"), "utf8"));
     const allDeps = Object.assign({}, pkg.dependencies || {}, pkg.devDependencies || {});
     for (const name of Object.keys(allDeps)) {
@@ -233,7 +237,7 @@ async function modeAccessibility() {
   const scriptPath = path.join(REPORTS, "_axe-run.mjs");
   writeFileSync(scriptPath, axeRunScript());
   const results = await withServer({ cmd: path.join(NEXT_APP, "node_modules/.bin/next"), args: ["start", "-p", "3101"], cwd: NEXT_APP, port: 3101, path: "/dashboard/default", logName: "accessibility-server.log" }, async function (base) {
-    const out = execFileSync("node", [scriptPath], { cwd: ROOT, encoding: "utf8", timeout: 600000, env: Object.assign({}, process.env, { BASE_URL: base, CHROME_BIN: CHROME }), maxBuffer: 64 * 1024 * 1024 });
+    const out = execFileSync("node", [scriptPath], { cwd: ROOT, encoding: "utf8", timeout: 600000, env: Object.assign({}, process.env, { BASE_URL: base, CHROME_BIN: CHROME, AXE_MIN: path.join(ROOT, 'node_modules/axe-core/axe.min.js') }), maxBuffer: 64 * 1024 * 1024 });
     const lines = out.trim().split("\n");
     return JSON.parse(lines[lines.length - 1]);
   });
