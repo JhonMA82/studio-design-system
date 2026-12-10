@@ -1,0 +1,31 @@
+{
+  "stage": 1,
+  "gate": "G1",
+  "status": "PASSED",
+  "testedCommit": "unknown",
+  "note": "testedCommit es HEAD al ejecutar verify; el commit que contiene este reporte referencia ese arbol probado (mismo contenido salvo reports/).",
+  "generatedAt": "2026-12-10T01:29:41.943Z",
+  "checks": {
+    "requiredDocs": "PASSED",
+    "visualBaselineComplete": "PASSED",
+    "probesPresetMode": "PASSED",
+    "interactions": "PASSED",
+    "failuresZero": "PASSED",
+    "buildArtifacts": "PASSED",
+    "typecheck": "PASSED"
+  },
+  "blockers": [],
+  "evidence": {
+    "manifestSummary": {
+      "captured": 360,
+      "failures": 0,
+      "consoleErrorFiles": 0
+    },
+    "pngFiles": 362,
+    "expectedCaptures": 360,
+    "upstreamBaseui": "/tmp/opencode/upstream/next-shadcn-admin-dashboard-baseui",
+    "buildLog": "reports/stage-01/build.log",
+    "captureLog": "reports/stage-01/capture.log",
+    "tscLog": "reports/stage-01/tsc.log"
+  }
+}

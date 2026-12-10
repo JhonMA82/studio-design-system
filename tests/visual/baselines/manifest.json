@@ -1,0 +1,5453 @@
+{
+  "generatedAt": "2026-12-10T01:11:41.125Z",
+  "base": "http://127.0.0.1:3101",
+  "upstream": "/tmp/opencode/upstream/next-shadcn-admin-dashboard-baseui",
+  "viewports": [
+    "1920x1080",
+    "1440x900",
+    "1024x768",
+    "768x1024",
+    "390x844"
+  ],
+  "presets": [
+    "default",
+    "brutalist",
+    "soft-pop",
+    "tangerine"
+  ],
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "routes": [
+    "/dashboard/default",
+    "/dashboard/crm",
+    "/dashboard/finance",
+    "/dashboard/analytics",
+    "/dashboard/infrastructure",
+    "/dashboard/users",
+    "/dashboard/profile",
+    "/auth/v1/login",
+    "/"
+  ],
+  "captures": [
+    {
+      "file": "1920x1080/default-light-dashboard-default.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-light-dashboard-crm.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-light-dashboard-finance.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-light-dashboard-analytics.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-light-dashboard-infrastructure.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-light-dashboard-users.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-light-dashboard-profile.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-light-auth-v1-login.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-light-landing.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-light-dashboard-default.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-light-dashboard-crm.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-light-dashboard-finance.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-light-dashboard-analytics.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-light-dashboard-infrastructure.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-light-dashboard-users.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-light-dashboard-profile.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-light-auth-v1-login.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-light-landing.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-light-dashboard-default.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-light-dashboard-crm.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-light-dashboard-finance.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-light-dashboard-analytics.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-light-dashboard-infrastructure.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-light-dashboard-users.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-light-dashboard-profile.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-light-auth-v1-login.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-light-landing.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-light-dashboard-default.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-light-dashboard-crm.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-light-dashboard-finance.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-light-dashboard-analytics.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-light-dashboard-infrastructure.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-light-dashboard-users.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-light-dashboard-profile.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-light-auth-v1-login.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-light-landing.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-light-dashboard-default.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-light-dashboard-crm.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-light-dashboard-finance.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-light-dashboard-analytics.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-light-dashboard-infrastructure.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-light-dashboard-users.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-light-dashboard-profile.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-light-auth-v1-login.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-light-landing.png",
+      "preset": "default",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/",
+      "probe": {
+        "preset": "default",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(7.78201% -.0000149012 0)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-dark-dashboard-default.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-dark-dashboard-crm.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-dark-dashboard-finance.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-dark-dashboard-analytics.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-dark-dashboard-infrastructure.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-dark-dashboard-users.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-dark-dashboard-profile.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-dark-auth-v1-login.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/default-dark-landing.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-dark-dashboard-default.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-dark-dashboard-crm.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-dark-dashboard-finance.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-dark-dashboard-analytics.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-dark-dashboard-infrastructure.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-dark-dashboard-users.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-dark-dashboard-profile.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-dark-auth-v1-login.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/default-dark-landing.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-dark-dashboard-default.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-dark-dashboard-crm.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-dark-dashboard-finance.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-dark-dashboard-analytics.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-dark-dashboard-infrastructure.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-dark-dashboard-users.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-dark-dashboard-profile.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-dark-auth-v1-login.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/default-dark-landing.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-dark-dashboard-default.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-dark-dashboard-crm.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-dark-dashboard-finance.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-dark-dashboard-analytics.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-dark-dashboard-infrastructure.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-dark-dashboard-users.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-dark-dashboard-profile.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-dark-auth-v1-login.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/default-dark-landing.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-dark-dashboard-default.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-dark-dashboard-crm.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-dark-dashboard-finance.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-dark-dashboard-analytics.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-dark-dashboard-infrastructure.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-dark-dashboard-users.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-dark-dashboard-profile.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-dark-auth-v1-login.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/default-dark-landing.png",
+      "preset": "default",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/",
+      "probe": {
+        "preset": "default",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(90.952% 0 -.0000119209)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-light-dashboard-default.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-light-dashboard-crm.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-light-dashboard-finance.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-light-dashboard-analytics.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-light-dashboard-infrastructure.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-light-dashboard-users.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-light-dashboard-profile.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-light-auth-v1-login.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-light-landing.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-light-dashboard-default.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-light-dashboard-crm.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-light-dashboard-finance.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-light-dashboard-analytics.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-light-dashboard-infrastructure.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-light-dashboard-users.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-light-dashboard-profile.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-light-auth-v1-login.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-light-landing.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-light-dashboard-default.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-light-dashboard-crm.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-light-dashboard-finance.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-light-dashboard-analytics.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-light-dashboard-infrastructure.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-light-dashboard-users.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-light-dashboard-profile.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-light-auth-v1-login.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-light-landing.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-light-dashboard-default.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-light-dashboard-crm.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-light-dashboard-finance.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-light-dashboard-analytics.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-light-dashboard-infrastructure.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-light-dashboard-users.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-light-dashboard-profile.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-light-auth-v1-login.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-light-landing.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-light-dashboard-default.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-light-dashboard-crm.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-light-dashboard-finance.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-light-dashboard-analytics.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-light-dashboard-infrastructure.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-light-dashboard-users.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-light-dashboard-profile.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-light-auth-v1-login.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-light-landing.png",
+      "preset": "brutalist",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.9063% 74.6175 52.3075)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-dark-dashboard-default.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-dark-dashboard-crm.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-dark-dashboard-finance.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-dark-dashboard-analytics.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-dark-dashboard-infrastructure.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-dark-dashboard-users.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-dark-dashboard-profile.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-dark-auth-v1-login.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/brutalist-dark-landing.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-dark-dashboard-default.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-dark-dashboard-crm.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-dark-dashboard-finance.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-dark-dashboard-analytics.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-dark-dashboard-infrastructure.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-dark-dashboard-users.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-dark-dashboard-profile.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-dark-auth-v1-login.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/brutalist-dark-landing.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-dark-dashboard-default.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-dark-dashboard-crm.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-dark-dashboard-finance.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-dark-dashboard-analytics.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-dark-dashboard-infrastructure.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-dark-dashboard-users.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-dark-dashboard-profile.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-dark-auth-v1-login.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/brutalist-dark-landing.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-dark-dashboard-default.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-dark-dashboard-crm.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-dark-dashboard-finance.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-dark-dashboard-analytics.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-dark-dashboard-infrastructure.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-dark-dashboard-users.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-dark-dashboard-profile.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-dark-auth-v1-login.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/brutalist-dark-landing.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-dark-dashboard-default.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-dark-dashboard-crm.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-dark-dashboard-finance.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-dark-dashboard-analytics.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-dark-dashboard-infrastructure.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-dark-dashboard-users.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-dark-dashboard-profile.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-dark-auth-v1-login.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/brutalist-dark-landing.png",
+      "preset": "brutalist",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/",
+      "probe": {
+        "preset": "brutalist",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(63.8144% 59.3104 31.9492)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-light-dashboard-default.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-light-dashboard-crm.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-light-dashboard-finance.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-light-dashboard-analytics.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-light-dashboard-infrastructure.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-light-dashboard-users.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-light-dashboard-profile.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-light-auth-v1-login.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-light-landing.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-light-dashboard-default.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-light-dashboard-crm.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-light-dashboard-finance.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-light-dashboard-analytics.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-light-dashboard-infrastructure.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-light-dashboard-users.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-light-dashboard-profile.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-light-auth-v1-login.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-light-landing.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-light-dashboard-default.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-light-dashboard-crm.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-light-dashboard-finance.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-light-dashboard-analytics.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-light-dashboard-infrastructure.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-light-dashboard-users.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-light-dashboard-profile.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-light-auth-v1-login.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-light-landing.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-light-dashboard-default.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-light-dashboard-crm.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-light-dashboard-finance.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-light-dashboard-analytics.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-light-dashboard-infrastructure.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-light-dashboard-users.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-light-dashboard-profile.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-light-auth-v1-login.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-light-landing.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-light-dashboard-default.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-light-dashboard-crm.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-light-dashboard-finance.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-light-dashboard-analytics.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-light-dashboard-infrastructure.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-light-dashboard-users.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-light-dashboard-profile.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-light-auth-v1-login.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-light-landing.png",
+      "preset": "soft-pop",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(39.3796% 41.562 -80.9823)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-dark-dashboard-default.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-dark-dashboard-crm.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-dark-dashboard-finance.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-dark-dashboard-analytics.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-dark-dashboard-infrastructure.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-dark-dashboard-users.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-dark-dashboard-profile.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-dark-auth-v1-login.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/soft-pop-dark-landing.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-dark-dashboard-default.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-dark-dashboard-crm.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-dark-dashboard-finance.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-dark-dashboard-analytics.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-dark-dashboard-infrastructure.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-dark-dashboard-users.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-dark-dashboard-profile.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-dark-auth-v1-login.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/soft-pop-dark-landing.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-dark-dashboard-default.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-dark-dashboard-crm.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-dark-dashboard-finance.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-dark-dashboard-analytics.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-dark-dashboard-infrastructure.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-dark-dashboard-users.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-dark-dashboard-profile.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-dark-auth-v1-login.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/soft-pop-dark-landing.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-dark-dashboard-default.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-dark-dashboard-crm.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-dark-dashboard-finance.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-dark-dashboard-analytics.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-dark-dashboard-infrastructure.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-dark-dashboard-users.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-dark-dashboard-profile.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-dark-auth-v1-login.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/soft-pop-dark-landing.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-dark-dashboard-default.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-dark-dashboard-crm.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-dark-dashboard-finance.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-dark-dashboard-analytics.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-dark-dashboard-infrastructure.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-dark-dashboard-users.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-dark-dashboard-profile.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-dark-auth-v1-login.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/soft-pop-dark-landing.png",
+      "preset": "soft-pop",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/",
+      "probe": {
+        "preset": "soft-pop",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(61.1097% 17.7251 -56.2764)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-light-dashboard-default.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-light-dashboard-crm.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-light-dashboard-finance.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-light-dashboard-analytics.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-light-dashboard-infrastructure.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-light-dashboard-users.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-light-dashboard-profile.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-light-auth-v1-login.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-light-landing.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1920x1080",
+      "route": "/",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-light-dashboard-default.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-light-dashboard-crm.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-light-dashboard-finance.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-light-dashboard-analytics.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-light-dashboard-infrastructure.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-light-dashboard-users.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-light-dashboard-profile.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-light-auth-v1-login.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-light-landing.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1440x900",
+      "route": "/",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-light-dashboard-default.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-light-dashboard-crm.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-light-dashboard-finance.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-light-dashboard-analytics.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-light-dashboard-infrastructure.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-light-dashboard-users.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-light-dashboard-profile.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-light-auth-v1-login.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-light-landing.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "1024x768",
+      "route": "/",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-light-dashboard-default.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-light-dashboard-crm.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-light-dashboard-finance.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-light-dashboard-analytics.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-light-dashboard-infrastructure.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-light-dashboard-users.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-light-dashboard-profile.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-light-auth-v1-login.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-light-landing.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "768x1024",
+      "route": "/",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-light-dashboard-default.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-light-dashboard-crm.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-light-dashboard-finance.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-light-dashboard-analytics.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-light-dashboard-infrastructure.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-light-dashboard-users.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-light-dashboard-profile.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-light-auth-v1-login.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-light-landing.png",
+      "preset": "tangerine",
+      "mode": "light",
+      "viewport": "390x844",
+      "route": "/",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "light",
+        "dark": false,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-dark-dashboard-default.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-dark-dashboard-crm.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-dark-dashboard-finance.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-dark-dashboard-analytics.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-dark-dashboard-infrastructure.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-dark-dashboard-users.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-dark-dashboard-profile.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-dark-auth-v1-login.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1920x1080/tangerine-dark-landing.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1920x1080",
+      "route": "/",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-dark-dashboard-default.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-dark-dashboard-crm.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-dark-dashboard-finance.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-dark-dashboard-analytics.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-dark-dashboard-infrastructure.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-dark-dashboard-users.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-dark-dashboard-profile.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-dark-auth-v1-login.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1440x900/tangerine-dark-landing.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1440x900",
+      "route": "/",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-dark-dashboard-default.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-dark-dashboard-crm.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-dark-dashboard-finance.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-dark-dashboard-analytics.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-dark-dashboard-infrastructure.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-dark-dashboard-users.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-dark-dashboard-profile.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-dark-auth-v1-login.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "1024x768/tangerine-dark-landing.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "1024x768",
+      "route": "/",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-dark-dashboard-default.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-dark-dashboard-crm.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-dark-dashboard-finance.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-dark-dashboard-analytics.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-dark-dashboard-infrastructure.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-dark-dashboard-users.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-dark-dashboard-profile.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-dark-auth-v1-login.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "768x1024/tangerine-dark-landing.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "768x1024",
+      "route": "/",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-dark-dashboard-default.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/default",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-dark-dashboard-crm.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/crm",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-dark-dashboard-finance.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/finance",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-dark-dashboard-analytics.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/analytics",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-dark-dashboard-infrastructure.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/infrastructure",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-dark-dashboard-users.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/users",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-dark-dashboard-profile.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/dashboard/profile",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-dark-auth-v1-login.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/auth/v1/login",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    },
+    {
+      "file": "390x844/tangerine-dark-landing.png",
+      "preset": "tangerine",
+      "mode": "dark",
+      "viewport": "390x844",
+      "route": "/",
+      "probe": {
+        "preset": "tangerine",
+        "mode": "dark",
+        "dark": true,
+        "primary": "lab(56.8057% 50.0395 46.5204)"
+      },
+      "probeOk": true,
+      "pageErrors": []
+    }
+  ],
+  "failures": [],
+  "interactions": [
+    {
+      "name": "search-dialog-ctrl-j",
+      "ok": true
+    },
+    {
+      "name": "theme-cycle-button",
+      "ok": true,
+      "afterMode": "dark"
+    }
+  ],
+  "consoleErrors": [],
+  "summary": {
+    "captured": 360,
+    "failures": 0,
+    "consoleErrorFiles": 0
+  }
+}
