@@ -1,0 +1,22 @@
+✔ defaults and parse valid/invalid (3.093466ms)
+✔ fonts: 19 unique ids (0.528968ms)
+✔ builtin presets seed matches upstream primaries (2.50497ms)
+✔ sanitize drops unknown keys and invalid values with issues (1.354905ms)
+✔ resolver precedence defaults < app < user < preview, invalid replaced by lower valid (1.397163ms)
+✔ migration v0 cookie-map and future version safety (0.748447ms)
+✔ appearance mapping roundtrip and strict validation (1.172918ms)
+✔ memory adapter clone isolation and reset (1.372696ms)
+✔ cookie adapter roundtrip + cross-tab mirror + invalid cookie ignored on load sanitize (2.572225ms)
+✔ localStorage adapter and quota failure propagation (1.781496ms)
+✔ server transport adapter retries once then succeeds; load failure returns null (1.288521ms)
+✔ boot script: valid cookie applies preset+dark+colorScheme (5.69281ms)
+✔ boot script: malicious/invalid values fall back to defaults (3.150674ms)
+✔ boot script: system mode resolves via matchMedia and cross-tab mirror fallback (2.223245ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 273.078647

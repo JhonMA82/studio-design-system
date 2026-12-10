@@ -1,0 +1,25 @@
+npm notice run types:check
+npm notice run tsc --noEmit
+resources/js/studio/auth/v2/layout.tsx(2,34): error TS2307: Cannot find module '@/admin/shared' or its corresponding type declarations.
+resources/js/studio/dashboard/_components/header/layout-controls.tsx(44,39): error TS2345: Argument of type 'string' is not assignable to parameter of type 'BuiltinThemePresetId'.
+resources/js/studio/dashboard/_components/header/search-dialog.tsx(19,37): error TS2307: Cannot find module '@/admin/navigation' or its corresponding type declarations.
+resources/js/studio/dashboard/_components/header/search-dialog.tsx(41,62): error TS7006: Parameter 'group' implicitly has an 'any' type.
+resources/js/studio/dashboard/_components/header/search-dialog.tsx(47,61): error TS7006: Parameter 'group' implicitly has an 'any' type.
+resources/js/studio/dashboard/_components/header/search-dialog.tsx(48,30): error TS7006: Parameter 'item' implicitly has an 'any' type.
+resources/js/studio/dashboard/_components/header/search-dialog.tsx(50,43): error TS7006: Parameter 'sub' implicitly has an 'any' type.
+resources/js/studio/dashboard/_components/sidebar/app-sidebar.tsx(16,34): error TS2307: Cannot find module '@/admin/shared' or its corresponding type declarations.
+resources/js/studio/dashboard/_components/sidebar/app-sidebar.tsx(17,37): error TS2307: Cannot find module '@/admin/navigation' or its corresponding type declarations.
+resources/js/studio/dashboard/_components/sidebar/nav-main.tsx(2,34): error TS2307: Cannot find module '@/admin/shared' or its corresponding type declarations.
+resources/js/studio/dashboard/default/_components/subscriber-overview.tsx(1,46): error TS2307: Cannot find module '@/admin/activity' or its corresponding type declarations.
+resources/js/studio/dashboard/logistics/_components/shipment-route-map.tsx(3,66): error TS7016: Could not find a declaration file for module 'd3-geo'. '/home/you/dev/studio-admin-go/node_modules/d3-geo/dist/d3-geo.mjs' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/d3-geo` if it exists or add a new declaration (.d.ts) file containing `declare module 'd3-geo';`
+resources/js/studio/dashboard/logistics/_components/shipment-route-map.tsx(4,31): error TS7016: Could not find a declaration file for module 'topojson-client'. '/home/you/dev/studio-admin-go/node_modules/topojson-client/dist/topojson-client.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/topojson-client` if it exists or add a new declaration (.d.ts) file containing `declare module 'topojson-client';`
+resources/js/studio/dashboard/logistics/_components/shipment-route-map.tsx(38,47): error TS2503: Cannot find namespace 'GeoJSON'.
+resources/js/studio/dashboard/logistics/_components/shipment-route-map.tsx(45,51): error TS2503: Cannot find namespace 'GeoJSON'.
+resources/js/studio/dashboard/logistics/_components/shipment-route-map.tsx(130,44): error TS2503: Cannot find namespace 'GeoJSON'.
+resources/js/studio/dashboard/logistics/_components/shipment-route-map.tsx(131,38): error TS2503: Cannot find namespace 'GeoJSON'.
+resources/js/studio/dashboard/logistics/_components/shipment-route-map.tsx(148,22): error TS2503: Cannot find namespace 'GeoJSON'.
+resources/js/studio/dashboard/logistics/_components/shipment-route-map.tsx(152,22): error TS7006: Parameter 'a' implicitly has an 'any' type.
+resources/js/studio/dashboard/logistics/_components/shipment-route-map.tsx(152,25): error TS7006: Parameter 'b' implicitly has an 'any' type.
+resources/js/studio/dashboard/logistics/_components/shipment-route-map.tsx(153,22): error TS2503: Cannot find namespace 'GeoJSON'.

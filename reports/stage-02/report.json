@@ -1,0 +1,61 @@
+{
+  "stage": 2,
+  "gate": "G2",
+  "status": "PASSED",
+  "testedCommit": "aad7c2a0977ad371a00ec1f9eedd5a3bf4f4cc48",
+  "generatedAt": "2026-12-10T02:32:32.471Z",
+  "checks": {
+    "engineTypecheck": "PASSED",
+    "engineContractTests": "PASSED",
+    "engineIdenticalIn4Apps": "PASSED",
+    "scenariosNext": "PASSED",
+    "scenariosTanstack": "PASSED",
+    "scenariosGo": "PASSED",
+    "scenariosRust": "PASSED",
+    "nextBuild": "PASSED",
+    "tanstackBuild": "PASSED",
+    "goBuild": "PASSED",
+    "rustCargoCheck": "PASSED",
+    "rustFrontendBuild": "PASSED",
+    "engineFrameworkFree": "PASSED",
+    "laravelPortsFreeOfNextTanstack": "PASSED",
+    "visualRegressionDocumented": "PASSED"
+  },
+  "blockers": [],
+  "evidence": {
+    "engineManifest": "docs/stage-02-engine-manifest.json",
+    "engineHits": [],
+    "goImportHits": [],
+    "rustImportHits": [],
+    "nextVisualMeanDiffPct": 0.2326,
+    "scenarios": [
+      {
+        "app": "next",
+        "passed": 12,
+        "total": 12
+      },
+      {
+        "app": "tanstack",
+        "passed": 12,
+        "total": 12
+      },
+      {
+        "app": "go",
+        "passed": 12,
+        "total": 12
+      },
+      {
+        "app": "rust",
+        "passed": 12,
+        "total": 12
+      }
+    ],
+    "tanstackTypecheckNote": "4 pre-existing upstream errors, identical files vs upstream clone, none in studio-theme-engine (reports/stage-02/tanstack-tsc.log)",
+    "apps": {
+      "next": "/home/you/dev/studio-admin-next",
+      "tanstack": "/home/you/dev/studio-admin-tanstack",
+      "go": "/home/you/dev/studio-admin-go (scaffold oficial laravel new --go + overlay frontend previo + glue minimo admin + sqlite local)",
+      "rust": "/home/you/dev/studio-admin-rust (scaffold oficial laravel new --rust + mismo overlay + sqlite local)"
+    }
+  }
+}

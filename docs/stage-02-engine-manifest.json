@@ -1,0 +1,48 @@
+{
+  "engineFiles": 14,
+  "identicalToCentral": {
+    "central": true,
+    "next": true,
+    "tanstack": true,
+    "go": true,
+    "rust": true
+  },
+  "perApp": {
+    "central": {
+      "files": 14,
+      "match": true
+    },
+    "next": {
+      "files": 14,
+      "match": true
+    },
+    "tanstack": {
+      "files": 14,
+      "match": true
+    },
+    "go": {
+      "files": 14,
+      "match": true
+    },
+    "rust": {
+      "files": 14,
+      "match": true
+    }
+  },
+  "files": {
+    "bootstrap/boot-script.ts": "f1f7ac033aba4e7e333127275dd9978e1f8cb6c8796ce699ec552da817f5f4c8",
+    "contracts/fonts.ts": "542eaa05f2c7795e712c1062d3f1b012caaa8324f9a3456b924005413a168e54",
+    "contracts/layout.ts": "0234e55a523dc91b8abe35d072d74c32903e345e7b47eec5cbc906b9ebc8bbd5",
+    "contracts/preferences.ts": "7526a43671e2a148c55d2ce4f597e9f259f677e6bdb631651268ed7cf8e316f2",
+    "contracts/themes.ts": "8ebd80810bd008b7d4ee5c5401dae22329b97d7e2a196d55f343c879b4aadb10",
+    "index.ts": "5a0e7092dc8bea93ef480280235d9bca088fbdcb6193ff5ac5192e770be72127",
+    "persistence/adapters.ts": "b34c48e6a1d128a4d1ddb3b776f3d64cd4a7cb25ec723279037a1c8fbe715367",
+    "persistence/persist.ts": "ecbc9ab8c04bcf3c1fc18126052bfed71ddea0781e4aa83a27969cd6d0a57ef7",
+    "react/provider.tsx": "5e915205c1f76286bae6666cb6f9bb9cd76c2f0bf168cdde8cfb029274b3ef44",
+    "registry/theme-registry.ts": "8050cf4e51c7a5cd73261524e603b147346372e089dc52988a3f491ae216d2aa",
+    "resolver/resolve.ts": "0ed966a70a1e9322f75dba05638f6a78f70bebcf680f475dbbd1af6a38c5fbc2",
+    "runtime/apply.ts": "0332d1d2d776d43bee413d5024552e7ef39420ab0037cfb34471eb95225e2925",
+    "store/preferences-store.ts": "441cb9690286d3584991a52898d3797573408ea66fd0470cfcaf4ee70ebb5781",
+    "validation/validate.ts": "91529101ff23ec4d5fa956ef3316da9da5e0a05af2e0f6e72900b5ea084f9451"
+  }
+}
