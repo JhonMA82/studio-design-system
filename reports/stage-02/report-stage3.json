@@ -2,8 +2,8 @@
   "stage": 3,
   "gate": "G3",
   "status": "PASSED",
-  "testedCommit": "789f54248cd9a64ff5149ae0cd058e01ae815442",
-  "generatedAt": "2026-12-10T03:00:28.109Z",
+  "testedCommit": "abe44a4669480c903392ebce6c95589931322606",
+  "generatedAt": "2026-12-10T03:00:47.699Z",
   "checks": {
     "engineTypecheck": "PASSED",
     "engineTests23": "PASSED",
