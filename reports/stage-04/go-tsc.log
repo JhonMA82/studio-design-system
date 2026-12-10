@@ -1,0 +1,4 @@
+npm notice run types:check
+npm notice run tsc --noEmit
+resources/js/pages/Reference/dashboard/customers.tsx(45,26): error TS2344: Type 'CustomersPageProps' does not satisfy the constraint 'PageProps'.
+  Index signature for type 'string' is missing in type 'CustomersPageProps'.

@@ -1,0 +1,142 @@
+npm notice run build
+npm notice run vp build
+transforming...
+
+../fonts/Geist-Variable.woff2 referenced in ../fonts/Geist-Variable.woff2 didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+../fonts/GeistMono-Variable.woff2 referenced in ../fonts/GeistMono-Variable.woff2 didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+../fonts/GeistPixel-Square.woff2 referenced in ../fonts/GeistPixel-Square.woff2 didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+../fonts/GeistSerif-Regular.woff2 referenced in ../fonts/GeistSerif-Regular.woff2 didn't resolve at build time, it will remain unchanged to be resolved at runtime
+✓ 4334 modules transformed.
+rendering chunks...
+computing gzip size...
+public/build/assets/jetbrains-mono-cyrillic-ext-wght-normal-EocZY2iu.woff2    2.02 kB
+public/build/assets/roboto-slab-greek-ext-wght-normal-BuTi-Xi5.woff2          2.22 kB
+public/build/assets/jetbrains-mono-vietnamese-wght-normal-Bt-aOZkq.woff2      7.50 kB
+public/build/assets/public-sans-vietnamese-wght-normal-CtlIRbEm.woff2         7.71 kB
+public/build/assets/lora-vietnamese-wght-normal-CfJ7gtf3.woff2                8.99 kB
+public/build/assets/jetbrains-mono-greek-wght-normal-Bw9x6K1M.woff2           9.00 kB
+public/build/assets/playfair-display-vietnamese-wght-normal-Cabi7G8-.woff2    9.11 kB
+public/build/assets/roboto-slab-vietnamese-wght-normal-o378VNJM.woff2         9.98 kB
+public/build/assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2              10.25 kB
+public/build/assets/figtree-latin-ext-wght-normal-DCwSJGxG.woff2             10.28 kB
+public/build/assets/nunito-sans-vietnamese-wght-normal-BhFYcaJr.woff2        10.30 kB
+public/build/assets/noto-sans-greek-ext-wght-normal-12T8GTDR.woff2           10.76 kB
+public/build/assets/merriweather-vietnamese-wght-normal-BXYScXBD.woff2       10.95 kB
+public/build/assets/inter-greek-ext-wght-normal-DlzME5K_.woff2               11.23 kB
+public/build/assets/raleway-vietnamese-wght-normal-wikBsL6_.woff2            11.38 kB
+public/build/assets/jetbrains-mono-cyrillic-wght-normal-D73BlboJ.woff2       12.10 kB
+public/build/assets/noto-serif-greek-ext-wght-normal-B0csX6R_.woff2          12.70 kB
+public/build/assets/noto-sans-vietnamese-wght-normal-DLTJy58D.woff2          14.45 kB
+public/build/assets/noto-serif-vietnamese-wght-normal-G-hP2cUo.woff2         14.70 kB
+public/build/assets/outfit-latin-ext-wght-normal-DdQaqQDo.woff2              14.80 kB
+public/build/assets/roboto-slab-greek-wght-normal-CGMhFIa2.woff2             14.85 kB
+public/build/assets/jetbrains-mono-latin-ext-wght-normal-DBQx-q_a.woff2      15.19 kB
+public/build/assets/nunito-sans-cyrillic-wght-normal-B9hoeQUC.woff2          16.38 kB
+public/build/assets/lora-symbols-wght-normal-DQ5VrUkH.woff2                  17.24 kB
+public/build/assets/dm-sans-latin-ext-wght-normal-BOFOeGcA.woff2             18.22 kB
+public/build/assets/public-sans-latin-ext-wght-normal-MQgHevqp.woff2         18.47 kB
+public/build/assets/inter-cyrillic-wght-normal-DqGufNeO.woff2                18.74 kB
+public/build/assets/inter-greek-wght-normal-CkhJZR-_.woff2                   18.99 kB
+public/build/assets/noto-sans-cyrillic-wght-normal-B2hlT84T.woff2            20.08 kB
+public/build/assets/lora-latin-ext-wght-normal-C2Wlntb9.woff2                20.08 kB
+public/build/assets/figtree-latin-wght-normal-D_ZTVpCC.woff2                 20.15 kB
+public/build/assets/roboto-latin-400-normal-D27F5sTu.woff                    21.06 kB
+public/build/assets/playfair-display-latin-ext-wght-normal-CT1r92Rl.woff2    21.14 kB
+public/build/assets/playfair-display-cyrillic-wght-normal-5WvUvBgz.woff2     21.15 kB
+public/build/assets/roboto-latin-500-normal-fsTFPL3E.woff                    21.16 kB
+public/build/assets/roboto-slab-latin-ext-wght-normal-DFXT9gkm.woff2         21.18 kB
+public/build/assets/roboto-latin-700-normal-YuyVweIx.woff                    21.21 kB
+public/build/assets/lora-cyrillic-wght-normal-UWPuZLjM.woff2                 21.23 kB
+public/build/assets/roboto-slab-cyrillic-wght-normal-BzUUW08o.woff2          21.42 kB
+public/build/assets/nunito-sans-cyrillic-ext-wght-normal-7w74d1lj.woff2      21.75 kB
+public/build/assets/noto-sans-greek-wght-normal-Ymb6dZNd.woff2               21.77 kB
+public/build/assets/roboto-latin-400-normal-BqEyEoaF.woff2                   21.88 kB
+public/build/assets/roboto-latin-500-normal-7RbcRiD8.woff2                   22.20 kB
+public/build/assets/roboto-latin-700-normal-BZpUvMxY.woff2                   22.24 kB
+public/build/assets/lora-cyrillic-ext-wght-normal-YcVxMP-u.woff2             23.63 kB
+public/build/assets/noto-serif-cyrillic-wght-normal-CeZyc_3Q.woff2           24.57 kB
+public/build/assets/raleway-cyrillic-wght-normal-B0Yo_ULV.woff2              25.86 kB
+public/build/assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2            25.96 kB
+public/build/assets/public-sans-latin-wght-normal-DdeTHZLK.woff2             26.83 kB
+public/build/assets/raleway-cyrillic-ext-wght-normal-Dc5xu4We.woff2          26.98 kB
+public/build/assets/noto-serif-greek-wght-normal-BWSpOBI-.woff2              27.84 kB
+public/build/assets/nunito-sans-latin-ext-wght-normal-DMEAsnHD.woff2         27.90 kB
+public/build/assets/lora-math-wght-normal-sOy7rEfW.woff2                     29.24 kB
+public/build/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2             31.07 kB
+public/build/assets/raleway-latin-ext-wght-normal-CwtNDoQR.woff2             31.48 kB
+public/build/assets/outfit-latin-wght-normal-Bc-8i84L.woff2                  32.29 kB
+public/build/assets/roboto-slab-cyrillic-ext-wght-normal-BH54svm2.woff2      32.34 kB
+public/build/assets/merriweather-cyrillic-ext-wght-normal-Bkm5NjZG.woff2     33.59 kB
+public/build/assets/roboto-slab-latin-wght-normal-NGSZfXMW.woff2             34.23 kB
+public/build/assets/noto-sans-latin-wght-normal-BYSzYMf3.woff2               35.82 kB
+public/build/assets/noto-serif-latin-wght-normal-DKWgU5qY.woff2              36.75 kB
+public/build/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2                 36.93 kB
+public/build/assets/lora-latin-wght-normal-BiLcIKcI.woff2                    37.78 kB
+public/build/assets/playfair-display-latin-wght-normal-BOwq7MWX.woff2        38.40 kB
+public/build/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2          40.40 kB
+public/build/manifest.json                                                   45.87 kB │ gzip:   4.37 kB
+public/build/assets/inter-latin-wght-normal-Dx4kXJAl.woff2                   48.25 kB
+public/build/assets/raleway-latin-wght-normal-CSF1BaNN.woff2                 48.26 kB
+public/build/assets/merriweather-cyrillic-wght-normal-BWxnF87P.woff2         51.80 kB
+public/build/assets/noto-serif-math-wght-normal-ChZGBGZa.woff2               65.12 kB
+public/build/assets/noto-sans-cyrillic-ext-wght-normal-DSNfmdVt.woff2        70.68 kB
+public/build/assets/merriweather-latin-ext-wght-normal-BZx4mOJf.woff2        74.96 kB
+public/build/assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2               85.06 kB
+public/build/assets/noto-serif-cyrillic-ext-wght-normal-DwsuhU2Y.woff2       89.10 kB
+public/build/assets/merriweather-latin-wght-normal-BovdrKvB.woff2            97.54 kB
+public/build/assets/noto-sans-devanagari-wght-normal-Cv-Vwajv.woff2          99.23 kB
+public/build/assets/noto-sans-latin-ext-wght-normal-W1qJv59z.woff2          167.96 kB
+public/build/assets/noto-serif-latin-ext-wght-normal-NX2Olof3.woff2         186.55 kB
+public/build/assets/app-CiTptIzp.css                                        370.15 kB │ gzip:  52.86 kB
+public/build/assets/addDays-Cw_nCLx5.js                                       0.17 kB │ gzip:   0.15 kB
+public/build/assets/plus-P4C6_M_u.js                                          0.18 kB │ gzip:   0.16 kB
+public/build/assets/graphicalItemSelectors-Ce9bKyPK.js                        0.19 kB │ gzip:   0.12 kB
+public/build/assets/clock-3-DFvnmBFj.js                                       0.19 kB │ gzip:   0.18 kB
+public/build/assets/trending-up-SqNm3d9Z.js                                   0.20 kB │ gzip:   0.18 kB
+public/build/assets/trending-down-BAPXrQOC.js                                 0.20 kB │ gzip:   0.18 kB
+public/build/assets/dollar-sign-CuXT7FMy.js                                   0.22 kB │ gzip:   0.18 kB
+public/build/assets/download-yE_sQRpO.js                                      0.26 kB │ gzip:   0.21 kB
+public/build/assets/arrow-up-down-BTOwIvJi.js                                 0.27 kB │ gzip:   0.21 kB
+public/build/assets/ellipsis-DO8lg6zy.js                                      0.28 kB │ gzip:   0.19 kB
+public/build/assets/pencil-wwAgw7Yl.js                                        0.30 kB │ gzip:   0.24 kB
+public/build/assets/jsx-runtime-LKYXHABd.js                                   0.43 kB │ gzip:   0.30 kB
+public/build/assets/Error-B4L3XApA.js                                         0.51 kB │ gzip:   0.30 kB
+public/build/assets/calendar-days-Drs0MDO8.js                                 0.52 kB │ gzip:   0.28 kB
+public/build/assets/rolldown-runtime-XKyaHtl9.js                              0.72 kB │ gzip:   0.42 kB
+public/build/assets/data-table-features-BPqgIow_.js                           0.73 kB │ gzip:   0.43 kB
+public/build/assets/table-5kHfzcRJ.js                                         1.44 kB │ gzip:   0.55 kB
+public/build/assets/with-selector-CbAz1g3I.js                                 1.66 kB │ gzip:   0.74 kB
+public/build/assets/pagination-BJqdJnW0.js                                    1.86 kB │ gzip:   0.75 kB
+public/build/assets/field-W9eqXm80.js                                         2.86 kB │ gzip:   1.05 kB
+public/build/assets/alert-DxjXR64a.js                                         3.02 kB │ gzip:   1.16 kB
+public/build/assets/YAxis-DE5LpW5h.js                                         4.71 kB │ gzip:   2.04 kB
+public/build/assets/customers-D15gm95m.js                                     6.98 kB │ gzip:   2.30 kB
+public/build/assets/protectedTokens-ChVzAnhT.js                               9.97 kB │ gzip:   3.39 kB
+public/build/assets/gallery-C86GIfbF.js                                      10.58 kB │ gzip:   3.62 kB
+public/build/assets/input-BBNZLiND.js                                        13.05 kB │ gzip:   4.04 kB
+public/build/assets/simple-icon-B6o30Kmm.js                                  13.74 kB │ gzip:   6.54 kB
+public/build/assets/Welcome-DxIk2mzG.js                                      14.81 kB │ gzip:   5.67 kB
+public/build/assets/checkbox-Dyi9hS3k.js                                     16.12 kB │ gzip:   5.88 kB
+public/build/assets/tabs-BZ3Mqd6V.js                                         16.24 kB │ gzip:   5.82 kB
+public/build/assets/format-BE0984ig.js                                       24.08 kB │ gzip:   7.15 kB
+public/build/assets/theme-studio-BUe3g67y.js                                 27.15 kB │ gzip:   7.49 kB
+public/build/assets/profile-CJSfWEsg.js                                      28.14 kB │ gzip:   5.42 kB
+public/build/assets/dist-CAa6D5TY.js                                         29.03 kB │ gzip:  12.16 kB
+public/build/assets/studio-patterns-DpUSA9dP.js                              30.66 kB │ gzip:   8.16 kB
+public/build/assets/users-Cit2dF0E.js                                        42.99 kB │ gzip:  10.63 kB
+public/build/assets/finance-aZYakR9w.js                                      43.18 kB │ gzip:  12.21 kB
+public/build/assets/login-Dqej_PE0.js                                        47.85 kB │ gzip:  16.55 kB
+public/build/assets/default-C__aMHMe.js                                      56.30 kB │ gzip:  15.44 kB
+public/build/assets/crm-DOZFSgqf.js                                          59.12 kB │ gzip:  16.00 kB
+public/build/assets/useTable-Dx6qG_PP.js                                     60.05 kB │ gzip:  16.91 kB
+public/build/assets/schemas-CDWv2w62.js                                      84.05 kB │ gzip:  23.97 kB
+public/build/assets/command-DzIaj-uN.js                                      90.25 kB │ gzip:  28.01 kB
+public/build/assets/app-BzSqTrT2.js                                         139.71 kB │ gzip:  41.77 kB
+public/build/assets/layout-DSzYdSx3.js                                      252.23 kB │ gzip:  58.21 kB
+public/build/assets/chart-BwI8-SFP.js                                       336.20 kB │ gzip:  99.96 kB
+public/build/assets/dist-BltjYFYK.js                                        356.57 kB │ gzip: 110.98 kB
+
+✓ built in 6.48s

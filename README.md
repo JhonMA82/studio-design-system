@@ -11,7 +11,7 @@ Evolución de Studio Admin hacia un sistema de diseño portable para Next.js, Ta
 | 1 — Auditoría y normalización del núcleo visual | G1 | PASSED — `reports/stage-01/report.json` |
 | 2 — Theme Engine portable (4 stacks) | G2 | PASSED — `reports/stage-02/report.json` |
 | 3 — Personalización avanzada / Theme Studio | G3 | PASSED — `reports/stage-02/report-stage3.json` |
-| 4 — Componentes, patrones y agentes | G4 | NOT_STARTED |
+| 4 — Componentes, patrones y agentes | G4 | PASSED — `reports/stage-04/report.json` |
 | 5 — Distribución y verificación integral | G5 | NOT_STARTED |
 | 6 — Extensiones empresariales / tenancy | G6 | NOT_STARTED |
 

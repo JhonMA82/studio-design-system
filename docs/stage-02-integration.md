@@ -48,3 +48,10 @@ Fuera de alcance Etapa 2 (declarado): temas dinamicos sin recompilar (Etapa 3), 
 - Densidad compact/normal/comfortable por data-density + CSS sobre data-slot/data-size (normal = sin reglas, identico a upstream). Layouts classic/floating/inset/rail/topnav/hybrid/double compuestos sobre el App Shell existente (un solo arbol de navegacion; TopNav/SecondaryNav derivados de sidebarItems). Branding global (nombre, logos, favicon, primario institucional) en localStorage validado, aplicado en sidebar/header.
 - Escenarios Etapa 3: 14/14 en los 4 stacks (reports/stage-02/stage3-*.json). Regresion visual Next Etapa 3 vs baseline Etapa 1: media 1.3782% (auth 0.0% exacto; dashboards ~1.5% por la nueva fila Theme Studio en sidebar, cambio intencional documentado).
 - Commits hermanos Etapa 3: next 393a68d, tanstack 6d3a374, go 0b59523, rust 06b818b.
+
+## Etapa 4 — resultados
+- packages/patterns (39 ficheros): catalogo completo 4.3 con consumidores reales (Customers + Gallery en los 4 stacks). Copias en apps con rewrites de alias documentados (verificados por hash normalizado en verify-stage4).
+- DataTable universal sobre TanStack Table v9 (useTable + features registry compartido, FlexRender): modos cliente y servidor (props manuales), busqueda, ordenacion, paginacion, visibilidad de columnas, seleccion/bulk y export CSV honesto (solo filas visibles del cliente).
+- Gallery en /dashboard/gallery y Customers en /dashboard/customers en los 4 stacks. Customers: Next/TanStack demo cliente etiquetado con persistencia localStorage; Go backend real (modelo/migracion/handlers, validacion server-side, flash); Rust backend real (SQL parametrizado + InvalidInput, migracion .rs). Escenarios 14/14 x4 (reports/stage-04/stage4-*.json).
+- Skills de agente en skills/ (12) con enrutamiento desde studio; AGENTS.md del repo central actualizado. Registro de la tarea de agente en docs/stage-04-agent-task.md.
+- Commits hermanos Etapa 4: next 36d06fb, tanstack abdb6b2, go 38af29a, rust a5c4801.

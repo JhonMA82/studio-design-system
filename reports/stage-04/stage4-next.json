@@ -1,0 +1,79 @@
+{
+  "app": "next",
+  "base": "http://127.0.0.1:3101",
+  "passed": 14,
+  "total": 14,
+  "results": [
+    {
+      "name": "customers-loads",
+      "ok": true,
+      "detail": "demo-localstorage-mode"
+    },
+    {
+      "name": "create-validation-errors",
+      "ok": true,
+      "detail": "Please fix the following\nName is required.\nEmail is required.\nCompany is required.\nName\n*\n\nName is r"
+    },
+    {
+      "name": "create-customer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "search-filters",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "empty-state-on-no-match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "detail-shows-record",
+      "ok": true,
+      "detail": "Status\nActive\nEmail\nada@stage4.test\nCompany\nAcme\nCreated\n2026-12-10\nEdit customer"
+    },
+    {
+      "name": "edit-persists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reload-persistence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "delete-with-confirm",
+      "ok": true,
+      "detail": "viewButtons=0"
+    },
+    {
+      "name": "gallery-loads",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "gallery-permission-gate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "gallery-form-validation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "notification-center-opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-pageerrors",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "pageErrors": []
+}

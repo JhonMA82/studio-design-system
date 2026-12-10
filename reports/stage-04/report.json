@@ -1,0 +1,82 @@
+{
+  "stage": 4,
+  "gate": "G4",
+  "status": "PASSED",
+  "testedCommit": "c4740f3a3795c3bfc2788ab0b921d6ba891c4104",
+  "generatedAt": "2026-12-10T03:31:04.209Z",
+  "checks": {
+    "engineTypecheck": "PASSED",
+    "engineTests23": "PASSED",
+    "patternsIdenticalIn4Apps": "PASSED",
+    "skillsPresent": "PASSED",
+    "scenariosNext": "PASSED",
+    "scenariosTanstack": "PASSED",
+    "scenariosGo": "PASSED",
+    "scenariosRust": "PASSED",
+    "backendModesHonest": "PASSED",
+    "nextBuild": "PASSED",
+    "tanstackBuild": "PASSED",
+    "goBuild": "PASSED",
+    "rustBuild": "PASSED",
+    "laravelPortsFreeOfNextTanstack": "PASSED",
+    "galleryAndCustomersRoutes": "PASSED"
+  },
+  "blockers": [],
+  "evidence": {
+    "scenarios": [
+      {
+        "app": "next",
+        "passed": 14,
+        "total": 14,
+        "mode": "demo-localstorage-mode"
+      },
+      {
+        "app": "tanstack",
+        "passed": 14,
+        "total": 14,
+        "mode": "demo-localstorage-mode"
+      },
+      {
+        "app": "go",
+        "passed": 14,
+        "total": 14,
+        "mode": "backend-mode"
+      },
+      {
+        "app": "rust",
+        "passed": 14,
+        "total": 14,
+        "mode": "backend-mode"
+      }
+    ],
+    "patternsFiles": 39,
+    "skills": [
+      "studio",
+      "studio-framework",
+      "studio-design-system",
+      "studio-theme",
+      "studio-layout",
+      "studio-components",
+      "studio-resource",
+      "studio-data-table",
+      "studio-forms",
+      "studio-dashboard",
+      "studio-accessibility",
+      "studio-verification"
+    ],
+    "goImportHits": [],
+    "rustImportHits": [],
+    "agentTaskRecord": "docs/stage-04-agent-task.md",
+    "apps": {
+      "next": "/home/you/dev/studio-admin-next",
+      "tanstack": "/home/you/dev/studio-admin-tanstack",
+      "go": "/home/you/dev/studio-admin-go",
+      "rust": "/home/you/dev/studio-admin-rust"
+    },
+    "scopeNotes": [
+      "Next/TanStack Customers is a labelled client demo (localStorage) because those templates have no domain backend; Laravel Go/Rust Customers use real DB CRUD.",
+      "DataTable server mode is implemented in the pattern (manual props) but Customers uses client mode in all stacks at reference scale; server mode consumers fetch via their loader/props.",
+      "Gallery sidebar additions (Gallery, Customers items) are intentional visual deltas on top of the Stage 3 capture diff (mean 1.3782%)."
+    ]
+  }
+}
