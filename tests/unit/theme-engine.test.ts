@@ -75,7 +75,7 @@ test("appearance mapping roundtrip and strict validation", function () {
   const back = fromAppearance(appearance);
   assert.equal(back.value.theme_preset, "brutalist");
   assert.equal(back.value.font, "lora");
-  const bad = validateAppearancePreferences({ ...appearance, densityId: "compact" });
+  const bad = validateAppearancePreferences({ ...appearance, densityId: "cozy" });
   assert.equal(bad.value, null);
 });
 

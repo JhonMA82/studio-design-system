@@ -1,0 +1,34 @@
+npm notice run build
+npm notice run vp build
+transforming...
+
+../fonts/Geist-Variable.woff2 referenced in ../fonts/Geist-Variable.woff2 didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+../fonts/GeistMono-Variable.woff2 referenced in ../fonts/GeistMono-Variable.woff2 didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+../fonts/GeistPixel-Square.woff2 referenced in ../fonts/GeistPixel-Square.woff2 didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+../fonts/GeistSerif-Regular.woff2 referenced in ../fonts/GeistSerif-Regular.woff2 didn't resolve at build time, it will remain unchanged to be resolved at runtime
+✓ 4276 modules transformed.
+rendering chunks...
+✗ Build failed in 5.28s
+error during build:
+Build failed with 1 error:
+
+[31m[MISSING_EXPORT] [0m"GoArtwork" is not exported by "resources/js/welcome/artwork.tsx".
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m resources/js/pages/Welcome.tsx:2:10 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m2 │[0m [38;5;249mi[0m[38;5;249mm[0m[38;5;249mp[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249m{[0m[38;5;249m [0mGoArtwork[38;5;249m [0m[38;5;249m}[0m[38;5;249m [0m[38;5;249mf[0m[38;5;249mr[0m[38;5;249mo[0m[38;5;249mm[0m[38;5;249m [0m[38;5;249m"[0m[38;5;249m.[0m[38;5;249m.[0m[38;5;249m/[0m[38;5;249mw[0m[38;5;249me[0m[38;5;249ml[0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mm[0m[38;5;249me[0m[38;5;249m/[0m[38;5;249ma[0m[38;5;249mr[0m[38;5;249mt[0m[38;5;249mw[0m[38;5;249mo[0m[38;5;249mr[0m[38;5;249mk[0m[38;5;249m"[0m[38;5;249m;[0m
+ [38;5;240m  │[0m          ────┬────  
+ [38;5;240m  │[0m              ╰────── Missing export
+[38;5;246m───╯[0m
+
+    at aggregateBindingErrorsIntoJsError (file:///home/you/dev/studio-admin-rust/node_modules/vite/dist/rolldown/shared/error-CLo6EJKG.mjs:50:18)
+    at unwrapBindingResult (file:///home/you/dev/studio-admin-rust/node_modules/vite/dist/rolldown/shared/error-CLo6EJKG.mjs:20:128)
+    at #build (file:///home/you/dev/studio-admin-rust/node_modules/vite/dist/rolldown/shared/rolldown-okUv3AOP.mjs:146:34)
+    at async buildEnvironment (file:///home/you/dev/studio-admin-rust/node_modules/vite/dist/vite/node/chunks/node.js:40125:66)
+    at async Object.build (file:///home/you/dev/studio-admin-rust/node_modules/vite/dist/vite/node/chunks/node.js:40546:19)
+    at async Object.buildApp (file:///home/you/dev/studio-admin-rust/node_modules/vite/dist/vite/node/chunks/node.js:40543:153)
+    at async CAC.<anonymous> (file:///home/you/dev/studio-admin-rust/node_modules/vite/dist/vite/node/cli.js:789:3) {
+  errors: [Getter/Setter]
+}

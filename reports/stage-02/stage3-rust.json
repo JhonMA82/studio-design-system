@@ -1,0 +1,80 @@
+{
+  "app": "rust",
+  "base": "http://127.0.0.1:8000",
+  "passed": 14,
+  "total": 14,
+  "customId": "default-copy",
+  "results": [
+    {
+      "name": "studio-loads",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "duplicate-creates-custom",
+      "ok": true,
+      "detail": "id=default-copy"
+    },
+    {
+      "name": "contrast-warning-shown",
+      "ok": true,
+      "detail": "foreground/background: 1.00:1 (AA insuficiente)\nprimary-foreground/primary: 3.83:1 (AA insuficiente)\nmuted-foreground/mu"
+    },
+    {
+      "name": "undo-reverts",
+      "ok": true,
+      "detail": "#000000 -> #ffffff"
+    },
+    {
+      "name": "cancel-discards",
+      "ok": true,
+      "detail": "primary=oklch(20.5% 0 0)"
+    },
+    {
+      "name": "branding-name-applied",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "save-persists-preset-cookie",
+      "ok": true,
+      "detail": "default-copy"
+    },
+    {
+      "name": "save-persists-density",
+      "ok": true,
+      "detail": "comfortable"
+    },
+    {
+      "name": "invalid-import-rejected",
+      "ok": true,
+      "detail": "Revisar\nImport rejected: invalid theme id; invalid value dropped: light.primary; theme must define at least one token"
+    },
+    {
+      "name": "reload-custom-theme",
+      "ok": true,
+      "detail": "{\"preset\":\"default-copy\",\"primary\":\"#ff0000\",\"layout\":\"topnav\"}"
+    },
+    {
+      "name": "layout-topnav-applied",
+      "ok": true,
+      "detail": "topnav=true"
+    },
+    {
+      "name": "export-json-valid",
+      "ok": true,
+      "detail": "default-copy"
+    },
+    {
+      "name": "cross-app-import",
+      "ok": true,
+      "detail": "primary=#ff0000"
+    },
+    {
+      "name": "no-pageerrors",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "pageErrors": []
+}

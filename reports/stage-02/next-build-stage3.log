@@ -1,0 +1,34 @@
+▲ Next.js 16.5.1 (Turbopack)
+✓ Running next.config.mjs took 55ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 27.4s
+  Running TypeScript ...
+  Finished TypeScript in 48s ...
+  Collecting page data using 1 worker ...
+  Generating static pages using 1 worker (0/47) ...
+  Generating static pages using 1 worker (11/47) 
+  Generating static pages using 1 worker (23/47) 
+  Generating static pages using 1 worker (35/47) 
+Error occurred prerendering page "/icon/16". Read more: https://nextjs.org/docs/messages/prerender-error
+Error: Attempted to call AppLogo() from the server but AppLogo is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.
+    at ignore-listed frames
+Error occurred prerendering page "/icon/48". Read more: https://nextjs.org/docs/messages/prerender-error
+Error: Attempted to call AppLogo() from the server but AppLogo is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.
+    at ignore-listed frames
+Error occurred prerendering page "/icon/32". Read more: https://nextjs.org/docs/messages/prerender-error
+Error: Attempted to call AppLogo() from the server but AppLogo is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.
+    at ignore-listed frames
+Error occurred prerendering page "/apple-icon". Read more: https://nextjs.org/docs/messages/prerender-error
+Error: Attempted to call AppLogo() from the server but AppLogo is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.
+    at ignore-listed frames
+Error occurred prerendering page "/icon/128". Read more: https://nextjs.org/docs/messages/prerender-error
+Error: Attempted to call AppLogo() from the server but AppLogo is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.
+    at ignore-listed frames
+Error occurred prerendering page "/icon/192". Read more: https://nextjs.org/docs/messages/prerender-error
+Error: Attempted to call AppLogo() from the server but AppLogo is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.
+    at ignore-listed frames
+Error occurred prerendering page "/icon/512". Read more: https://nextjs.org/docs/messages/prerender-error
+Error: Attempted to call AppLogo() from the server but AppLogo is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.
+    at ignore-listed frames
+Export encountered an error on /icon/[__metadata_id__]/route: /icon/16, exiting the build.

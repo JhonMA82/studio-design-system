@@ -1,0 +1,3 @@
+npm notice run types:check
+npm notice run tsc --noEmit
+resources/js/pages/Welcome.tsx(3,10): error TS2305: Module '"../welcome/artwork"' has no exported member 'GoArtwork'.

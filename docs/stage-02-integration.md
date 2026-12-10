@@ -41,3 +41,10 @@ Rutas registradas: / -> /dashboard/default, /dashboard/{default,crm,finance,user
 - rust (~/dev/studio-admin-rust @ 2d04731): scaffold oficial + mismo overlay, frontend tsc PASS, vp build PASS tras reinstalar node_modules limpio, cargo check PASS, cargo build PASS, migrate 3, escenarios 12/12 en :8000 con SQLite local.
 Escenarios identicos en los 4: carga inicial, popover de controles, cambio de preset a brutalist, modo oscuro, fuente Inter, sidebar floating+offcanvas, contenido full-width, navbar scroll, persistencia tras reload, sync cross-tab, modo system con SO oscuro, fallback ante cookie invalida, 0 errores de pagina.
 Fuera de alcance Etapa 2 (declarado): temas dinamicos sin recompilar (Etapa 3), densidades (Etapa 3), auth/tenancy real (Etapa 6), suite visual con diff automatizado en CI (Etapa 5).
+
+## Etapa 3 (engine 0.2.0) — resultados
+- Theme Studio en /dashboard/theme-studio en los 4 stacks (packages/theme-editor copiado con rewrites por stack: Base UI en Next/TanStack, Radix en Laravel).
+- Temas dinamicos JSON v1 en localStorage (studio:themes), presets builtin inmutables, import JSON/CSS controlado y export JSON/CSS. Cross-app verificado: export Next importado en TanStack y Go; export TanStack importado en Rust; los 4 exports equivalen en tokens light/dark.
+- Densidad compact/normal/comfortable por data-density + CSS sobre data-slot/data-size (normal = sin reglas, identico a upstream). Layouts classic/floating/inset/rail/topnav/hybrid/double compuestos sobre el App Shell existente (un solo arbol de navegacion; TopNav/SecondaryNav derivados de sidebarItems). Branding global (nombre, logos, favicon, primario institucional) en localStorage validado, aplicado en sidebar/header.
+- Escenarios Etapa 3: 14/14 en los 4 stacks (reports/stage-02/stage3-*.json). Regresion visual Next Etapa 3 vs baseline Etapa 1: media 1.3782% (auth 0.0% exacto; dashboards ~1.5% por la nueva fila Theme Studio en sidebar, cambio intencional documentado).
+- Commits hermanos Etapa 3: next 393a68d, tanstack 6d3a374, go 0b59523, rust 06b818b.

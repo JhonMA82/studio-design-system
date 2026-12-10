@@ -1,0 +1,68 @@
+▲ Next.js 16.5.1 (Turbopack)
+✓ Running next.config.mjs took 54ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 8.7s
+  Running TypeScript ...
+  Finished TypeScript in 13.5s ...
+  Collecting page data using 1 worker ...
+  Generating static pages using 1 worker (0/47) ...
+  Generating static pages using 1 worker (11/47) 
+  Generating static pages using 1 worker (23/47) 
+  Generating static pages using 1 worker (35/47) 
+✓ Generating static pages using 1 worker (47/47) in 3.1s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /apple-icon
+├ ○ /auth/v1/login
+├ ○ /auth/v1/register
+├ ○ /auth/v2/login
+├ ○ /auth/v2/register
+├ ○ /chat
+├ ƒ /dashboard
+├ ƒ /dashboard/[...not-found]
+├ ƒ /dashboard/academy
+├ ƒ /dashboard/analytics
+├ ƒ /dashboard/analytics-v1
+├ ƒ /dashboard/calendar
+├ ƒ /dashboard/chat
+├ ƒ /dashboard/coming-soon
+├ ƒ /dashboard/crm
+├ ƒ /dashboard/crm-v1
+├ ƒ /dashboard/crypto
+├ ƒ /dashboard/default
+├ ƒ /dashboard/default-v1
+├ ƒ /dashboard/ecommerce
+├ ƒ /dashboard/file-manager
+├ ƒ /dashboard/finance
+├ ƒ /dashboard/finance-v1
+├ ƒ /dashboard/hr
+├ ƒ /dashboard/infrastructure
+├ ƒ /dashboard/invoice
+├ ƒ /dashboard/kanban
+├ ƒ /dashboard/logistics
+├ ƒ /dashboard/mail
+├ ƒ /dashboard/patient-monitoring
+├ ƒ /dashboard/productivity
+├ ƒ /dashboard/products
+├ ƒ /dashboard/profile
+├ ƒ /dashboard/roles
+├ ƒ /dashboard/tasks
+├ ƒ /dashboard/theme-studio
+├ ƒ /dashboard/users
+├   /icon/[__metadata_id__]
+│ ├ ● /icon/16
+│ ├ ● /icon/32
+│ ├ ● /icon/48
+│ └ ● [+3 more paths]
+├ ƒ /mail
+└ ○ /unauthorized
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

@@ -1,0 +1,31 @@
+✔ defaults and parse valid/invalid (3.330708ms)
+✔ fonts: 19 unique ids (0.549715ms)
+✔ builtin presets seed matches upstream primaries (2.700187ms)
+✔ sanitize drops unknown keys and invalid values with issues (1.81803ms)
+✔ resolver precedence defaults < app < user < preview, invalid replaced by lower valid (1.87298ms)
+✔ migration v0 cookie-map and future version safety (1.418746ms)
+✔ appearance mapping roundtrip and strict validation (1.028316ms)
+✔ memory adapter clone isolation and reset (0.967991ms)
+✔ cookie adapter roundtrip + cross-tab mirror + invalid cookie ignored on load sanitize (2.234954ms)
+✔ localStorage adapter and quota failure propagation (1.631833ms)
+✔ server transport adapter retries once then succeeds; load failure returns null (1.43076ms)
+✔ boot script: valid cookie applies preset+dark+colorScheme (8.952263ms)
+✔ boot script: malicious/invalid values fall back to defaults (2.138359ms)
+✔ boot script: system mode resolves via matchMedia and cross-tab mirror fallback (2.088911ms)
+✔ theme definition valid + builtin immutable + invalid values dropped/rejected (5.791147ms)
+✔ json import roundtrip + flat token import + oversize rejection (1.287058ms)
+✔ css import allowlist: :root/.dark ok, @import/url rejected (2.237986ms)
+✔ css export emits preset selectors (0.983879ms)
+✔ contrast known ratios (4.567369ms)
+✔ branding validation: logo data urls and primary color (1.31763ms)
+✔ custom themes storage roundtrip registers ids for parsePreference (1.443731ms)
+✔ density/layout defaults migrate from stage2 stored prefs (1.03882ms)
+✔ boot applies custom theme tokens and accepts custom id, rejects hostile token values (10.831673ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 456.571774

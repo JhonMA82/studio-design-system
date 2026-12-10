@@ -1,0 +1,78 @@
+{
+  "stage": 3,
+  "gate": "G3",
+  "status": "PASSED",
+  "testedCommit": "789f54248cd9a64ff5149ae0cd058e01ae815442",
+  "generatedAt": "2026-12-10T03:00:28.109Z",
+  "checks": {
+    "engineTypecheck": "PASSED",
+    "engineTests23": "PASSED",
+    "engineIdenticalIn4Apps": "PASSED",
+    "themeEditorIn4Apps": "PASSED",
+    "scenariosNext": "PASSED",
+    "scenariosTanstack": "PASSED",
+    "scenariosGo": "PASSED",
+    "scenariosRust": "PASSED",
+    "nextBuild": "PASSED",
+    "tanstackBuild": "PASSED",
+    "goBuild": "PASSED",
+    "rustBuild": "PASSED",
+    "engineFrameworkFree": "PASSED",
+    "laravelPortsFreeOfNextTanstack": "PASSED",
+    "crossAppExportEquivalence": "PASSED",
+    "visualRegressionDocumented": "PASSED"
+  },
+  "blockers": [],
+  "evidence": {
+    "engineManifest": "docs/stage-02-engine-manifest.json",
+    "engineVersion": "0.2.0",
+    "scenarios": [
+      {
+        "app": "next",
+        "passed": 14,
+        "total": 14,
+        "customId": "default-copy"
+      },
+      {
+        "app": "tanstack",
+        "passed": 14,
+        "total": 14,
+        "customId": "default-copy"
+      },
+      {
+        "app": "go",
+        "passed": 14,
+        "total": 14,
+        "customId": "default-copy"
+      },
+      {
+        "app": "rust",
+        "passed": 14,
+        "total": 14,
+        "customId": "default-copy"
+      }
+    ],
+    "crossAppExports": [
+      "default-copy",
+      "default-copy",
+      "default-copy",
+      "default-copy"
+    ],
+    "nextVisualMeanDiffPctStage3": 1.3782,
+    "engineHits": [],
+    "goImportHits": [],
+    "rustImportHits": [],
+    "apps": {
+      "next": "/home/you/dev/studio-admin-next",
+      "tanstack": "/home/you/dev/studio-admin-tanstack",
+      "go": "/home/you/dev/studio-admin-go",
+      "rust": "/home/you/dev/studio-admin-rust"
+    },
+    "scopeNotes": [
+      "Layout mode changes apply on reload/next navigation for server-read layouts (Next RSC, TanStack loader re-runs on load); TanStack also overrides live from store after sync.",
+      "Portal contents (Dialog/Select/Tooltip) inherit root vars, not scoped preview vars; Theme Studio documents this and offers Vista previa en la app.",
+      "Duplicate of a builtin captures computed tokens of the current mode; the other mode starts from engine default tokens.",
+      "Branding logos/favicons stored as validated data URLs in localStorage (Stage 6 moves org branding to backend storage)."
+    ]
+  }
+}

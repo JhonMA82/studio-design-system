@@ -1,5 +1,5 @@
 {
-  "engineFiles": 14,
+  "engineFiles": 20,
   "identicalToCentral": {
     "central": true,
     "next": true,
@@ -9,40 +9,46 @@
   },
   "perApp": {
     "central": {
-      "files": 14,
+      "files": 20,
       "match": true
     },
     "next": {
-      "files": 14,
+      "files": 20,
       "match": true
     },
     "tanstack": {
-      "files": 14,
+      "files": 20,
       "match": true
     },
     "go": {
-      "files": 14,
+      "files": 20,
       "match": true
     },
     "rust": {
-      "files": 14,
+      "files": 20,
       "match": true
     }
   },
   "files": {
-    "bootstrap/boot-script.ts": "f1f7ac033aba4e7e333127275dd9978e1f8cb6c8796ce699ec552da817f5f4c8",
-    "contracts/fonts.ts": "542eaa05f2c7795e712c1062d3f1b012caaa8324f9a3456b924005413a168e54",
-    "contracts/layout.ts": "0234e55a523dc91b8abe35d072d74c32903e345e7b47eec5cbc906b9ebc8bbd5",
-    "contracts/preferences.ts": "7526a43671e2a148c55d2ce4f597e9f259f677e6bdb631651268ed7cf8e316f2",
-    "contracts/themes.ts": "8ebd80810bd008b7d4ee5c5401dae22329b97d7e2a196d55f343c879b4aadb10",
-    "index.ts": "5a0e7092dc8bea93ef480280235d9bca088fbdcb6193ff5ac5192e770be72127",
+    "accessibility/contrast.ts": "8a7324003316e3fe8db84b3e57af0c3c741564ffa2f3ccddcb808d6ffdf341ec",
+    "bootstrap/boot-script.ts": "e20a3b22b08d78284c59a081b7fea846c3f575fa179b50e84f1767d62241c2e5",
+    "branding/branding.ts": "9713c73aa3b6bb6d6581c697f6eed578961327c2c9fc08a655902c54141c1495",
+    "contracts/fonts.ts": "73d165efc5060f64de6039cd377cbffecd5b049362d5d4d6258c91bd7f16c0ab",
+    "contracts/layout.ts": "92a3e8c6013e4f942629406d1c9a8d0a420e4a2c54102cd3513043216c4fac67",
+    "contracts/preferences.ts": "55d085381f3f051f925669e36efaae3a349842156aa900a398cb40ca9ca45cd2",
+    "contracts/themes.ts": "5906577547f7d0aa8d8278ecef46e349854326648e4869389fc7181fd2787126",
+    "index.ts": "c828b6b07e1d352330e939d6e99c67183b8fa9c3fe48068d15d5852f29ba36ae",
+    "io/theme-io.ts": "f5e108b8827f077ef03a5d0caedcb6938d56019d9199ace5809e97488f2db64c",
     "persistence/adapters.ts": "b34c48e6a1d128a4d1ddb3b776f3d64cd4a7cb25ec723279037a1c8fbe715367",
+    "persistence/custom-themes.ts": "1cc54242e974782d672d8a0f392ebd2cda8f2ddbbe2a3c40a5e30a6b446637f3",
     "persistence/persist.ts": "ecbc9ab8c04bcf3c1fc18126052bfed71ddea0781e4aa83a27969cd6d0a57ef7",
-    "react/provider.tsx": "5e915205c1f76286bae6666cb6f9bb9cd76c2f0bf168cdde8cfb029274b3ef44",
+    "react/branding.ts": "e8d978bab9005867f5893ffaaac370837b34f6b8358a8978dfed284fce996abd",
+    "react/provider.tsx": "9368c1b88ac03bf675c4e46b7d5da87011b8c4cea14b5e24e56532e9eaa52116",
     "registry/theme-registry.ts": "8050cf4e51c7a5cd73261524e603b147346372e089dc52988a3f491ae216d2aa",
-    "resolver/resolve.ts": "0ed966a70a1e9322f75dba05638f6a78f70bebcf680f475dbbd1af6a38c5fbc2",
-    "runtime/apply.ts": "0332d1d2d776d43bee413d5024552e7ef39420ab0037cfb34471eb95225e2925",
-    "store/preferences-store.ts": "441cb9690286d3584991a52898d3797573408ea66fd0470cfcaf4ee70ebb5781",
-    "validation/validate.ts": "91529101ff23ec4d5fa956ef3316da9da5e0a05af2e0f6e72900b5ea084f9451"
+    "resolver/resolve.ts": "a66d0bf7f40e0a4b61e699e4c38f256f68146ae4c70deedc6cda445d36cea5df",
+    "runtime/apply.ts": "9512bea01b03764f51f49cbcb396f3d5f2f91898ac2406bcedf1f0cf84ffca0d",
+    "store/preferences-store.ts": "b2953fb409f5b11e5eb6a9737d83bce399743fa308c5a57350db20b8a7b6063e",
+    "validation/theme-definition.ts": "9e4d531c8cbb2173b737f48a1e1c7c61a4e866c3a5af50710aa1a976ffdcedf0",
+    "validation/validate.ts": "e9a1a0204bdf50a882cb0877385c35b2558b40db066816ac9f895f935bb79cfb"
   }
 }
