@@ -154,6 +154,7 @@ test("boot applies custom theme tokens and accepts custom id, rejects hostile to
   assert.equal(light.styleProps.get("--radius"), "1rem");
   const dark = runBoot({ cookie: "theme_preset=acme; theme_mode=dark", local: { "studio:themes": themes }, prefersDark: false });
   assert.equal(dark.styleProps.get("--primary"), "#00ff00");
+  assert.ok(String(light.styleProps.get("--app-font-sans")).indexOf("Geist") >= 0);
   const hostile = JSON.stringify([{ schemaVersion: 1, id: "acme", name: "Acme", tokens: { light: { primary: "url(https://evil)", background: "#ffffff" }, dark: {}, shared: {} } }]);
   const h = runBoot({ cookie: "theme_preset=acme", local: { "studio:themes": hostile }, prefersDark: false });
   assert.equal(h.styleProps.has("--primary"), false);

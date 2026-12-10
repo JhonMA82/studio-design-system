@@ -61,7 +61,8 @@ async function main() {
     await page.getByRole("option", { name: "Inter", exact: true }).first().click({ timeout: 8000 });
     await page.waitForTimeout(700);
     a = await attrs();
-    record("font-change-inter", a.font === "inter", JSON.stringify(a));
+    const famOk = await page.evaluate(function () { return getComputedStyle(document.body).fontFamily.indexOf("Inter") >= 0; });
+    record("font-change-inter", a.font === "inter" && famOk, JSON.stringify(a) + " familyInter=" + famOk);
     // sidebar variant floating + collapsible offcanvas + content full-width + navbar scroll
     await ensureControls();
     await page.locator("button[aria-label=\"Toggle floating\"]").click({ timeout: 8000 });
