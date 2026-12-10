@@ -31,13 +31,13 @@
   },
   "files": {
     "accessibility/contrast.ts": "6975efcde6129f9a2a5426cc4ef27866126bd828477ca17eb15cba47f1b19d99",
-    "bootstrap/boot-script.ts": "e20a3b22b08d78284c59a081b7fea846c3f575fa179b50e84f1767d62241c2e5",
+    "bootstrap/boot-script.ts": "64205b3da98a0b30ebceeefd3008c8fc2e215cc6fc33453514cc332790e3f546",
     "branding/branding.ts": "2657d03ae1e62c5946ca0d0ce1707156e875ee8157d7af3f3d352a44d0d28254",
     "contracts/fonts.ts": "73d165efc5060f64de6039cd377cbffecd5b049362d5d4d6258c91bd7f16c0ab",
-    "contracts/layout.ts": "92a3e8c6013e4f942629406d1c9a8d0a420e4a2c54102cd3513043216c4fac67",
-    "contracts/preferences.ts": "55d085381f3f051f925669e36efaae3a349842156aa900a398cb40ca9ca45cd2",
-    "contracts/themes.ts": "db37a3de920748493cb3ae25071af3ced721622ac63f3763eaa1006673e48516",
-    "index.ts": "097ca16c8822a924230dfc25fc148a0315c2ae171905663ee5f04cd2dccda4b1",
+    "contracts/layout.ts": "0f72ff057d8c2d9f6069d2011956e0b3bf0eed5813d95d4b9d1441a90a41be20",
+    "contracts/preferences.ts": "ba22c1d4fba7eadd3da568d2144a22cc94325da5b294809a0fef1f001fe3d3a6",
+    "contracts/themes.ts": "df6ecad952c83940b1ce93e3d863d3d46aa079086e5588f01a822aca500c9370",
+    "index.ts": "77b7ee641f02f103f2f8df826aa366d57b1cf5445d538dcb983cf642c99f30dd",
     "io/theme-io.ts": "c6682b6b14af5a84a9cd54df4de87966b019c8de6007abbd3ba67839d1010729",
     "persistence/adapters.ts": "bd8a010d7dc75ad6db627fe394b21eed9b6cfe7fffa8f824e31bb2c0efec314d",
     "persistence/custom-themes.ts": "beab118629e308939e8f6eaa7164802659d6bcad1acd416a1d49a3e8e7a9bd86",
@@ -45,10 +45,10 @@
     "react/branding.ts": "e8d978bab9005867f5893ffaaac370837b34f6b8358a8978dfed284fce996abd",
     "react/provider.tsx": "9368c1b88ac03bf675c4e46b7d5da87011b8c4cea14b5e24e56532e9eaa52116",
     "registry/theme-registry.ts": "8050cf4e51c7a5cd73261524e603b147346372e089dc52988a3f491ae216d2aa",
-    "resolver/resolve.ts": "a66d0bf7f40e0a4b61e699e4c38f256f68146ae4c70deedc6cda445d36cea5df",
+    "resolver/resolve.ts": "31db64056211274b6b74c647a951b6d7c75d81e2f315639d8f2173d91d544afa",
     "runtime/apply.ts": "9512bea01b03764f51f49cbcb396f3d5f2f91898ac2406bcedf1f0cf84ffca0d",
     "store/preferences-store.ts": "b2953fb409f5b11e5eb6a9737d83bce399743fa308c5a57350db20b8a7b6063e",
-    "validation/theme-definition.ts": "9e4d531c8cbb2173b737f48a1e1c7c61a4e866c3a5af50710aa1a976ffdcedf0",
-    "validation/validate.ts": "e9a1a0204bdf50a882cb0877385c35b2558b40db066816ac9f895f935bb79cfb"
+    "validation/theme-definition.ts": "47f494be04a84b605eb00bcfc657eed53d7f8e2d99ceb82a8155811751ffb34a",
+    "validation/validate.ts": "0d7f76029076340d2fcd50d00b2252a1fc684ffe752c682bd2a8459b5f273eac"
   }
 }

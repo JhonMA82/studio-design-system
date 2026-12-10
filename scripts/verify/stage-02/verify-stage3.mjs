@@ -9,7 +9,7 @@ const engineTsc = sh("cd " + ROOT + " && ./node_modules/typescript/bin/tsc -p pa
 checks.engineTypecheck = engineTsc.ok ? "PASSED" : "FAILED";
 writeFileSync(ROOT + "/reports/stage-02/engine-tsc-stage3.log", engineTsc.out);
 const testCompile = sh("cd " + ROOT + " && rm -rf .test-dist && ./node_modules/typescript/bin/tsc --ignoreDeprecations 6.0 --types node --module commonjs --target es2022 --moduleResolution node --esModuleInterop --skipLibCheck --strict --jsx react-jsx --outDir .test-dist packages/theme-engine/src/index.ts packages/theme-engine/src/store/preferences-store.ts tests/unit/theme-engine.test.ts tests/unit/theme-studio-engine.test.ts && printf '{\"type\":\"commonjs\"}\n' > .test-dist/package.json && node --test .test-dist/tests/unit/theme-engine.test.js .test-dist/tests/unit/theme-studio-engine.test.js");
-checks.engineTests23 = testCompile.ok && testCompile.out.indexOf("pass 23") >= 0 ? "PASSED" : "FAILED";
+checks.engineTests23 = testCompile.ok && testCompile.out.indexOf("pass 24") >= 0 ? "PASSED" : "FAILED";
 writeFileSync(ROOT + "/reports/stage-02/engine-tests-stage3.log", testCompile.out);
 const manifestRun = sh("python3 " + ROOT + "/scripts/verify/stage-02/engine-manifest.py");
 const manifest = readJson(ROOT + "/docs/stage-02-engine-manifest.json");
@@ -23,7 +23,7 @@ const editorPaths = {
 checks.themeEditorIn4Apps = Object.values(editorPaths).every(function (p) { return existsSync(p); }) ? "PASSED" : "FAILED";
 function scenarioCheck(label) {
   const s = readJson(ROOT + "/reports/stage-02/stage3-" + label + ".json");
-  return s && s.passed === 14 && s.total === 14 && s.pageErrors.length === 0 ? "PASSED" : "FAILED";
+  return s && s.passed === 19 && s.total === 19 && s.pageErrors.length === 0 ? "PASSED" : "FAILED";
 }
 checks.scenariosNext = scenarioCheck("next");
 checks.scenariosTanstack = scenarioCheck("tanstack");

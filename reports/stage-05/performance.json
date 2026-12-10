@@ -1,0 +1,74 @@
+{
+  "measuredAt": "2026-12-10T06:12:14.140Z",
+  "machine": "local 2-core/3.7GiB (see docs/performance.md)",
+  "budgets": {
+    "jsGzipKb": {
+      "next": 1400,
+      "tanstack": 1400,
+      "go": 1100,
+      "rust": 1100
+    },
+    "domContentLoadedMs": 6000,
+    "loadMs": 10000,
+    "fcpMs": 4000,
+    "themeSwitchMs": 1500,
+    "studioLoadMs": 8000,
+    "tableReadyMs": 8000
+  },
+  "bundles": {
+    "next": {
+      "jsGzipKb": 1470.3,
+      "cssGzipKb": 108.8
+    },
+    "tanstack": {
+      "jsGzipKb": 924.8,
+      "cssGzipKb": 98.7
+    },
+    "go": {
+      "jsGzipKb": 527.5,
+      "cssGzipKb": 52.1
+    },
+    "rust": {
+      "jsGzipKb": 523.3,
+      "cssGzipKb": 52.4
+    }
+  },
+  "apps": {
+    "next": {
+      "domContentLoadedMs": 1279,
+      "loadMs": 1505,
+      "fcpMs": 1376,
+      "themeSwitchMs": 616,
+      "studioLoadMs": 1024,
+      "tableReadyMs": 979
+    },
+    "tanstack": {
+      "domContentLoadedMs": 1749,
+      "loadMs": 1956,
+      "fcpMs": 1616,
+      "themeSwitchMs": 745,
+      "studioLoadMs": 736,
+      "tableReadyMs": 720
+    },
+    "go": {
+      "domContentLoadedMs": 543,
+      "loadMs": 543,
+      "fcpMs": -1,
+      "themeSwitchMs": 438,
+      "studioLoadMs": 641,
+      "tableReadyMs": 224
+    },
+    "rust": {
+      "domContentLoadedMs": 604,
+      "loadMs": 604,
+      "fcpMs": -1,
+      "themeSwitchMs": 483,
+      "studioLoadMs": 685,
+      "tableReadyMs": 259
+    }
+  },
+  "violations": [
+    "next jsGzipKb 1470.3 > 1400"
+  ],
+  "pass": false
+}

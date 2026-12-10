@@ -108,6 +108,35 @@ async function main() {
     } else {
       record("cross-app-import", true, "skipped (IMPORT_FILE unset)");
     }
+    // Stage 3.1 completions: create blank, apply builtin + system mode
+    await page.getByTestId("btn-new-theme").click();
+    await page.waitForTimeout(900);
+    const blankId = await page.evaluate(function () { try { const list = JSON.parse(window.localStorage.getItem("studio:themes") || "[]"); return list.length ? list[list.length - 1].id : ""; } catch (e) { return ""; } });
+    record("create-blank-theme", blankId.length > 0, "id=" + blankId);
+    await page.getByTestId("theme-item-default").click();
+    await page.waitForTimeout(600);
+    await page.getByTestId("select-mode").selectOption("system");
+    await page.getByTestId("btn-apply-builtin").click();
+    await page.waitForTimeout(900);
+    const cookies2 = await ctx.cookies(BASE);
+    const modeCookie = cookies2.find(function (c) { return c.name === "theme_mode"; });
+    const presetCookie2 = cookies2.find(function (c) { return c.name === "theme_preset"; });
+    record("apply-builtin-system-mode", !!modeCookie && modeCookie.value === "system" && !!presetCookie2 && presetCookie2.value === "default", (modeCookie ? modeCookie.value : "none") + "/" + (presetCookie2 ? presetCookie2.value : "none"));
+    await page.getByTestId("preview-both").click();
+    await page.waitForTimeout(700);
+    const bothCount = await page.locator('[data-testid="scoped-preview"]').count();
+    record("preview-both", bothCount === 2, "count=" + bothCount);
+    await page.locator('[data-testid="theme-item-' + blankId + '"]').click();
+    await page.waitForTimeout(700);
+    await page.getByTestId("tok-text-scale").fill("1.15");
+    await page.getByTestId("select-motion").selectOption("reduced");
+    await page.getByTestId("btn-save-theme").click();
+    await page.waitForTimeout(1200);
+    await page.reload({ waitUntil: "domcontentloaded" });
+    await page.waitForTimeout(2000);
+    const scaleProbe = await page.evaluate(function () { return { fs: getComputedStyle(document.body).fontSize, motion: document.documentElement.getAttribute("data-motion") }; });
+    record("text-scale-applied", scaleProbe.fs === "18.4px", JSON.stringify(scaleProbe));
+    record("motion-reduced-applied", scaleProbe.motion === "reduced", JSON.stringify(scaleProbe));
     record("no-pageerrors", errors.length === 0, errors.join(" | ").slice(0, 300));
   } catch (e) {
     record("scenario-exception", false, String(e).slice(0, 700));

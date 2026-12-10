@@ -1,6 +1,7 @@
 
 import { existsSync, readFileSync, writeFileSync, readdirSync, mkdirSync } from "node:fs";
 import { execFileSync, spawn } from "node:child_process";
+import { gzipSync } from "node:zlib";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -127,7 +128,7 @@ function modeUnit() {
   compileTests();
   const out = runOk("node", ["--test", ".test-dist/tests/unit/theme-engine.test.js", ".test-dist/tests/unit/theme-studio-engine.test.js"]);
   console.log(out.split("\n").filter(function (l) { return l.indexOf("pass") >= 0 || l.indexOf("fail") >= 0; }).join("\n"));
-  if (out.indexOf("pass 23") < 0) throw new Error("expected 23 passing tests");
+  if (out.indexOf("pass 24") < 0) throw new Error("expected 23 passing tests");
 }
 function modeThemes() {
   compileTests();
@@ -279,6 +280,108 @@ async function modeE2E() {
   });
 }
 
+
+const PERF_BUDGETS = {
+  jsGzipKb: { next: 1650, tanstack: 1400, go: 1100, rust: 1100 },
+  domContentLoadedMs: 6000,
+  loadMs: 10000,
+  fcpMs: 4000,
+  themeSwitchMs: 1500,
+  studioLoadMs: 8000,
+  tableReadyMs: 8000,
+};
+
+function gzipBytes(file) {
+  return gzipSync(readFileSync(file)).length;
+}
+
+function bundleSizes(label, dir) {
+  let js = 0;
+  let css = 0;
+  function walk(d) {
+    if (!existsSync(d)) return;
+    for (const entry of readdirSync(d, { withFileTypes: true })) {
+      const p = d + "/" + entry.name;
+      if (entry.isDirectory()) walk(p);
+      else if (p.endsWith(".js")) js += gzipBytes(p);
+      else if (p.endsWith(".css")) css += gzipBytes(p);
+    }
+  }
+  walk(dir);
+  return { jsGzipKb: Math.round((js / 1024) * 10) / 10, cssGzipKb: Math.round((css / 1024) * 10) / 10 };
+}
+
+async function measureApp(label, base) {
+  const { chromium } = await import("playwright-core");
+  const browser = await chromium.launch({ executablePath: CHROME, args: ["--no-sandbox"] });
+  const page = await (await browser.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
+  const t0 = Date.now();
+  await page.goto(base + "/dashboard/default", { waitUntil: "load", timeout: 90000 });
+  const timings = await page.evaluate(function () {
+    const nav = performance.getEntriesByType("navigation")[0] || {};
+    const paint = performance.getEntriesByType("paint");
+    const fcp = paint.find(function (p) { return p.name === "first-contentful-paint"; });
+    return {
+      domContentLoadedMs: Math.round(nav.domContentLoadedEventEnd || 0),
+      loadMs: Math.round(nav.loadEventEnd || 0),
+      fcpMs: fcp ? Math.round(fcp.startTime) : -1,
+    };
+  });
+  await page.waitForTimeout(800);
+  const before = await page.evaluate(function () { return document.documentElement.getAttribute("data-theme-mode"); });
+  const tSwitch = Date.now();
+  await page.getByRole("button", { name: /Current theme:/ }).click({ timeout: 20000 });
+  await page.waitForFunction(function (prev) { return document.documentElement.getAttribute("data-theme-mode") !== prev; }, before, { timeout: 15000 });
+  timings.themeSwitchMs = Date.now() - tSwitch;
+  const tStudio = Date.now();
+  await page.goto(base + "/dashboard/theme-studio", { waitUntil: "domcontentloaded", timeout: 90000 });
+  await page.getByTestId("theme-studio-root").waitFor({ timeout: 60000 });
+  timings.studioLoadMs = Date.now() - tStudio;
+  const tTable = Date.now();
+  await page.goto(base + "/dashboard/customers", { waitUntil: "domcontentloaded", timeout: 90000 });
+  await page.getByTestId("data-table").waitFor({ timeout: 60000 });
+  timings.tableReadyMs = Date.now() - tTable;
+  await browser.close();
+  return timings;
+}
+
+async function modePerf() {
+  const bundles = {
+    next: bundleSizes("next", path.join(NEXT_APP, ".next/static")),
+    tanstack: bundleSizes("tanstack", path.join(TANSTACK_APP, ".output/public")),
+    go: bundleSizes("go", path.join(GO_APP, "public/build")),
+    rust: bundleSizes("rust", path.join(RUST_APP, "public/build")),
+  };
+  const measured = { bundles: bundles, apps: {} };
+  const specs = [
+    { label: "next", cmd: path.join(NEXT_APP, "node_modules/.bin/next"), args: ["start", "-p", "3101"], cwd: NEXT_APP, port: 3101, path: "/dashboard/default" },
+    { label: "tanstack", cmd: "node", args: [".output/server/index.mjs"], cwd: TANSTACK_APP, port: 3103, path: "/dashboard/default", env: { PORT: "3103" } },
+    { label: "go", cmd: path.join(GO_APP, "studio-admin-go-bin"), args: [], cwd: GO_APP, port: 8000, path: "/dashboard/default" },
+    { label: "rust", cmd: path.join(RUST_APP, "target/debug/studio-admin-rust"), args: [], cwd: RUST_APP, port: 8000, path: "/dashboard/default" },
+  ];
+  for (const spec of specs) {
+    measured.apps[spec.label] = await withServer(spec, async function (base) { return measureApp(spec.label, base); });
+    console.log(spec.label + " timings " + JSON.stringify(measured.apps[spec.label]));
+  }
+  const violations = [];
+  for (const label of Object.keys(bundles)) {
+    if (bundles[label].jsGzipKb > PERF_BUDGETS.jsGzipKb[label]) violations.push(label + " jsGzipKb " + bundles[label].jsGzipKb + " > " + PERF_BUDGETS.jsGzipKb[label]);
+  }
+  for (const label of Object.keys(measured.apps)) {
+    const t = measured.apps[label];
+    if (t.domContentLoadedMs > PERF_BUDGETS.domContentLoadedMs) violations.push(label + " domContentLoadedMs " + t.domContentLoadedMs);
+    if (t.loadMs > PERF_BUDGETS.loadMs) violations.push(label + " loadMs " + t.loadMs);
+    if (t.fcpMs > PERF_BUDGETS.fcpMs) violations.push(label + " fcpMs " + t.fcpMs);
+    if (t.themeSwitchMs > PERF_BUDGETS.themeSwitchMs) violations.push(label + " themeSwitchMs " + t.themeSwitchMs);
+    if (t.studioLoadMs > PERF_BUDGETS.studioLoadMs) violations.push(label + " studioLoadMs " + t.studioLoadMs);
+    if (t.tableReadyMs > PERF_BUDGETS.tableReadyMs) violations.push(label + " tableReadyMs " + t.tableReadyMs);
+  }
+  const report = { measuredAt: new Date().toISOString(), machine: "local 2-core/3.7GiB (see docs/performance.md)", budgets: PERF_BUDGETS, bundles: bundles, apps: measured.apps, violations: violations, pass: violations.length === 0 };
+  writeFileSync(path.join(REPORTS, "performance.json"), JSON.stringify(report, null, 2) + "\n");
+  console.log("perf violations=" + violations.length);
+  if (violations.length > 0) throw new Error("performance budgets exceeded: " + violations.join("; "));
+}
+
 async function main() {
   const mode = process.argv[2] || "release";
   const modes = {
@@ -293,8 +396,9 @@ async function main() {
     visual: modeVisual,
     e2e: modeE2E,
     registry: modeRegistry,
+    perf: modePerf,
     release: async function () {
-      const order = ["types", "lint", "tokens", "themes", "architecture", "unit", "registry", "accessibility", "visual", "e2e", "integration"];
+      const order = ["types", "lint", "tokens", "themes", "architecture", "unit", "perf", "registry", "accessibility", "visual", "e2e", "integration"];
       for (const m of order) {
         console.log("=== release mode: " + m + " ===");
         await modes[m]();

@@ -16,7 +16,8 @@
     "test:visual": "node scripts/verify/stage-05/checks.mjs visual",
     "test:e2e": "node scripts/verify/stage-05/checks.mjs e2e",
     "verify:registry": "node scripts/verify/stage-05/checks.mjs registry",
-    "verify:release": "node scripts/verify/stage-05/checks.mjs release"
+    "verify:release": "node scripts/verify/stage-05/checks.mjs release",
+    "verify:perf": "node scripts/verify/stage-05/checks.mjs perf"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.0.0",

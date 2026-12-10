@@ -117,7 +117,7 @@ mkdirSync(REG_DIR, { recursive: true });
 writeFileSync(path.join(REG_DIR, "registry.json"), JSON.stringify(registry, null, 2) + "\n");
 console.log("wrote registry.json items=" + registry.items.length + " engineFiles=" + engineFiles.length + " patternFiles=" + patternFiles.length);
 
-if (!existsSync(SHADCN_BIN)) throw new Error("shadcn binary not found: " + SHADCN_BIN + " (set SHADCN_BIN or install shadcn 4.24.1)");
+if (SHADCN_BIN.indexOf("/") >= 0 && !existsSync(SHADCN_BIN)) throw new Error("shadcn binary not found: " + SHADCN_BIN + " (set SHADCN_BIN or install shadcn 4.24.1)");
 mkdirSync(OUT_DIR, { recursive: true });
 const out = execFileSync(SHADCN_BIN, ["build", "registry.json", "-o", OUT_DIR, "-c", REG_DIR], { encoding: "utf8" });
 console.log(out);

@@ -160,3 +160,17 @@ test("boot applies custom theme tokens and accepts custom id, rejects hostile to
   assert.equal(h.styleProps.has("--primary"), false);
   assert.equal(h.styleProps.get("--background"), "#ffffff");
 });
+test("stage 3.1 tokens: numeric validation, pending/chart defaults, motion preference migration", function () {
+  const ok = validateThemeDefinition({ schemaVersion: 1, id: "numeric", name: "Numeric", tokens: { light: { "text-scale": "1.15", "motion-duration": "200ms", "disabled-opacity": "0.4", "font-weight-medium": "600", pending: "#123456" }, dark: {}, shared: {} } });
+  assert.ok(ok.value);
+  const bad = validateThemeDefinition({ schemaVersion: 1, id: "numeric2", name: "Bad", tokens: { light: { "text-scale": "2", "motion-duration": "5s", "font-weight-bold": "1000" }, dark: {}, shared: {} } });
+  assert.ok(bad.value);
+  assert.equal(bad.value && bad.value.tokens.light["text-scale"], undefined);
+  assert.equal(bad.value && bad.value.tokens.light["motion-duration"], undefined);
+  const resolved = resolvePreferences([{ theme_preset: "brutalist" }]);
+  assert.equal(resolved.motion, "system");
+  assert.equal(resolved.density, "normal");
+  assert.ok(String(DEFAULT_TOKENS_LIGHT["chart-grid"]).length > 0);
+  assert.ok(String(DEFAULT_TOKENS_LIGHT["pending"]).length > 0);
+});
+
