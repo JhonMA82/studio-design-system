@@ -1,3 +1,8 @@
+---
+name: studio-theme
+description: "Theme Engine preferences, dynamic themes, Theme Studio, import/export."
+---
+
 # Skill: studio-theme
 
 ## Purpose

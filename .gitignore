@@ -3,3 +3,4 @@ node_modules/
 .next/
 .test-dist/
 registry/.staging/
+reports/stage-01/current/

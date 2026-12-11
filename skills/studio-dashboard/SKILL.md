@@ -1,3 +1,8 @@
+---
+name: studio-dashboard
+description: "Compose dashboards from StatCard/MetricCard/ChartContainer/DashboardGrid/ActivityFeed patterns and host charts."
+---
+
 # Skill: studio-dashboard
 
 ## Purpose

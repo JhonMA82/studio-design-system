@@ -1,0 +1,2014 @@
+{
+  "browser": "159.0.8154.6",
+  "routes": {
+    "next": [
+      {
+        "route": "/",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/landing.png"
+      },
+      {
+        "route": "/auth/v1/login",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/auth-v1-login.png"
+      },
+      {
+        "route": "/auth/v1/register",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/auth-v1-register.png"
+      },
+      {
+        "route": "/auth/v2/login",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/auth-v2-login.png"
+      },
+      {
+        "route": "/auth/v2/register",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/auth-v2-register.png"
+      },
+      {
+        "route": "/chat",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/chat.png"
+      },
+      {
+        "route": "/dashboard/analytics-v1",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-analytics-v1.png"
+      },
+      {
+        "route": "/dashboard/crm-v1",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-crm-v1.png"
+      },
+      {
+        "route": "/dashboard/default-v1",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-default-v1.png"
+      },
+      {
+        "route": "/dashboard/finance-v1",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-finance-v1.png"
+      },
+      {
+        "route": "/dashboard/academy",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-academy.png"
+      },
+      {
+        "route": "/dashboard/analytics",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-analytics.png"
+      },
+      {
+        "route": "/dashboard/calendar",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-calendar.png"
+      },
+      {
+        "route": "/dashboard/chat",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-chat.png"
+      },
+      {
+        "route": "/dashboard/coming-soon",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-coming-soon.png"
+      },
+      {
+        "route": "/dashboard/crm",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-crm.png"
+      },
+      {
+        "route": "/dashboard/crypto",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-crypto.png"
+      },
+      {
+        "route": "/dashboard/customers",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-customers.png"
+      },
+      {
+        "route": "/dashboard/default",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-default.png"
+      },
+      {
+        "route": "/dashboard/ecommerce",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-ecommerce.png"
+      },
+      {
+        "route": "/dashboard/file-manager",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-file-manager.png"
+      },
+      {
+        "route": "/dashboard/finance",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-finance.png"
+      },
+      {
+        "route": "/dashboard/gallery",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-gallery.png"
+      },
+      {
+        "route": "/dashboard/hr",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-hr.png"
+      },
+      {
+        "route": "/dashboard/infrastructure",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-infrastructure.png"
+      },
+      {
+        "route": "/dashboard/invoice",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-invoice.png"
+      },
+      {
+        "route": "/dashboard/kanban",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-kanban.png"
+      },
+      {
+        "route": "/dashboard/logistics",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-logistics.png"
+      },
+      {
+        "route": "/dashboard/mail",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-mail.png"
+      },
+      {
+        "route": "/dashboard",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard.png"
+      },
+      {
+        "route": "/dashboard/patient-monitoring",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-patient-monitoring.png"
+      },
+      {
+        "route": "/dashboard/productivity",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-productivity.png"
+      },
+      {
+        "route": "/dashboard/products",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-products.png"
+      },
+      {
+        "route": "/dashboard/profile",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-profile.png"
+      },
+      {
+        "route": "/dashboard/roles",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-roles.png"
+      },
+      {
+        "route": "/dashboard/tasks",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-tasks.png"
+      },
+      {
+        "route": "/dashboard/theme-studio",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-theme-studio.png"
+      },
+      {
+        "route": "/dashboard/users",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/dashboard-users.png"
+      },
+      {
+        "route": "/mail",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/mail.png"
+      },
+      {
+        "route": "/unauthorized",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/next/light/unauthorized.png"
+      },
+      {
+        "route": "/",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/landing.png"
+      },
+      {
+        "route": "/auth/v1/login",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/auth-v1-login.png"
+      },
+      {
+        "route": "/auth/v1/register",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/auth-v1-register.png"
+      },
+      {
+        "route": "/auth/v2/login",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/auth-v2-login.png"
+      },
+      {
+        "route": "/auth/v2/register",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/auth-v2-register.png"
+      },
+      {
+        "route": "/chat",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/chat.png"
+      },
+      {
+        "route": "/dashboard/analytics-v1",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-analytics-v1.png"
+      },
+      {
+        "route": "/dashboard/crm-v1",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-crm-v1.png"
+      },
+      {
+        "route": "/dashboard/default-v1",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-default-v1.png"
+      },
+      {
+        "route": "/dashboard/finance-v1",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-finance-v1.png"
+      },
+      {
+        "route": "/dashboard/academy",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-academy.png"
+      },
+      {
+        "route": "/dashboard/analytics",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-analytics.png"
+      },
+      {
+        "route": "/dashboard/calendar",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-calendar.png"
+      },
+      {
+        "route": "/dashboard/chat",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-chat.png"
+      },
+      {
+        "route": "/dashboard/coming-soon",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-coming-soon.png"
+      },
+      {
+        "route": "/dashboard/crm",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-crm.png"
+      },
+      {
+        "route": "/dashboard/crypto",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-crypto.png"
+      },
+      {
+        "route": "/dashboard/customers",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-customers.png"
+      },
+      {
+        "route": "/dashboard/default",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-default.png"
+      },
+      {
+        "route": "/dashboard/ecommerce",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-ecommerce.png"
+      },
+      {
+        "route": "/dashboard/file-manager",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-file-manager.png"
+      },
+      {
+        "route": "/dashboard/finance",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-finance.png"
+      },
+      {
+        "route": "/dashboard/gallery",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-gallery.png"
+      },
+      {
+        "route": "/dashboard/hr",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-hr.png"
+      },
+      {
+        "route": "/dashboard/infrastructure",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-infrastructure.png"
+      },
+      {
+        "route": "/dashboard/invoice",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-invoice.png"
+      },
+      {
+        "route": "/dashboard/kanban",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-kanban.png"
+      },
+      {
+        "route": "/dashboard/logistics",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-logistics.png"
+      },
+      {
+        "route": "/dashboard/mail",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-mail.png"
+      },
+      {
+        "route": "/dashboard",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard.png"
+      },
+      {
+        "route": "/dashboard/patient-monitoring",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-patient-monitoring.png"
+      },
+      {
+        "route": "/dashboard/productivity",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-productivity.png"
+      },
+      {
+        "route": "/dashboard/products",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-products.png"
+      },
+      {
+        "route": "/dashboard/profile",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-profile.png"
+      },
+      {
+        "route": "/dashboard/roles",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-roles.png"
+      },
+      {
+        "route": "/dashboard/tasks",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-tasks.png"
+      },
+      {
+        "route": "/dashboard/theme-studio",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-theme-studio.png"
+      },
+      {
+        "route": "/dashboard/users",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/dashboard-users.png"
+      },
+      {
+        "route": "/mail",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/mail.png"
+      },
+      {
+        "route": "/unauthorized",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/next/dark/unauthorized.png"
+      }
+    ],
+    "tanstack": [
+      {
+        "route": "/chat",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/chat.png"
+      },
+      {
+        "route": "/dashboard",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard.png"
+      },
+      {
+        "route": "/mail",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/mail.png"
+      },
+      {
+        "route": "/unauthorized",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/unauthorized.png"
+      },
+      {
+        "route": "/",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/landing.png"
+      },
+      {
+        "route": "/dashboard/academy",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-academy.png"
+      },
+      {
+        "route": "/dashboard/analytics",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-analytics.png"
+      },
+      {
+        "route": "/dashboard/calendar",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-calendar.png"
+      },
+      {
+        "route": "/dashboard/chat",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-chat.png"
+      },
+      {
+        "route": "/dashboard/coming-soon",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-coming-soon.png"
+      },
+      {
+        "route": "/dashboard/crm",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-crm.png"
+      },
+      {
+        "route": "/dashboard/crypto",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-crypto.png"
+      },
+      {
+        "route": "/dashboard/customers",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-customers.png"
+      },
+      {
+        "route": "/dashboard/default",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-default.png"
+      },
+      {
+        "route": "/dashboard/ecommerce",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-ecommerce.png"
+      },
+      {
+        "route": "/dashboard/file-manager",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-file-manager.png"
+      },
+      {
+        "route": "/dashboard/finance",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-finance.png"
+      },
+      {
+        "route": "/dashboard/gallery",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-gallery.png"
+      },
+      {
+        "route": "/dashboard/hr",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-hr.png"
+      },
+      {
+        "route": "/dashboard/infrastructure",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-infrastructure.png"
+      },
+      {
+        "route": "/dashboard/invoice",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-invoice.png"
+      },
+      {
+        "route": "/dashboard/kanban",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-kanban.png"
+      },
+      {
+        "route": "/dashboard/logistics",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-logistics.png"
+      },
+      {
+        "route": "/dashboard/mail",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-mail.png"
+      },
+      {
+        "route": "/dashboard/patient-monitoring",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-patient-monitoring.png"
+      },
+      {
+        "route": "/dashboard/productivity",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-productivity.png"
+      },
+      {
+        "route": "/dashboard/products",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-products.png"
+      },
+      {
+        "route": "/dashboard/profile",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-profile.png"
+      },
+      {
+        "route": "/dashboard/roles",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-roles.png"
+      },
+      {
+        "route": "/dashboard/tasks",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-tasks.png"
+      },
+      {
+        "route": "/dashboard/theme-studio",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-theme-studio.png"
+      },
+      {
+        "route": "/dashboard/users",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-users.png"
+      },
+      {
+        "route": "/auth/v1/login",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/auth-v1-login.png"
+      },
+      {
+        "route": "/auth/v1/register",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/auth-v1-register.png"
+      },
+      {
+        "route": "/auth/v2/login",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/auth-v2-login.png"
+      },
+      {
+        "route": "/auth/v2/register",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/auth-v2-register.png"
+      },
+      {
+        "route": "/dashboard/analytics-v1",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-analytics-v1.png"
+      },
+      {
+        "route": "/dashboard/crm-v1",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-crm-v1.png"
+      },
+      {
+        "route": "/dashboard/default-v1",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-default-v1.png"
+      },
+      {
+        "route": "/dashboard/finance-v1",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/tanstack/light/dashboard-finance-v1.png"
+      },
+      {
+        "route": "/chat",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/chat.png"
+      },
+      {
+        "route": "/dashboard",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard.png"
+      },
+      {
+        "route": "/mail",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/mail.png"
+      },
+      {
+        "route": "/unauthorized",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/unauthorized.png"
+      },
+      {
+        "route": "/",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/landing.png"
+      },
+      {
+        "route": "/dashboard/academy",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-academy.png"
+      },
+      {
+        "route": "/dashboard/analytics",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-analytics.png"
+      },
+      {
+        "route": "/dashboard/calendar",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-calendar.png"
+      },
+      {
+        "route": "/dashboard/chat",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-chat.png"
+      },
+      {
+        "route": "/dashboard/coming-soon",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-coming-soon.png"
+      },
+      {
+        "route": "/dashboard/crm",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-crm.png"
+      },
+      {
+        "route": "/dashboard/crypto",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-crypto.png"
+      },
+      {
+        "route": "/dashboard/customers",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-customers.png"
+      },
+      {
+        "route": "/dashboard/default",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-default.png"
+      },
+      {
+        "route": "/dashboard/ecommerce",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-ecommerce.png"
+      },
+      {
+        "route": "/dashboard/file-manager",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-file-manager.png"
+      },
+      {
+        "route": "/dashboard/finance",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-finance.png"
+      },
+      {
+        "route": "/dashboard/gallery",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-gallery.png"
+      },
+      {
+        "route": "/dashboard/hr",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-hr.png"
+      },
+      {
+        "route": "/dashboard/infrastructure",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-infrastructure.png"
+      },
+      {
+        "route": "/dashboard/invoice",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-invoice.png"
+      },
+      {
+        "route": "/dashboard/kanban",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-kanban.png"
+      },
+      {
+        "route": "/dashboard/logistics",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-logistics.png"
+      },
+      {
+        "route": "/dashboard/mail",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-mail.png"
+      },
+      {
+        "route": "/dashboard/patient-monitoring",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-patient-monitoring.png"
+      },
+      {
+        "route": "/dashboard/productivity",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-productivity.png"
+      },
+      {
+        "route": "/dashboard/products",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-products.png"
+      },
+      {
+        "route": "/dashboard/profile",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-profile.png"
+      },
+      {
+        "route": "/dashboard/roles",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-roles.png"
+      },
+      {
+        "route": "/dashboard/tasks",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-tasks.png"
+      },
+      {
+        "route": "/dashboard/theme-studio",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-theme-studio.png"
+      },
+      {
+        "route": "/dashboard/users",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-users.png"
+      },
+      {
+        "route": "/auth/v1/login",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/auth-v1-login.png"
+      },
+      {
+        "route": "/auth/v1/register",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/auth-v1-register.png"
+      },
+      {
+        "route": "/auth/v2/login",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/auth-v2-login.png"
+      },
+      {
+        "route": "/auth/v2/register",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/auth-v2-register.png"
+      },
+      {
+        "route": "/dashboard/analytics-v1",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-analytics-v1.png"
+      },
+      {
+        "route": "/dashboard/crm-v1",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-crm-v1.png"
+      },
+      {
+        "route": "/dashboard/default-v1",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-default-v1.png"
+      },
+      {
+        "route": "/dashboard/finance-v1",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/tanstack/dark/dashboard-finance-v1.png"
+      }
+    ],
+    "go": [
+      {
+        "route": "/",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/go/light/landing.png"
+      },
+      {
+        "route": "/dashboard/default",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/go/light/dashboard-default.png"
+      },
+      {
+        "route": "/dashboard/crm",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/go/light/dashboard-crm.png"
+      },
+      {
+        "route": "/dashboard/finance",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/go/light/dashboard-finance.png"
+      },
+      {
+        "route": "/dashboard/users",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/go/light/dashboard-users.png"
+      },
+      {
+        "route": "/dashboard/profile",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/go/light/dashboard-profile.png"
+      },
+      {
+        "route": "/auth/v1/login",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/go/light/auth-v1-login.png"
+      },
+      {
+        "route": "/dashboard/theme-studio",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/go/light/dashboard-theme-studio.png"
+      },
+      {
+        "route": "/dashboard/gallery",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/go/light/dashboard-gallery.png"
+      },
+      {
+        "route": "/dashboard/customers",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/go/light/dashboard-customers.png"
+      },
+      {
+        "route": "/",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/go/dark/landing.png"
+      },
+      {
+        "route": "/dashboard/default",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/go/dark/dashboard-default.png"
+      },
+      {
+        "route": "/dashboard/crm",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/go/dark/dashboard-crm.png"
+      },
+      {
+        "route": "/dashboard/finance",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/go/dark/dashboard-finance.png"
+      },
+      {
+        "route": "/dashboard/users",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/go/dark/dashboard-users.png"
+      },
+      {
+        "route": "/dashboard/profile",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/go/dark/dashboard-profile.png"
+      },
+      {
+        "route": "/auth/v1/login",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/go/dark/auth-v1-login.png"
+      },
+      {
+        "route": "/dashboard/theme-studio",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/go/dark/dashboard-theme-studio.png"
+      },
+      {
+        "route": "/dashboard/gallery",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/go/dark/dashboard-gallery.png"
+      },
+      {
+        "route": "/dashboard/customers",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/go/dark/dashboard-customers.png"
+      }
+    ],
+    "rust": [
+      {
+        "route": "/dashboard/customers",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/rust/light/dashboard-customers.png"
+      },
+      {
+        "route": "/",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/rust/light/landing.png"
+      },
+      {
+        "route": "/dashboard/default",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/rust/light/dashboard-default.png"
+      },
+      {
+        "route": "/dashboard/crm",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/rust/light/dashboard-crm.png"
+      },
+      {
+        "route": "/dashboard/finance",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/rust/light/dashboard-finance.png"
+      },
+      {
+        "route": "/dashboard/users",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/rust/light/dashboard-users.png"
+      },
+      {
+        "route": "/dashboard/profile",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/rust/light/dashboard-profile.png"
+      },
+      {
+        "route": "/auth/v1/login",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/rust/light/auth-v1-login.png"
+      },
+      {
+        "route": "/dashboard/theme-studio",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/rust/light/dashboard-theme-studio.png"
+      },
+      {
+        "route": "/dashboard/gallery",
+        "mode": "light",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "status": 200,
+        "capture": "captures/rust/light/dashboard-gallery.png"
+      },
+      {
+        "route": "/dashboard/customers",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/rust/dark/dashboard-customers.png"
+      },
+      {
+        "route": "/",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/rust/dark/landing.png"
+      },
+      {
+        "route": "/dashboard/default",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/rust/dark/dashboard-default.png"
+      },
+      {
+        "route": "/dashboard/crm",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/rust/dark/dashboard-crm.png"
+      },
+      {
+        "route": "/dashboard/finance",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/rust/dark/dashboard-finance.png"
+      },
+      {
+        "route": "/dashboard/users",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/rust/dark/dashboard-users.png"
+      },
+      {
+        "route": "/dashboard/profile",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/rust/dark/dashboard-profile.png"
+      },
+      {
+        "route": "/auth/v1/login",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/rust/dark/auth-v1-login.png"
+      },
+      {
+        "route": "/dashboard/theme-studio",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/rust/dark/dashboard-theme-studio.png"
+      },
+      {
+        "route": "/dashboard/gallery",
+        "mode": "dark",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "status": 200,
+        "capture": "captures/rust/dark/dashboard-gallery.png"
+      }
+    ]
+  },
+  "failures": []
+}

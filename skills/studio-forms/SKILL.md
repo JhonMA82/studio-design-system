@@ -1,3 +1,8 @@
+---
+name: studio-forms
+description: "Build forms with ResourceForm/FormField that validate and report errors clearly."
+---
+
 # Skill: studio-forms
 
 ## Purpose

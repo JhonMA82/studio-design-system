@@ -1,3 +1,8 @@
+---
+name: studio-components
+description: "Compose screens from existing primitives and patterns without duplication."
+---
+
 # Skill: studio-components
 
 ## Purpose

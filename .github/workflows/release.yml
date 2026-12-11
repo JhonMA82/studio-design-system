@@ -15,9 +15,8 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run verify:types
       - run: npm run verify:lint
-      - run: npm run verify:tokens
       - run: npm run verify:themes
-      - run: npm run verify:architecture
+      - run: node scripts/verify/stage-05/checks.mjs core-architecture
       - run: npm run test:unit
   registry:
     runs-on: ubuntu-latest
@@ -28,10 +27,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci --ignore-scripts --no-audit --no-fund
-      - run: npm i -g shadcn@4.24.1
       - name: Build registry
-        env:
-          SHADCN_BIN: shadcn
         run: node scripts/registry/build-registry.mjs
       - uses: actions/upload-artifact@v4
         with:

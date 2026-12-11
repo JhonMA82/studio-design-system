@@ -3,11 +3,14 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { DEFAULT_TOKENS_LIGHT, DEFAULT_TOKENS_DARK } from "../../packages/theme-engine/src/contracts/themes.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const REG_DIR = path.join(ROOT, "registry");
 const OUT_DIR = path.join(REG_DIR, "dist", "r");
-const SHADCN_BIN = process.env.SHADCN_BIN || (existsSync(path.join(path.dirname(ROOT), "studio-admin-next/node_modules/.bin/shadcn")) ? path.join(path.dirname(ROOT), "studio-admin-next/node_modules/.bin/shadcn") : "shadcn");
+const shadcnPackage = path.join(ROOT, "node_modules", "shadcn");
+const { bin } = JSON.parse(readFileSync(path.join(shadcnPackage, "package.json"), "utf8"));
+const shadcnEntry = path.join(shadcnPackage, typeof bin === "string" ? bin : bin.shadcn);
 
 function listFiles(base) {
   const out = [];
@@ -21,30 +24,6 @@ function listFiles(base) {
   }
   walk(base, "");
   return out.sort();
-}
-
-function parseTokenBlock(source, startMarker, endMarker) {
-  const start = source.indexOf(startMarker);
-  const block = source.slice(start, source.indexOf(endMarker, start));
-  const out = {};
-  const re = /(?:^|\n)\s*"?([a-z][a-z0-9-]*)"?\s*:\s*"([^"]+)"/g;
-  let m;
-  while ((m = re.exec(block)) !== null) out[m[1]] = m[2];
-  return out;
-}
-
-const themesSource = readFileSync(path.join(ROOT, "packages/theme-engine/src/contracts/themes.ts"), "utf8");
-const lightVars = parseTokenBlock(themesSource, "DEFAULT_TOKENS_LIGHT", "DEFAULT_TOKENS_DARK");
-const darkVars = parseTokenBlock(themesSource, "DEFAULT_TOKENS_DARK", "};");
-
-function filesFor(srcBase, targetBase) {
-  return listFiles(srcBase).map(function (rel) {
-    return {
-      path: "../packages/" + srcBase.replace(ROOT + "/packages/", "") + "/" + rel,
-      target: targetBase + "/" + rel,
-      type: "registry:file",
-    };
-  });
 }
 
 const engineFiles = listFiles(path.join(ROOT, "packages/theme-engine/src")).map(function (rel) {
@@ -70,7 +49,7 @@ const editorFiles = listFiles(path.join(ROOT, "packages/theme-editor/src")).map(
 const registry = {
   $schema: "https://ui.shadcn.com/schema/registry.json",
   name: "studio",
-  homepage: "https://localhost/studio-design-system",
+  homepage: "https://github.com/JhonMA82/studio-design-system",
   items: [
     {
       name: "theme-engine",
@@ -101,7 +80,7 @@ const registry = {
       type: "registry:theme",
       title: "Studio Theme Tokens",
       description: "Default semantic tokens (light/dark) plus Stage 3 state tokens and density stylesheet.",
-      cssVars: { light: lightVars, dark: darkVars },
+      cssVars: { light: DEFAULT_TOKENS_LIGHT, dark: DEFAULT_TOKENS_DARK },
       files: [
         {
           path: "../packages/theme-engine/styles/stage3.css",
@@ -117,9 +96,8 @@ mkdirSync(REG_DIR, { recursive: true });
 writeFileSync(path.join(REG_DIR, "registry.json"), JSON.stringify(registry, null, 2) + "\n");
 console.log("wrote registry.json items=" + registry.items.length + " engineFiles=" + engineFiles.length + " patternFiles=" + patternFiles.length);
 
-if (SHADCN_BIN.indexOf("/") >= 0 && !existsSync(SHADCN_BIN)) throw new Error("shadcn binary not found: " + SHADCN_BIN + " (set SHADCN_BIN or install shadcn 4.24.1)");
 mkdirSync(OUT_DIR, { recursive: true });
-const out = execFileSync(SHADCN_BIN, ["build", "registry.json", "-o", OUT_DIR, "-c", REG_DIR], { encoding: "utf8" });
+const out = execFileSync(process.execPath, [shadcnEntry, "build", "registry.json", "-o", OUT_DIR, "-c", REG_DIR], { encoding: "utf8" });
 console.log(out);
 for (const name of ["theme-engine", "patterns", "theme-studio", "theme-tokens"]) {
   const p = path.join(OUT_DIR, name + ".json");
@@ -127,5 +105,5 @@ for (const name of ["theme-engine", "patterns", "theme-studio", "theme-tokens"])
   const item = JSON.parse(readFileSync(p, "utf8"));
   console.log("built " + name + " files=" + (item.files ? item.files.length : 0));
 }
-const indexPath = path.join(REG_DIR, "dist", "registry.json");
-console.log("index exists=" + existsSync(indexPath));
+const indexPath = path.join(OUT_DIR, "registry.json");
+if (!existsSync(indexPath)) throw new Error("missing built registry index: " + indexPath);

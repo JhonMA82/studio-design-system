@@ -29,6 +29,9 @@ test("theme definition valid + builtin immutable + invalid values dropped/reject
   const ok = validateThemeDefinition(validTheme);
   assert.ok(ok.value);
   assert.equal(ok.value && ok.value.id, "acme");
+  const rendered = validateThemeDefinition({ ...validTheme, tokens: { light: { primary: "lab(56.9063% 74.6175 52.3075)" }, dark: { primary: "color(srgb 0.8 0.2 0.3)" } } });
+  assert.equal(rendered.value?.tokens.light.primary, "lab(56.9063% 74.6175 52.3075)");
+  assert.equal(rendered.value?.tokens.dark.primary, "color(srgb 0.8 0.2 0.3)");
   const builtin = validateThemeDefinition({ ...validTheme, id: "brutalist" });
   assert.equal(builtin.value, null);
   const evil = validateThemeDefinition({ schemaVersion: 1, id: "evil", name: "Evil", tokens: { light: { primary: "url(https://x)", background: "#ffffff", unknown: "#000" }, dark: {}, shared: {} } });

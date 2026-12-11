@@ -1,3 +1,8 @@
+---
+name: studio
+description: "Entry point for any Studio Design System task. Detects the active stack and routes to specialist skills. This file does not replace them."
+---
+
 # Skill: studio (router)
 
 ## Purpose

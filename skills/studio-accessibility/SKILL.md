@@ -1,3 +1,8 @@
+---
+name: studio-accessibility
+description: "Accessibility-first checks for every UI change (WCAG 2.2 AA target)."
+---
+
 # Skill: studio-accessibility
 
 ## Purpose

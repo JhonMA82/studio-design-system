@@ -1,3 +1,8 @@
+---
+name: studio-framework
+description: "Work inside the active stack constraints: routing, server/client boundaries, data loading, navigation links."
+---
+
 # Skill: studio-framework
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: studio-design-system
+description: "Keep visual identity consistent: semantic tokens, presets, density, typography."
+---
+
 # Skill: studio-design-system
 
 ## Purpose

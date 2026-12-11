@@ -1,3 +1,8 @@
+---
+name: studio-resource
+description: "Build a complete CRUD resource module (list/create/edit/detail/delete) end to end."
+---
+
 # Skill: studio-resource
 
 ## Purpose

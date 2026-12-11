@@ -39,3 +39,7 @@ Clones someros externos fijados por commit (decision usuario). NO vendorizados. 
 mkdir -p /tmp/opencode/upstream && cd /tmp/opencode/upstream
 git clone --depth 1 --single-branch --branch main https://github.com/arhamkhnz/next-shadcn-admin-dashboard-baseui
 ``
+
+## Revalidación G01
+
+Se recuperaron y se fijaron localmente los cuatro commits de la tabla principal. La ruta de checkout se configura con `STUDIO_UPSTREAM_DIR` y por defecto es `../upstream`. El inventario verifica la identidad de cada commit antes de exponer una referencia URL. Los archivos LICENSE y las rutas se registran con el mismo SHA. La UI de base se conserva en sus repositorios de origen hasta que el Showcase asuma el inventario.

@@ -1,0 +1,514 @@
+[
+  {
+    "stack": "next",
+    "route": "/",
+    "mode": "light",
+    "baseline": "1440x900/default-light-landing.png",
+    "capture": "captures/next/light/landing.png",
+    "changedPixelPercent": 1.7998
+  },
+  {
+    "stack": "next",
+    "route": "/auth/v1/login",
+    "mode": "light",
+    "baseline": "1440x900/default-light-auth-v1-login.png",
+    "capture": "captures/next/light/auth-v1-login.png",
+    "changedPixelPercent": 0.0
+  },
+  {
+    "stack": "next",
+    "route": "/dashboard/analytics",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-analytics.png",
+    "capture": "captures/next/light/dashboard-analytics.png",
+    "changedPixelPercent": 4.4038
+  },
+  {
+    "stack": "next",
+    "route": "/dashboard/crm",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-crm.png",
+    "capture": "captures/next/light/dashboard-crm.png",
+    "changedPixelPercent": 8.3397
+  },
+  {
+    "stack": "next",
+    "route": "/dashboard/default",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-default.png",
+    "capture": "captures/next/light/dashboard-default.png",
+    "changedPixelPercent": 1.8427
+  },
+  {
+    "stack": "next",
+    "route": "/dashboard/finance",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-finance.png",
+    "capture": "captures/next/light/dashboard-finance.png",
+    "changedPixelPercent": 2.4626
+  },
+  {
+    "stack": "next",
+    "route": "/dashboard/infrastructure",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-infrastructure.png",
+    "capture": "captures/next/light/dashboard-infrastructure.png",
+    "changedPixelPercent": 1.24
+  },
+  {
+    "stack": "next",
+    "route": "/dashboard/profile",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-profile.png",
+    "capture": "captures/next/light/dashboard-profile.png",
+    "changedPixelPercent": 1.3803
+  },
+  {
+    "stack": "next",
+    "route": "/dashboard/users",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-users.png",
+    "capture": "captures/next/light/dashboard-users.png",
+    "changedPixelPercent": 1.2786
+  },
+  {
+    "stack": "next",
+    "route": "/",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-landing.png",
+    "capture": "captures/next/dark/landing.png",
+    "changedPixelPercent": 0.3916
+  },
+  {
+    "stack": "next",
+    "route": "/auth/v1/login",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-auth-v1-login.png",
+    "capture": "captures/next/dark/auth-v1-login.png",
+    "changedPixelPercent": 0.0
+  },
+  {
+    "stack": "next",
+    "route": "/dashboard/analytics",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-analytics.png",
+    "capture": "captures/next/dark/dashboard-analytics.png",
+    "changedPixelPercent": 0.3916
+  },
+  {
+    "stack": "next",
+    "route": "/dashboard/crm",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-crm.png",
+    "capture": "captures/next/dark/dashboard-crm.png",
+    "changedPixelPercent": 0.5189
+  },
+  {
+    "stack": "next",
+    "route": "/dashboard/default",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-default.png",
+    "capture": "captures/next/dark/dashboard-default.png",
+    "changedPixelPercent": 0.1036
+  },
+  {
+    "stack": "next",
+    "route": "/dashboard/finance",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-finance.png",
+    "capture": "captures/next/dark/dashboard-finance.png",
+    "changedPixelPercent": 0.7926
+  },
+  {
+    "stack": "next",
+    "route": "/dashboard/infrastructure",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-infrastructure.png",
+    "capture": "captures/next/dark/dashboard-infrastructure.png",
+    "changedPixelPercent": 0.4196
+  },
+  {
+    "stack": "next",
+    "route": "/dashboard/profile",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-profile.png",
+    "capture": "captures/next/dark/dashboard-profile.png",
+    "changedPixelPercent": 1.3762
+  },
+  {
+    "stack": "next",
+    "route": "/dashboard/users",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-users.png",
+    "capture": "captures/next/dark/dashboard-users.png",
+    "changedPixelPercent": 0.4107
+  },
+  {
+    "stack": "tanstack",
+    "route": "/",
+    "mode": "light",
+    "baseline": "1440x900/default-light-landing.png",
+    "capture": "captures/tanstack/light/landing.png",
+    "changedPixelPercent": 4.5948
+  },
+  {
+    "stack": "tanstack",
+    "route": "/dashboard/analytics",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-analytics.png",
+    "capture": "captures/tanstack/light/dashboard-analytics.png",
+    "changedPixelPercent": 7.1657
+  },
+  {
+    "stack": "tanstack",
+    "route": "/dashboard/crm",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-crm.png",
+    "capture": "captures/tanstack/light/dashboard-crm.png",
+    "changedPixelPercent": 11.5578
+  },
+  {
+    "stack": "tanstack",
+    "route": "/dashboard/default",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-default.png",
+    "capture": "captures/tanstack/light/dashboard-default.png",
+    "changedPixelPercent": 4.6379
+  },
+  {
+    "stack": "tanstack",
+    "route": "/dashboard/finance",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-finance.png",
+    "capture": "captures/tanstack/light/dashboard-finance.png",
+    "changedPixelPercent": 6.2974
+  },
+  {
+    "stack": "tanstack",
+    "route": "/dashboard/infrastructure",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-infrastructure.png",
+    "capture": "captures/tanstack/light/dashboard-infrastructure.png",
+    "changedPixelPercent": 5.4971
+  },
+  {
+    "stack": "tanstack",
+    "route": "/dashboard/profile",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-profile.png",
+    "capture": "captures/tanstack/light/dashboard-profile.png",
+    "changedPixelPercent": 5.5741
+  },
+  {
+    "stack": "tanstack",
+    "route": "/dashboard/users",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-users.png",
+    "capture": "captures/tanstack/light/dashboard-users.png",
+    "changedPixelPercent": 5.6993
+  },
+  {
+    "stack": "tanstack",
+    "route": "/auth/v1/login",
+    "mode": "light",
+    "baseline": "1440x900/default-light-auth-v1-login.png",
+    "capture": "captures/tanstack/light/auth-v1-login.png",
+    "changedPixelPercent": 1.0815
+  },
+  {
+    "stack": "tanstack",
+    "route": "/",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-landing.png",
+    "capture": "captures/tanstack/dark/landing.png",
+    "changedPixelPercent": 5.2336
+  },
+  {
+    "stack": "tanstack",
+    "route": "/dashboard/analytics",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-analytics.png",
+    "capture": "captures/tanstack/dark/dashboard-analytics.png",
+    "changedPixelPercent": 5.6201
+  },
+  {
+    "stack": "tanstack",
+    "route": "/dashboard/crm",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-crm.png",
+    "capture": "captures/tanstack/dark/dashboard-crm.png",
+    "changedPixelPercent": 6.4081
+  },
+  {
+    "stack": "tanstack",
+    "route": "/dashboard/default",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-default.png",
+    "capture": "captures/tanstack/dark/dashboard-default.png",
+    "changedPixelPercent": 4.9487
+  },
+  {
+    "stack": "tanstack",
+    "route": "/dashboard/finance",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-finance.png",
+    "capture": "captures/tanstack/dark/dashboard-finance.png",
+    "changedPixelPercent": 6.6074
+  },
+  {
+    "stack": "tanstack",
+    "route": "/dashboard/infrastructure",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-infrastructure.png",
+    "capture": "captures/tanstack/dark/dashboard-infrastructure.png",
+    "changedPixelPercent": 19.0916
+  },
+  {
+    "stack": "tanstack",
+    "route": "/dashboard/profile",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-profile.png",
+    "capture": "captures/tanstack/dark/dashboard-profile.png",
+    "changedPixelPercent": 12.2071
+  },
+  {
+    "stack": "tanstack",
+    "route": "/dashboard/users",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-users.png",
+    "capture": "captures/tanstack/dark/dashboard-users.png",
+    "changedPixelPercent": 5.9667
+  },
+  {
+    "stack": "tanstack",
+    "route": "/auth/v1/login",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-auth-v1-login.png",
+    "capture": "captures/tanstack/dark/auth-v1-login.png",
+    "changedPixelPercent": 3.2458
+  },
+  {
+    "stack": "go",
+    "route": "/",
+    "mode": "light",
+    "baseline": "1440x900/default-light-landing.png",
+    "capture": "captures/go/light/landing.png",
+    "changedPixelPercent": 4.8635
+  },
+  {
+    "stack": "go",
+    "route": "/dashboard/default",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-default.png",
+    "capture": "captures/go/light/dashboard-default.png",
+    "changedPixelPercent": 4.9063
+  },
+  {
+    "stack": "go",
+    "route": "/dashboard/crm",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-crm.png",
+    "capture": "captures/go/light/dashboard-crm.png",
+    "changedPixelPercent": 4.7122
+  },
+  {
+    "stack": "go",
+    "route": "/dashboard/finance",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-finance.png",
+    "capture": "captures/go/light/dashboard-finance.png",
+    "changedPixelPercent": 6.154
+  },
+  {
+    "stack": "go",
+    "route": "/dashboard/users",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-users.png",
+    "capture": "captures/go/light/dashboard-users.png",
+    "changedPixelPercent": 6.6093
+  },
+  {
+    "stack": "go",
+    "route": "/dashboard/profile",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-profile.png",
+    "capture": "captures/go/light/dashboard-profile.png",
+    "changedPixelPercent": 5.8094
+  },
+  {
+    "stack": "go",
+    "route": "/auth/v1/login",
+    "mode": "light",
+    "baseline": "1440x900/default-light-auth-v1-login.png",
+    "capture": "captures/go/light/auth-v1-login.png",
+    "changedPixelPercent": 0.9101
+  },
+  {
+    "stack": "go",
+    "route": "/",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-landing.png",
+    "capture": "captures/go/dark/landing.png",
+    "changedPixelPercent": 4.925
+  },
+  {
+    "stack": "go",
+    "route": "/dashboard/default",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-default.png",
+    "capture": "captures/go/dark/dashboard-default.png",
+    "changedPixelPercent": 4.7454
+  },
+  {
+    "stack": "go",
+    "route": "/dashboard/crm",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-crm.png",
+    "capture": "captures/go/dark/dashboard-crm.png",
+    "changedPixelPercent": 6.1718
+  },
+  {
+    "stack": "go",
+    "route": "/dashboard/finance",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-finance.png",
+    "capture": "captures/go/dark/dashboard-finance.png",
+    "changedPixelPercent": 6.4096
+  },
+  {
+    "stack": "go",
+    "route": "/dashboard/users",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-users.png",
+    "capture": "captures/go/dark/dashboard-users.png",
+    "changedPixelPercent": 6.6907
+  },
+  {
+    "stack": "go",
+    "route": "/dashboard/profile",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-profile.png",
+    "capture": "captures/go/dark/dashboard-profile.png",
+    "changedPixelPercent": 12.2515
+  },
+  {
+    "stack": "go",
+    "route": "/auth/v1/login",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-auth-v1-login.png",
+    "capture": "captures/go/dark/auth-v1-login.png",
+    "changedPixelPercent": 2.8087
+  },
+  {
+    "stack": "rust",
+    "route": "/",
+    "mode": "light",
+    "baseline": "1440x900/default-light-landing.png",
+    "capture": "captures/rust/light/landing.png",
+    "changedPixelPercent": 4.8635
+  },
+  {
+    "stack": "rust",
+    "route": "/dashboard/default",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-default.png",
+    "capture": "captures/rust/light/dashboard-default.png",
+    "changedPixelPercent": 4.9063
+  },
+  {
+    "stack": "rust",
+    "route": "/dashboard/crm",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-crm.png",
+    "capture": "captures/rust/light/dashboard-crm.png",
+    "changedPixelPercent": 4.7122
+  },
+  {
+    "stack": "rust",
+    "route": "/dashboard/finance",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-finance.png",
+    "capture": "captures/rust/light/dashboard-finance.png",
+    "changedPixelPercent": 6.154
+  },
+  {
+    "stack": "rust",
+    "route": "/dashboard/users",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-users.png",
+    "capture": "captures/rust/light/dashboard-users.png",
+    "changedPixelPercent": 6.6093
+  },
+  {
+    "stack": "rust",
+    "route": "/dashboard/profile",
+    "mode": "light",
+    "baseline": "1440x900/default-light-dashboard-profile.png",
+    "capture": "captures/rust/light/dashboard-profile.png",
+    "changedPixelPercent": 5.8094
+  },
+  {
+    "stack": "rust",
+    "route": "/auth/v1/login",
+    "mode": "light",
+    "baseline": "1440x900/default-light-auth-v1-login.png",
+    "capture": "captures/rust/light/auth-v1-login.png",
+    "changedPixelPercent": 0.9101
+  },
+  {
+    "stack": "rust",
+    "route": "/",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-landing.png",
+    "capture": "captures/rust/dark/landing.png",
+    "changedPixelPercent": 4.925
+  },
+  {
+    "stack": "rust",
+    "route": "/dashboard/default",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-default.png",
+    "capture": "captures/rust/dark/dashboard-default.png",
+    "changedPixelPercent": 4.7454
+  },
+  {
+    "stack": "rust",
+    "route": "/dashboard/crm",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-crm.png",
+    "capture": "captures/rust/dark/dashboard-crm.png",
+    "changedPixelPercent": 6.1718
+  },
+  {
+    "stack": "rust",
+    "route": "/dashboard/finance",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-finance.png",
+    "capture": "captures/rust/dark/dashboard-finance.png",
+    "changedPixelPercent": 6.4096
+  },
+  {
+    "stack": "rust",
+    "route": "/dashboard/users",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-users.png",
+    "capture": "captures/rust/dark/dashboard-users.png",
+    "changedPixelPercent": 6.6907
+  },
+  {
+    "stack": "rust",
+    "route": "/dashboard/profile",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-dashboard-profile.png",
+    "capture": "captures/rust/dark/dashboard-profile.png",
+    "changedPixelPercent": 12.2515
+  },
+  {
+    "stack": "rust",
+    "route": "/auth/v1/login",
+    "mode": "dark",
+    "baseline": "390x844/default-dark-auth-v1-login.png",
+    "capture": "captures/rust/dark/auth-v1-login.png",
+    "changedPixelPercent": 2.8087
+  }
+]
