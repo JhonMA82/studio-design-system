@@ -154,11 +154,70 @@ function postReferenceMatrix() {
   const ok = existsSync(path.join(ROOT, "docs/reference-matrix.json"));
   return { id: "reference-matrix", status: ok ? "PASSED" : "FAILED", reason: ok ? "" : "docs/reference-matrix.json missing" };
 }
+const DEMO_ROUTES = ["academy","analytics","calendar","chat","coming-soon","crm","crypto","ecommerce","file-manager","finance","gallery","hr","infrastructure","invoice","kanban","logistics","mail","patient-monitoring","productivity","products","profile","roles","tasks","users","(legacy)"];
 function postCleanStarters() {
-  // Clean starters must not ship the demo module routes.
-  const demo = ["src/app/(main)/dashboard/default", "src/routes/(main)/dashboard/default"];
-  const present = demo.filter((d) => existsSync(path.join(ROOT, "../studio-admin-next", d)) || existsSync(path.join(ROOT, "../studio-admin-tanstack", d)));
-  return { id: "clean-starters", status: present.length ? "FAILED" : "PASSED", reason: present.length ? "starter demo routes still present: " + present.join(",") : "" };
+  const missing = [];
+  const present = [];
+  const nextBase = path.join(ROOT, "../studio-admin-next/src/app/(main)");
+  const tanBase = path.join(ROOT, "../studio-admin-tanstack/src/routes/(main)");
+  for (const r of DEMO_ROUTES) {
+    if (existsSync(path.join(nextBase, "dashboard", r))) present.push("next:" + r);
+    if (existsSync(path.join(tanBase, "dashboard", r))) present.push("tanstack:" + r);
+  }
+  for (const r of ["chat", "mail"]) {
+    if (existsSync(path.join(nextBase, r))) present.push("next(top):" + r);
+    if (existsSync(path.join(tanBase, r))) present.push("tanstack(top):" + r);
+  }
+  const kept = [
+    ["next customers", path.join(nextBase, "dashboard/customers/page.tsx")],
+    ["next theme-studio", path.join(nextBase, "dashboard/theme-studio/page.tsx")],
+    ["tanstack customers", path.join(tanBase, "dashboard/customers/route.tsx")],
+    ["tanstack theme-studio", path.join(tanBase, "dashboard/theme-studio/route.tsx")],
+  ];
+  for (const repo of ["studio-admin-go", "studio-admin-rust"]) {
+    for (const demo of ["crm", "finance", "users", "profile", "gallery"]) {
+      if (existsSync(path.join(ROOT, "../" + repo + "/resources/js/pages/Reference/dashboard/" + demo + ".tsx"))) present.push(repo + ":" + demo);
+      if (existsSync(path.join(ROOT, "../" + repo + "/resources/js/studio/dashboard/" + demo))) present.push(repo + " studio:" + demo);
+    }
+    kept.push([repo + " customers", path.join(ROOT, "../" + repo + "/resources/js/pages/Reference/dashboard/customers.tsx")]);
+    kept.push([repo + " theme-studio", path.join(ROOT, "../" + repo + "/resources/js/pages/Reference/dashboard/theme-studio.tsx")]);
+  }
+  for (const [label, file] of kept) if (!existsSync(file)) missing.push(label);
+  const reasons = [...present.map((x) => "demo still present: " + x), ...missing.map((x) => "fundamental surface missing: " + x)];
+  return { id: "clean-starters", status: reasons.length ? "FAILED" : "PASSED", reason: reasons.slice(0, 6).join(", ") };
+}
+function postCleanReadmes() {
+  const expected = [
+    ["studio-admin-next", "Next.js"],
+    ["studio-admin-tanstack", "TanStack Start"],
+    ["studio-admin-go", "Laravel Go"],
+    ["studio-admin-rust", "Laravel Rust"],
+  ];
+  const reasons = [];
+  for (const [repo, stack] of expected) {
+    const file = path.join(ROOT, "../" + repo + "/README.md");
+    if (!existsSync(file)) { reasons.push(repo + ": README missing"); continue; }
+    const text = readFileSync(file, "utf8");
+    if (!text.includes(stack)) reasons.push(repo + ": README does not name " + stack);
+    if (!text.includes("Clean Starter")) reasons.push(repo + ": README is not the clean-starter template README");
+    if (text.includes("About Laravel")) reasons.push(repo + ": README is still the stock Laravel README");
+  }
+  return { id: "clean-readmes", status: reasons.length ? "FAILED" : "PASSED", reason: reasons.slice(0, 4).join(", ") };
+}
+function postCleanDashboard() {
+  const files = [
+    path.join(ROOT, "../studio-admin-next/src/app/(main)/dashboard/default/page.tsx"),
+    path.join(ROOT, "../studio-admin-tanstack/src/routes/(main)/dashboard/default/route.tsx"),
+    path.join(ROOT, "../studio-admin-go/resources/js/studio/dashboard/default/page.tsx"),
+    path.join(ROOT, "../studio-admin-rust/resources/js/studio/dashboard/default/page.tsx"),
+  ];
+  const reasons = [];
+  for (const file of files) {
+    if (!existsSync(file)) { reasons.push(path.basename(path.dirname(file)) + ": default dashboard missing"); continue; }
+    const text = readFileSync(file, "utf8");
+    if (text.includes("MetricCards") || text.includes("PerformanceOverview")) reasons.push(file.split("studio-admin-")[1] + ": demo stats still rendered");
+  }
+  return { id: "clean-dashboard", status: reasons.length ? "FAILED" : "PASSED", reason: reasons.slice(0, 4).join(", ") };
 }
 function postDomainDemo() {
   const ok = existsSync(path.join(ROOT, "reports/gates/domain-demo.json"));
@@ -176,7 +235,7 @@ export const GATES = [
   { id: "G07", name: "Adaptadores y puertos Laravel", steps: [npm("architecture", "verify:architecture")], requiredChecks: ["architecture"], postconditions: [] },
   { id: "G08", name: "Registry y distribucion granular", steps: [{ id: "build-registry", argv: ["node", ["scripts/registry/build-registry.mjs"]] }], requiredChecks: ["build-registry", "registry-alias-targets"], postconditions: [postRegistryTargets] },
   { id: "G09", name: "Skills y Reference Matrix", steps: [npm("architecture", "verify:architecture")], requiredChecks: ["architecture", "reference-matrix"], postconditions: [postReferenceMatrix] },
-  { id: "G10", name: "Clean Starters (GitHub Templates)", steps: [npm("types", "verify:types")], requiredChecks: ["types", "clean-starters"], postconditions: [postCleanStarters] },
+  { id: "G10", name: "Clean Starters (GitHub Templates)", steps: [{ id: "next-build", argv: ["npm", ["--prefix", "../studio-admin-next", "run", "build"]], env: { NODE_OPTIONS: "--max-old-space-size=2048" } }, { id: "tanstack-build", argv: ["npm", ["--prefix", "../studio-admin-tanstack", "run", "build"]] }, { id: "go-front-build", argv: ["npm", ["--prefix", "../studio-admin-go", "run", "build"]] }, { id: "rust-front-build", argv: ["npm", ["--prefix", "../studio-admin-rust", "run", "build"]] }], requiredChecks: ["next-build", "tanstack-build", "go-front-build", "rust-front-build", "clean-starters", "clean-readmes", "clean-dashboard"], postconditions: [postCleanStarters, postCleanReadmes, postCleanDashboard] },
   { id: "G11", name: "Demostracion real de productividad (dominio)", steps: [npm("unit", "test:unit")], requiredChecks: ["unit", "domain-demo-evidence"], postconditions: [postDomainDemo] },
   { id: "G12", name: "Release estable", steps: [npm("release", "verify:release")], requiredChecks: ["release"], postconditions: [] },
 ];
@@ -278,7 +337,7 @@ async function verifyGate(id) {
   for (const step of gate.steps) {
     const [cmd, args] = step.argv;
     const started = Date.now();
-    const res = spawnSync(cmd, args, { cwd: ROOT, encoding: "utf8", timeout: 3_600_000, maxBuffer: 64 * 1024 * 1024, env: process.env });
+    const res = spawnSync(cmd, args, { cwd: ROOT, encoding: "utf8", timeout: 3_600_000, maxBuffer: 64 * 1024 * 1024, env: { ...process.env, ...(step.env || {}) } });
     const ok = res.status === 0 && !res.error;
     checks.push({ id: step.id, status: ok ? "PASSED" : "FAILED", argv: [cmd, ...args], exitCode: res.status, durationMs: Date.now() - started, reason: ok ? undefined : (res.error?.message || "exit " + res.status) });
     console.log(gate.id, step.id, ok ? "PASSED" : "FAILED", "(" + checks.at(-1).durationMs + "ms)");

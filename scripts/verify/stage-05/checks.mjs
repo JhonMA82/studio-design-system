@@ -59,7 +59,7 @@ function axeRunScript() {
     "const BASE = process.env.BASE_URL;",
     "const axeSource = readFileSync(process.env.AXE_MIN, 'utf8');",
     "const browser = await chromium.launch({ executablePath: process.env.CHROME_BIN, args: ['--no-sandbox'] });",
-    "const pages = ['/dashboard/default', '/dashboard/customers', '/dashboard/gallery', '/dashboard/theme-studio'];",
+    "const pages = ['/dashboard/default', '/dashboard/customers', '/', '/dashboard/theme-studio'];",
     "const results = [];",
     "for (const route of pages) {",
     "  const page = await (await browser.newContext({ viewport: { width: 1440, height: 900 } })).newPage();",
@@ -253,7 +253,7 @@ async function modeAccessibility() {
       if (v.impact === "critical" || v.impact === "serious") criticalSerious += v.nodes;
     }
   }
-  // Upstream baseline (unmodified Studio Admin /dashboard/default): 3 button-name nodes from LayoutControls BaseUI select triggers (verified in Stage 5). Our apps fixed the popover trigger, leaving at most those 2 inherited select-trigger nodes on the default page. New pages (customers/gallery/theme-studio) must be at zero.
+  // Upstream baseline (unmodified Studio Admin /dashboard/default): 3 button-name nodes from LayoutControls BaseUI select triggers (verified in Stage 5). Our apps fixed the popover trigger, leaving at most those 2 inherited select-trigger nodes on the default page. New pages (customers/theme-studio) must be at zero.
   const newPagesBad = results.filter(function (r) { return r.route !== "/dashboard/default"; }).reduce(function (acc, r) { return acc + r.violations.filter(function (v) { return v.impact === "critical" || v.impact === "serious"; }).reduce(function (a, v) { return a + v.nodes; }, 0); }, 0);
   const defaultBad = criticalSerious - newPagesBad;
   writeFileSync(path.join(REPORTS, "accessibility.json"), JSON.stringify({ pages: results, criticalSeriousNodes: criticalSerious, upstreamBaselineButtonNameOnDefault: 3, defaultPageCriticalSerious: defaultBad, newPagesCriticalSerious: newPagesBad }, null, 2) + "\n");

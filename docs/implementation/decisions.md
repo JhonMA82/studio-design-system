@@ -34,3 +34,6 @@ enforce_admins=false: the repo owner can still push directly (stage evidence
 workflow), while pull requests and non-admin pushes are gated by CI. Force-push
 and deletion are disabled. The scheduled G01 workflow is not a per-PR check, so
 per-PR protection relies on the fast CI jobs above plus gate:status consistency.
+
+## 2026-12-11 — G10 clean starters keep customers + Theme Studio
+Demo dashboards/apps were removed from the four starters (canonical gallery preserved in Showcase). Kept as fundamental surfaces: auth, clean panel, the DB-backed customers resource (the functional DataTable/form reference; the G11 domain replaces it per app), and Theme Studio — it is the profile-import surface required as preinstalled by G10, and advanced editor capabilities extend via the registry. Demo-only deps (@fullcalendar, d3-geo, topojson, @dnd-kit) uninstalled. Editor copies diverge by stack: Base UI render triggers + @/components in Next/TanStack/Showcase; Radix asChild + @/studio/components in Laravel Go/Rust.
