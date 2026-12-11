@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T04:06:53.347Z",
+  "generatedAt": "2026-12-11T04:06:54.515Z",
   "generatedBy": "scripts/verify/gates.mjs gate:status",
   "repositories": {
-    "studio-design-system": "1d4a4038101422ef2d68b2e3fc483691cb5a878f",
+    "studio-design-system": "326db57bfc93c650710b6155a3d74d6f16013f25",
     "studio-admin-next": "048cf71cc013af7bd7fb52b04946fe9294f9d4d2",
     "studio-admin-tanstack": "12f16ec4e6abef41ccea9a8ebd20c3039d1422d4",
     "studio-admin-go": "2ef79ceec3d58ba4718572f606824f4a51997f70",
