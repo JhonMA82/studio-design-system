@@ -46,6 +46,7 @@ function publicRoutes(stack, dir, name) {
 
 async function visit(context, base, stack, route, mode) {
   const page = await context.newPage();
+  page.setDefaultTimeout(8000);
   const errors = [];
   page.on("pageerror", (error) => errors.push(error.message));
   try {
@@ -54,7 +55,7 @@ async function visit(context, base, stack, route, mode) {
     await page.locator("body").waitFor({ state: "visible", timeout: 15_000 });
     await page.waitForFunction((expected) => document.documentElement.classList.contains("dark") === (expected === "dark"), mode);
     if (stack === "go" || stack === "rust") await page.locator("#app > *").first().waitFor({ state: "visible" });
-    await page.evaluate(() => document.fonts.ready);
+    await Promise.race([page.evaluate(() => document.fonts.ready), setTimeout(8_000)]);
     const folder = path.join(output, "captures", stack, mode);
     mkdirSync(folder, { recursive: true });
     const file = (route === "/" ? "landing" : route.slice(1).replaceAll("/", "-")) + ".png";
@@ -76,7 +77,7 @@ async function visit(context, base, stack, route, mode) {
       await page.keyboard.press("Escape");
       await dialog.waitFor({ state: "hidden" });
     }
-    return { route, mode, status: response.status(), capture: path.relative(output, path.join(folder, file)) };
+    return { route, mode, viewport: page.viewportSize(), status: response.status(), capture: path.relative(output, path.join(folder, file)) };
   } finally {
     await page.close();
   }
@@ -95,7 +96,7 @@ try {
     let log = "";
     let child;
     try {
-      if (stack === "next") args = ["node_modules/next/dist/bin/next", "start", "-p", String(port)];
+      if (stack === "next") args = ["node_modules/next/dist/bin/next", "start", "--hostname", "127.0.0.1", "-p", String(port)];
       else if (stack === "tanstack") args = [".output/server/index.mjs"];
       else {
         Object.assign(env, {
