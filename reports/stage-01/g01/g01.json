@@ -1,0 +1,214 @@
+{
+  "stage": 1,
+  "gate": "G01",
+  "status": "PASSED",
+  "generatedAt": "2026-12-11T00:47:17.069Z",
+  "repositories": {
+    "studio-design-system": {
+      "commit": "f49fb8481215fac54c9b411254262e74d249f740",
+      "tree": "5e276043d67db9f2a18cf7db198bb7bbb15b0bf4"
+    },
+    "studio-admin-next": {
+      "commit": "1802a4b7bd37e137d2c0768463f5d4a6c4e213a3",
+      "tree": "529ab5c469cceaea82364aa8f0c35694f6be0a3d"
+    },
+    "studio-admin-tanstack": {
+      "commit": "e070072d6294ccd3551506cac79d8ccf39372e9f",
+      "tree": "7e281d51d06f381632dc56ef0572803b0a3c9c06"
+    },
+    "studio-admin-go": {
+      "commit": "e99d0aab6045bc5c5324e39257ee6f438fc71d50",
+      "tree": "14d8938ed7c32947bcbbe79db5d6978e81f0887c"
+    },
+    "studio-admin-rust": {
+      "commit": "8be01652ac706b96f8eaf4df6ff5442bd229f0c9",
+      "tree": "b6ab40f3f7a4e7eb81db5589aceffd2dc7f1219b"
+    }
+  },
+  "checks": [
+    {
+      "name": "studio-design-system-checkout",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-next-checkout",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-tanstack-checkout",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-go-checkout",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-rust-checkout",
+      "status": "PASSED"
+    },
+    {
+      "name": "canonical-inventory",
+      "status": "PASSED"
+    },
+    {
+      "name": "core-sync",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-design-system-install",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-design-system-types",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-design-system-lint",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-design-system-tokens",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-design-system-architecture",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-design-system-registry",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-design-system-unit",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-design-system-reproducible-tree",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-next-install",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-next-build",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-next-types",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-next-reproducible-tree",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-tanstack-install",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-tanstack-build",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-tanstack-types",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-tanstack-reproducible-tree",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-go-install",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-go-build",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-go-types",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-go-native-build",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-go-native-tests",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-go-reproducible-tree",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-rust-install",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-rust-build",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-rust-types",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-rust-native-build",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-rust-native-tests",
+      "status": "PASSED"
+    },
+    {
+      "name": "studio-admin-rust-reproducible-tree",
+      "status": "PASSED"
+    },
+    {
+      "name": "canonical-browser-and-visual",
+      "status": "PASSED"
+    },
+    {
+      "name": "visual-baseline-comparison",
+      "status": "PASSED"
+    }
+  ],
+  "tests": {
+    "passed": 29,
+    "failed": 0,
+    "skipped": 0
+  },
+  "blockers": [],
+  "evidence": [
+    "canonical-inventory.json",
+    "studio-design-system-install.log",
+    "studio-design-system-types.log",
+    "studio-design-system-lint.log",
+    "studio-design-system-tokens.log",
+    "studio-design-system-architecture.log",
+    "studio-design-system-registry.log",
+    "studio-design-system-unit.log",
+    "studio-admin-next-install.log",
+    "studio-admin-next-build.log",
+    "studio-admin-next-types.log",
+    "studio-admin-tanstack-install.log",
+    "studio-admin-tanstack-build.log",
+    "studio-admin-tanstack-types.log",
+    "studio-admin-go-install.log",
+    "studio-admin-go-build.log",
+    "studio-admin-go-types.log",
+    "studio-admin-go-native-build.log",
+    "studio-admin-go-native-tests.log",
+    "studio-admin-rust-install.log",
+    "studio-admin-rust-build.log",
+    "studio-admin-rust-types.log",
+    "studio-admin-rust-native-build.log",
+    "studio-admin-rust-native-tests.log",
+    "canonical-browser-and-visual.log",
+    "browser.json",
+    "visual-baseline-comparison.log",
+    "visual-differences.json"
+  ]
+}
