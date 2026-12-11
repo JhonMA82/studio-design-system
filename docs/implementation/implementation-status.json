@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T03:22:20.402Z",
+  "generatedAt": "2026-12-11T03:23:24.469Z",
   "generatedBy": "scripts/verify/gates.mjs gate:status",
   "repositories": {
-    "studio-design-system": "b32763ee53d68f07eac7a64646850d2eda2a3405",
+    "studio-design-system": "6167be8c55df44ab02389d22c64a163425700d08",
     "studio-admin-next": "934f7cea6e870a190e82dedcfd684095d3e01efa",
     "studio-admin-tanstack": "078c44d6d39c21a2ef8a3cc4ecf68b56e888d6bf",
     "studio-admin-go": "b38f99a4939f38e960441790b276e8e1da1d347b",
@@ -27,20 +27,24 @@
     {
       "id": "G02",
       "name": "Contrato de Design Tokens y direccion de dependencias",
-      "status": "NOT_STARTED",
-      "reasons": [
-        "no evidence; run: npm run gate:verify -- G02"
-      ],
-      "evidence": null,
-      "evidenceCommits": null,
-      "generatedAt": null
+      "status": "PASSED",
+      "reasons": [],
+      "evidence": "reports/gates/G02.json",
+      "evidenceCommits": {
+        "studio-design-system": "6167be8c55df44ab02389d22c64a163425700d08",
+        "studio-admin-next": "934f7cea6e870a190e82dedcfd684095d3e01efa",
+        "studio-admin-tanstack": "078c44d6d39c21a2ef8a3cc4ecf68b56e888d6bf",
+        "studio-admin-go": "b38f99a4939f38e960441790b276e8e1da1d347b",
+        "studio-admin-rust": "32e4d00834c41a62af75d0eff2b0c59d2514b42a"
+      },
+      "generatedAt": "2026-12-11T03:23:23.652Z"
     },
     {
       "id": "G03",
       "name": "Theme Engine (herencia, resolucion, persistencia)",
-      "status": "BLOCKED",
+      "status": "NOT_STARTED",
       "reasons": [
-        "predecessor G02 has no evidence"
+        "no evidence; run: npm run gate:verify -- G03"
       ],
       "evidence": null,
       "evidenceCommits": null,
@@ -51,7 +55,6 @@
       "name": "Componentes, patrones y bloques",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G02 has no evidence",
         "predecessor G03 has no evidence"
       ],
       "evidence": null,
@@ -63,7 +66,6 @@
       "name": "Studio Showcase",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G02 has no evidence",
         "predecessor G03 has no evidence",
         "predecessor G04 has no evidence"
       ],
@@ -76,7 +78,6 @@
       "name": "Theme Studio y Design Profiles",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G02 has no evidence",
         "predecessor G03 has no evidence",
         "predecessor G04 has no evidence",
         "predecessor G05 has no evidence"
@@ -90,7 +91,6 @@
       "name": "Adaptadores y puertos Laravel",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G02 has no evidence",
         "predecessor G03 has no evidence",
         "predecessor G04 has no evidence",
         "predecessor G05 has no evidence",
@@ -105,7 +105,6 @@
       "name": "Registry y distribucion granular",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G02 has no evidence",
         "predecessor G03 has no evidence",
         "predecessor G04 has no evidence",
         "predecessor G05 has no evidence",
@@ -121,7 +120,6 @@
       "name": "Skills y Reference Matrix",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G02 has no evidence",
         "predecessor G03 has no evidence",
         "predecessor G04 has no evidence",
         "predecessor G05 has no evidence",
@@ -138,7 +136,6 @@
       "name": "Clean Starters (GitHub Templates)",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G02 has no evidence",
         "predecessor G03 has no evidence",
         "predecessor G04 has no evidence",
         "predecessor G05 has no evidence",
@@ -156,7 +153,6 @@
       "name": "Demostracion real de productividad (dominio)",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G02 has no evidence",
         "predecessor G03 has no evidence",
         "predecessor G04 has no evidence",
         "predecessor G05 has no evidence",
@@ -175,7 +171,6 @@
       "name": "Release estable",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G02 has no evidence",
         "predecessor G03 has no evidence",
         "predecessor G04 has no evidence",
         "predecessor G05 has no evidence",
