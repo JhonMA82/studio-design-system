@@ -142,7 +142,10 @@ for (const [name, dir] of Object.entries(projects)) {
       }
     });
   }
-  check(name + "-reproducible-tree", () => requireClean(dir));
+  check(name + "-reproducible-tree", () => {
+    requireClean(dir);
+    if (git(dir, "rev-parse", "HEAD") !== repositories[name].commit) throw new Error("HEAD changed during verification");
+  });
 }
 
 check("canonical-browser-and-visual", () => {

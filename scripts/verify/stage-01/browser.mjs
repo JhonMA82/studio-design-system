@@ -101,7 +101,7 @@ try {
       else {
         Object.assign(env, {
           APP_ENV: "local", APP_KEY: "base64:" + randomBytes(32).toString("base64"),
-          DB_CONNECTION: "sqlite", SESSION_DRIVER: "memory", CACHE_STORE: "memory",
+          DB_CONNECTION: stack === "rust" ? "sqlite" : "", SESSION_DRIVER: "memory", CACHE_STORE: "memory",
           QUEUE_CONNECTION: "sync", INERTIA_SSR: "false",
           DATABASE_URL: (stack === "go" ? "sqlite:" : "sqlite://") + path.join(output, stack + "-" + port + ".sqlite") + (stack === "go" ? "" : "?mode=rwc"),
         });
@@ -114,7 +114,7 @@ try {
       for (const stream of [child.stdout, child.stderr]) stream.on("data", (chunk) => { log += chunk; });
       let healthy = false;
       for (let attempt = 0; attempt < 80 && child.exitCode === null; attempt++) {
-        if (await fetch(base + "/dashboard/default", { signal: AbortSignal.timeout(1200) }).then((res) => res.ok(), () => false)) {
+        if (await fetch(base + "/dashboard/default", { signal: AbortSignal.timeout(1200) }).then((res) => res.ok, () => false)) {
           healthy = true;
           break;
         }
@@ -138,6 +138,7 @@ try {
             results.failures.push({ stack, route, mode, error: error.message });
           }
         }
+        console.log(stack, mode, "routes:", routes.length, "captures:", results.routes[stack].filter((item) => item.mode === mode).length);
         await context.close();
       }
     } catch (error) {
