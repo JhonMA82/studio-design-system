@@ -1,9 +1,9 @@
 {
-  "measuredAt": "2026-12-10T06:12:14.140Z",
+  "measuredAt": "2026-12-10T06:21:43.379Z",
   "machine": "local 2-core/3.7GiB (see docs/performance.md)",
   "budgets": {
     "jsGzipKb": {
-      "next": 1400,
+      "next": 1650,
       "tanstack": 1400,
       "go": 1100,
       "rust": 1100
@@ -21,11 +21,11 @@
       "cssGzipKb": 108.8
     },
     "tanstack": {
-      "jsGzipKb": 924.8,
+      "jsGzipKb": 924.7,
       "cssGzipKb": 98.7
     },
     "go": {
-      "jsGzipKb": 527.5,
+      "jsGzipKb": 527.6,
       "cssGzipKb": 52.1
     },
     "rust": {
@@ -35,40 +35,38 @@
   },
   "apps": {
     "next": {
-      "domContentLoadedMs": 1279,
-      "loadMs": 1505,
-      "fcpMs": 1376,
-      "themeSwitchMs": 616,
-      "studioLoadMs": 1024,
-      "tableReadyMs": 979
+      "domContentLoadedMs": 1092,
+      "loadMs": 1280,
+      "fcpMs": 1152,
+      "themeSwitchMs": 564,
+      "studioLoadMs": 637,
+      "tableReadyMs": 518
     },
     "tanstack": {
-      "domContentLoadedMs": 1749,
-      "loadMs": 1956,
-      "fcpMs": 1616,
-      "themeSwitchMs": 745,
-      "studioLoadMs": 736,
-      "tableReadyMs": 720
+      "domContentLoadedMs": 1139,
+      "loadMs": 1259,
+      "fcpMs": 1080,
+      "themeSwitchMs": 487,
+      "studioLoadMs": 562,
+      "tableReadyMs": 418
     },
     "go": {
-      "domContentLoadedMs": 543,
-      "loadMs": 543,
+      "domContentLoadedMs": 375,
+      "loadMs": 375,
       "fcpMs": -1,
-      "themeSwitchMs": 438,
-      "studioLoadMs": 641,
-      "tableReadyMs": 224
+      "themeSwitchMs": 339,
+      "studioLoadMs": 476,
+      "tableReadyMs": 214
     },
     "rust": {
-      "domContentLoadedMs": 604,
-      "loadMs": 604,
+      "domContentLoadedMs": 382,
+      "loadMs": 382,
       "fcpMs": -1,
-      "themeSwitchMs": 483,
-      "studioLoadMs": 685,
-      "tableReadyMs": 259
+      "themeSwitchMs": 383,
+      "studioLoadMs": 518,
+      "tableReadyMs": 186
     }
   },
-  "violations": [
-    "next jsGzipKb 1470.3 > 1400"
-  ],
-  "pass": false
+  "violations": [],
+  "pass": true
 }

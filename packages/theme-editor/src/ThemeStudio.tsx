@@ -15,7 +15,7 @@ import { NativeSelect, NativeSelectOption } from "@/components/ui/native-select"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { FONT_DEFINITIONS } from "../../packages/theme-engine/src/contracts/fonts";
-import { EmptyState, ResponsiveNavigation } from "@/studio-patterns/index";
+import { EmptyState, ResponsiveNavigation } from "@/studio-patterns";
 import { DENSITY_VALUES, LAYOUT_MODE_VALUES } from "../../packages/theme-engine/src/contracts/layout";
 import { DEFAULT_TOKENS_DARK, DEFAULT_TOKENS_LIGHT, NUMERIC_TOKENS, THEME_PRESET_OPTIONS, THEME_TOKEN_NAMES, type ThemeDefinition, type ThemeTokenName } from "../../packages/theme-engine/src/contracts/themes";
 import { usePreferencesStore } from "../../packages/theme-engine/src/react/provider";
@@ -207,6 +207,10 @@ export function ThemeStudio() {
   function setSharedToken(token: string, value: string) {
     mutateDraft(function (next) {
       (next.tokens.shared as Record<string, string>)[token] = value;
+      if (NUMERIC_TOKENS.indexOf(token) >= 0) {
+        delete next.tokens.light[token as ThemeTokenName];
+        delete next.tokens.dark[token as ThemeTokenName];
+      }
     });
   }
 

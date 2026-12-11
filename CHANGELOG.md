@@ -2,6 +2,19 @@
 
 All notable changes to Studio Design System are documented here. Versioning policy: docs/versioning.md.
 
+## [1.1.0] - 2026-12-10
+
+Post-1.0.0 compliance remediation (P0 + Stage 3.1 completions from docs/audit/compliance-audit.md).
+
+### Fixed
+- TanStack font switching now applies the selected family (all 19 stylesheets linked, boot sets --app-font-sans, runtime applies on data-font changes). Boot script embeds the font-family map.
+- CI: relative-path fixes in verification/registry scripts, TanStack routeTree regenerated with pinned tsr, shadcn-from-PATH acceptance in registry builder.
+
+### Added
+- Performance budgets measured and enforced (npm run verify:perf, docs/performance.md).
+- Theme Studio: create-from-scratch themes, apply-builtin action, theme mode (light/dark/system) and motion preference (full/reduced/system) controls, simultaneous light+dark preview, navigation + empty-state preview, numeric typography controls (text scale, leading, tracking, font weights), motion duration/easing tokens.
+- New tokens: pending, chart-grid, chart-axis, chart-seq-1..5, text-scale, leading, tracking, motion-duration, motion-easing, disabled-opacity, font-weight-* (defaults AA-checked for success/info in light mode).
+
 ## [1.0.0] - 2026-12-10
 
 First stable release. Covers Stages 1-5 of the master plan.

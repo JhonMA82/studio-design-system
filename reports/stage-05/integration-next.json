@@ -28,7 +28,7 @@
     {
       "name": "font-change-inter",
       "ok": true,
-      "detail": "{\"preset\":\"brutalist\",\"mode\":\"dark\",\"font\":\"inter\",\"sidebarVariant\":\"sidebar\",\"sidebarCollapsible\":\"icon\",\"contentLayout\":\"centered\",\"navbarStyle\":\"sticky\",\"dark\":true,\"primary\":\"lab(63.8144% 59.3104 31.9492)\"}"
+      "detail": "{\"preset\":\"brutalist\",\"mode\":\"dark\",\"font\":\"inter\",\"sidebarVariant\":\"sidebar\",\"sidebarCollapsible\":\"icon\",\"contentLayout\":\"centered\",\"navbarStyle\":\"sticky\",\"dark\":true,\"primary\":\"lab(63.8144% 59.3104 31.9492)\"} familyInter=true"
     },
     {
       "name": "layout-variant-floating",

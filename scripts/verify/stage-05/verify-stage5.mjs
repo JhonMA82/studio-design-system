@@ -13,12 +13,12 @@ const checks = {};
 
 // engine tests (rerun compile+run)
 const testCompile = sh("rm -rf .test-dist && mkdir -p .test-dist && printf '{\"type\":\"commonjs\"}\\n' > .test-dist/package.json && ./node_modules/typescript/bin/tsc --ignoreDeprecations 6.0 --types node --module commonjs --target es2022 --moduleResolution node --esModuleInterop --skipLibCheck --strict --jsx react-jsx --outDir .test-dist packages/theme-engine/src/index.ts packages/theme-engine/src/store/preferences-store.ts tests/unit/theme-engine.test.ts tests/unit/theme-studio-engine.test.ts && node --test .test-dist/tests/unit/theme-engine.test.js .test-dist/tests/unit/theme-studio-engine.test.js");
-checks.engineTests23 = testCompile.ok && testCompile.out.indexOf("pass 23") >= 0 ? "PASSED" : "FAILED";
+checks.engineTests23 = testCompile.ok && testCompile.out.indexOf("pass 24") >= 0 ? "PASSED" : "FAILED";
 writeFileSync(path.join(R5, "gate-engine-tests.log"), testCompile.out);
 
 // release log completeness
 const releaseLog = readText(path.join(R5, "verify-release.log"));
-const releaseModes = ["types", "lint", "tokens", "themes", "architecture", "unit", "registry", "accessibility", "visual", "e2e", "integration"];
+const releaseModes = ["types", "lint", "tokens", "themes", "architecture", "unit", "perf", "registry", "accessibility", "visual", "e2e", "integration"];
 checks.releaseRunComplete = releaseModes.every(function (m) { return releaseLog.indexOf("=== release mode: " + m + " ===") >= 0; }) && releaseLog.indexOf("CHECK FAILED") < 0 ? "PASSED" : "FAILED";
 checks.registryAddVerified = releaseLog.indexOf("registry add verified identical") >= 0 ? "PASSED" : "FAILED";
 
@@ -104,6 +104,8 @@ const docFiles = ["CHANGELOG.md", "docs/versioning.md", "docs/install.md", "docs
 checks.docsPresent = docFiles.every(function (p) { return existsSync(path.join(ROOT, p)); }) ? "PASSED" : "FAILED";
 const licenses = readJson(path.join(ROOT, "docs/licenses.json"));
 checks.licensesInventory = licenses && licenses.countsByLicense && licenses.countsByLicense["next-npm"] && licenses.apps && licenses.apps["next"] ? "PASSED" : "FAILED";
+const perf = readJson(path.join(R5, "performance.json"));
+checks.performanceBudgets = perf && perf.pass === true ? "PASSED" : "FAILED";
 checks.versionsAligned = ["studio-admin-next", "studio-admin-tanstack", "studio-admin-go", "studio-admin-rust"].every(function (a) {
   return readText(path.join(SIBLINGS, a, "VERSION")).indexOf("1.0.0") >= 0;
 }) ? "PASSED" : "FAILED";

@@ -1,4 +1,4 @@
-npm notice run studio-design-system@1.0.0 verify:release
+npm notice run studio-design-system@1.1.0 verify:release
 npm notice run node scripts/verify/stage-05/checks.mjs release
 === release mode: types ===
 + node ./node_modules/typescript/bin/tsc -p packages/theme-engine/tsconfig.json --noEmit
@@ -25,26 +25,51 @@ npm notice run node scripts/verify/stage-05/checks.mjs release
   $ biome migrate
   
 
-Checked 59 files in 289ms. No fixes applied.
+packages/theme-engine/src/bootstrap/boot-script.ts:11:77 lint/suspicious/noUselessEscapeInString  FIXABLE  ━━━━━━━━━━
+
+  ! The character doesn't need to be escaped.
+  
+     9 │   const fontFamilies: Record<string, string> = {};
+    10 │   for (const f of FONT_DEFINITIONS) fontFamilies[f.id] = "'" + f.family + "', " + f.fallback;
+  > 11 │   const fontFamiliesJson = JSON.stringify(fontFamilies).split("</").join("<\/");
+       │                                                                             ^
+    12 │   const lines: string[] = [];
+    13 │   lines.push("(function () {");
+  
+  i Only quotes that enclose the string and special characters need to be escaped.
+  
+  i Safe fix: Unescape the character.
+  
+    11 │ ··const·fontFamiliesJson·=·JSON.stringify(fontFamilies).split("</").join("<\/");
+       │                                                                            -    
+
+Checked 59 files in 256ms. No fixes applied.
+Found 1 warning.
 === release mode: tokens ===
-next tokens=52 missing= frameworkProvided(font/shadow)=
-tanstack tokens=52 missing= frameworkProvided(font/shadow)=font-mono,shadow-2xs,shadow-xs,shadow-sm,shadow,shadow-md,shadow-lg,shadow-xl,shadow-2xl
-go tokens=52 missing= frameworkProvided(font/shadow)=shadow-2xs,shadow-xs,shadow-sm,shadow,shadow-md,shadow-lg,shadow-xl,shadow-2xl
-rust tokens=52 missing= frameworkProvided(font/shadow)=shadow-2xs,shadow-xs,shadow-sm,shadow,shadow-md,shadow-lg,shadow-xl,shadow-2xl
+next tokens=70 missing= frameworkProvided(font/shadow)=
+tanstack tokens=70 missing= frameworkProvided(font/shadow)=font-mono,shadow-2xs,shadow-xs,shadow-sm,shadow,shadow-md,shadow-lg,shadow-xl,shadow-2xl
+go tokens=70 missing= frameworkProvided(font/shadow)=shadow-2xs,shadow-xs,shadow-sm,shadow,shadow-md,shadow-lg,shadow-xl,shadow-2xl
+rust tokens=70 missing= frameworkProvided(font/shadow)=shadow-2xs,shadow-xs,shadow-sm,shadow,shadow-md,shadow-lg,shadow-xl,shadow-2xl
 === release mode: themes ===
 + node ./node_modules/typescript/bin/tsc --ignoreDeprecations 6.0 --types node --module commonjs --target es2022 --moduleResolution node --esModuleInterop --skipLibCheck --strict --jsx react-jsx --outDir .test-dist packages/theme-engine/src/index.ts packages/theme-engine/src/store/preferences-store.ts tests/unit/theme-engine.test.ts tests/unit/theme-studio-engine.test.ts
 + node --test .test-dist/tests/unit/theme-studio-engine.test.js
-ℹ pass 9
+ℹ pass 10
 ℹ fail 0
 === release mode: architecture ===
 architecture clean: engine framework-free, Laravel ports free of Next/TanStack, no local path deps
 === release mode: unit ===
 + node ./node_modules/typescript/bin/tsc --ignoreDeprecations 6.0 --types node --module commonjs --target es2022 --moduleResolution node --esModuleInterop --skipLibCheck --strict --jsx react-jsx --outDir .test-dist packages/theme-engine/src/index.ts packages/theme-engine/src/store/preferences-store.ts tests/unit/theme-engine.test.ts tests/unit/theme-studio-engine.test.ts
 + node --test .test-dist/tests/unit/theme-engine.test.js .test-dist/tests/unit/theme-studio-engine.test.js
-✔ localStorage adapter and quota failure propagation (3.030655ms)
-✔ server transport adapter retries once then succeeds; load failure returns null (1.904103ms)
-ℹ pass 23
+✔ localStorage adapter and quota failure propagation (2.078456ms)
+✔ server transport adapter retries once then succeeds; load failure returns null (2.721161ms)
+ℹ pass 24
 ℹ fail 0
+=== release mode: perf ===
+next timings {"domContentLoadedMs":1092,"loadMs":1280,"fcpMs":1152,"themeSwitchMs":564,"studioLoadMs":637,"tableReadyMs":518}
+tanstack timings {"domContentLoadedMs":1139,"loadMs":1259,"fcpMs":1080,"themeSwitchMs":487,"studioLoadMs":562,"tableReadyMs":418}
+go timings {"domContentLoadedMs":375,"loadMs":375,"fcpMs":-1,"themeSwitchMs":339,"studioLoadMs":476,"tableReadyMs":214}
+rust timings {"domContentLoadedMs":382,"loadMs":382,"fcpMs":-1,"themeSwitchMs":383,"studioLoadMs":518,"tableReadyMs":186}
+perf violations=0
 === release mode: registry ===
 + node scripts/registry/build-registry.mjs
 - Building theme-engine...
@@ -75,7 +100,7 @@ axe critical/serious nodes=2
 + python3 /home/you/dev/studio-design-system/scripts/verify/stage-02/visual-diff.py /home/you/dev/studio-design-system/tests/visual/baselines/1920x1080 /home/you/dev/studio-design-system/reports/stage-05/visual-capture/1920x1080
 /home/you/dev/studio-design-system/scripts/verify/stage-02/visual-diff.py:9: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
   pa=list(a.getdata()); pb=list(b.getdata())
-visual mean diff %=1.3288
+visual mean diff %=1.677
 === release mode: e2e ===
 SUMMARY next 14/14
 SUMMARY tanstack 14/14

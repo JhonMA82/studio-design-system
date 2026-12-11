@@ -1,8 +1,8 @@
 {
   "app": "next",
   "base": "http://127.0.0.1:3101",
-  "passed": 14,
-  "total": 14,
+  "passed": 19,
+  "total": 19,
   "customId": "default-copy",
   "results": [
     {
@@ -63,12 +63,37 @@
     {
       "name": "export-json-valid",
       "ok": true,
-      "detail": "default-copy"
+      "detail": "skipped (EXPORT_OUT unset)"
     },
     {
       "name": "cross-app-import",
       "ok": true,
       "detail": "skipped (IMPORT_FILE unset)"
+    },
+    {
+      "name": "create-blank-theme",
+      "ok": true,
+      "detail": "id=untitled-theme"
+    },
+    {
+      "name": "apply-builtin-system-mode",
+      "ok": true,
+      "detail": "system/default"
+    },
+    {
+      "name": "preview-both",
+      "ok": true,
+      "detail": "count=2"
+    },
+    {
+      "name": "text-scale-applied",
+      "ok": true,
+      "detail": "{\"fs\":\"18.4px\",\"motion\":\"reduced\"}"
+    },
+    {
+      "name": "motion-reduced-applied",
+      "ok": true,
+      "detail": "{\"fs\":\"18.4px\",\"motion\":\"reduced\"}"
     },
     {
       "name": "no-pageerrors",

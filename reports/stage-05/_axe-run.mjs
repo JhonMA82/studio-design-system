@@ -1,7 +1,7 @@
 import { chromium } from 'playwright-core';
 import { readFileSync } from 'node:fs';
 const BASE = process.env.BASE_URL;
-const axeSource = readFileSync('/home/you/dev/studio-design-system/node_modules/axe-core/axe.min.js', 'utf8');
+const axeSource = readFileSync(process.env.AXE_MIN, 'utf8');
 const browser = await chromium.launch({ executablePath: process.env.CHROME_BIN, args: ['--no-sandbox'] });
 const pages = ['/dashboard/default', '/dashboard/customers', '/dashboard/gallery', '/dashboard/theme-studio'];
 const results = [];
