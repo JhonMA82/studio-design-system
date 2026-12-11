@@ -1,10 +1,10 @@
 {
   "gate": "G09",
   "status": "PASSED",
-  "generatedAt": "2026-12-11T23:03:12.364Z",
-  "startedAt": "2026-12-11T23:03:11.768Z",
+  "generatedAt": "2026-12-11T23:22:49.401Z",
+  "startedAt": "2026-12-11T23:22:48.809Z",
   "commits": {
-    "studio-design-system": "07bfbe05b326df00569dd7d0e5a125739c3c8151",
+    "studio-design-system": "abf55d78c538e7f3ced36f058c208a9c3a0788d9",
     "studio-admin-next": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
     "studio-admin-tanstack": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
     "studio-admin-go": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
@@ -20,7 +20,7 @@
         "verify:architecture"
       ],
       "exitCode": 0,
-      "durationMs": 552
+      "durationMs": 549
     },
     {
       "id": "reference-matrix",

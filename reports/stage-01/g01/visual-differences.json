@@ -164,7 +164,7 @@
       "status": "PASS",
       "baseline": "390x844/default-dark-landing.png",
       "capture": "captures/go/dark/landing.png",
-      "changedPixelPercent": 57.5647,
+      "changedPixelPercent": 57.6947,
       "budgetPercent": 72.96
     },
     {
@@ -224,7 +224,7 @@
       "status": "PASS",
       "baseline": "390x844/default-dark-landing.png",
       "capture": "captures/rust/dark/landing.png",
-      "changedPixelPercent": 57.5647,
+      "changedPixelPercent": 57.6947,
       "budgetPercent": 73.12
     },
     {

@@ -1,9 +1,9 @@
 {
   "repositories": {
     "studio-design-system": {
-      "commit": "2e9a287499a4a68dc07f957088cc1aa306f99950",
-      "source": "https://github.com/JhonMA82/studio-design-system/tree/2e9a287499a4a68dc07f957088cc1aa306f99950",
-      "trackedFiles": 1248,
+      "commit": "abf55d78c538e7f3ced36f058c208a9c3a0788d9",
+      "source": "https://github.com/JhonMA82/studio-design-system/tree/abf55d78c538e7f3ced36f058c208a9c3a0788d9",
+      "trackedFiles": 1258,
       "routes": [],
       "routeEntryFiles": [],
       "components": [
@@ -403,8 +403,8 @@
       ]
     },
     "studio-admin-next": {
-      "commit": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
-      "source": "https://github.com/JhonMA82/studio-admin-next/tree/1c5f10be84f5988f250d15df5d45bb889377c9ab",
+      "commit": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
+      "source": "https://github.com/JhonMA82/studio-admin-next/tree/4341afff1987dda3771ab98fb22fed3ee06bf4e0",
       "trackedFiles": 214,
       "routes": [
         "src/app/(external)/page.tsx",
@@ -618,8 +618,8 @@
       "skills": []
     },
     "studio-admin-tanstack": {
-      "commit": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
-      "source": "https://github.com/JhonMA82/studio-admin-tanstack/tree/32c17d94f8cd3252fc9eed9969714fef7758aa73",
+      "commit": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
+      "source": "https://github.com/JhonMA82/studio-admin-tanstack/tree/2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
       "trackedFiles": 231,
       "routes": [
         "src/routeTree.gen.ts",
@@ -861,8 +861,8 @@
       "skills": []
     },
     "studio-admin-go": {
-      "commit": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
-      "source": "https://github.com/JhonMA82/studio-admin-go/tree/4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
+      "commit": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
+      "source": "https://github.com/JhonMA82/studio-admin-go/tree/1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
       "trackedFiles": 276,
       "routes": [
         "handlers/customers/customers.go",
@@ -1107,8 +1107,8 @@
       ]
     },
     "studio-admin-rust": {
-      "commit": "2d74ab2332106b875a419cc371c934b5a9fa92c6",
-      "source": "https://github.com/JhonMA82/studio-admin-rust/tree/2d74ab2332106b875a419cc371c934b5a9fa92c6",
+      "commit": "6a4247df578dbbe0ebd615382883ab63b878142d",
+      "source": "https://github.com/JhonMA82/studio-admin-rust/tree/6a4247df578dbbe0ebd615382883ab63b878142d",
       "trackedFiles": 280,
       "routes": [
         "resources/js/pages/Error.tsx",

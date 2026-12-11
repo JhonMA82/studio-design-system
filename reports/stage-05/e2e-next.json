@@ -1,8 +1,8 @@
 {
   "app": "next",
   "base": "http://127.0.0.1:3101",
-  "passed": 9,
-  "total": 12,
+  "passed": 13,
+  "total": 13,
   "results": [
     {
       "name": "customers-loads",
@@ -50,19 +50,24 @@
       "detail": "viewButtons=0"
     },
     {
-      "name": "gallery-loads",
-      "ok": false,
+      "name": "theme-studio-loads",
+      "ok": true,
       "detail": ""
     },
     {
-      "name": "gallery-permission-gate",
-      "ok": false,
+      "name": "theme-studio-presets",
+      "ok": true,
       "detail": ""
     },
     {
-      "name": "scenario-exception",
-      "ok": false,
-      "detail": "TimeoutError: locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('gallery-form-name')\u001b[22m\n"
+      "name": "theme-studio-duplicate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-pageerrors",
+      "ok": true,
+      "detail": ""
     }
   ],
   "pageErrors": []

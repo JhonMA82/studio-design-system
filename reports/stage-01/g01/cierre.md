@@ -1,17 +1,17 @@
-# Cierre G01 — ejecución acreditada 2026-12-11T07:02:38.027Z
+# Cierre G01 — ejecución acreditada 2026-12-11T23:21:07.692Z
 
-Gate controller: `npm run gate:verify -- G01` → `reports/gates/G01.json` (PASSED). Cadena acreditada hasta G11 en reports/gates/.
+Gate controller: `npm run gate:verify -- G01` → PASSED. Cadena completa G01-G12 acreditada en reports/gates/ (release 1.2.0).
 Runner: `npm run verify:g01`. Logs y capturas: `reports/stage-01/current/` (gitignoreado; artefacto CI `g01-evidence`).
 
 ## Commits verificados
 
 | Repositorio | Commit |
 |---|---|
-| studio-design-system | `2e9a287499a4a68dc07f957088cc1aa306f99950` |
-| studio-admin-next | `1c5f10be84f5988f250d15df5d45bb889377c9ab` |
-| studio-admin-tanstack | `32c17d94f8cd3252fc9eed9969714fef7758aa73` |
-| studio-admin-go | `4f281e5089cbb9e830ad3f8861c1abfd34636a9f` |
-| studio-admin-rust | `2d74ab2332106b875a419cc371c934b5a9fa92c6` |
+| studio-design-system | `abf55d78c538e7f3ced36f058c208a9c3a0788d9` |
+| studio-admin-next | `4341afff1987dda3771ab98fb22fed3ee06bf4e0` |
+| studio-admin-tanstack | `2c28b0eb3653029ef2d5097a8cf2c71d9b232628` |
+| studio-admin-go | `1930838c10ba8fb7a046981f7c47ae2f0fdfce51` |
+| studio-admin-rust | `6a4247df578dbbe0ebd615382883ab63b878142d` |
 
 ## Resultados
 

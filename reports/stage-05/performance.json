@@ -1,5 +1,5 @@
 {
-  "measuredAt": "2026-12-11T23:09:23.496Z",
+  "measuredAt": "2026-12-11T23:24:38.103Z",
   "machine": "local 2-core/3.7GiB (see docs/performance.md)",
   "budgets": {
     "jsGzipKb": {
@@ -35,36 +35,36 @@
   },
   "apps": {
     "next": {
-      "domContentLoadedMs": 751,
-      "loadMs": 900,
-      "fcpMs": 804,
-      "themeSwitchMs": 282,
-      "studioLoadMs": 580,
-      "tableReadyMs": 677
+      "domContentLoadedMs": 373,
+      "loadMs": 822,
+      "fcpMs": 740,
+      "themeSwitchMs": 267,
+      "studioLoadMs": 601,
+      "tableReadyMs": 501
     },
     "tanstack": {
-      "domContentLoadedMs": 687,
-      "loadMs": 854,
-      "fcpMs": 752,
-      "themeSwitchMs": 261,
-      "studioLoadMs": 561,
-      "tableReadyMs": 500
+      "domContentLoadedMs": 701,
+      "loadMs": 881,
+      "fcpMs": 776,
+      "themeSwitchMs": 249,
+      "studioLoadMs": 566,
+      "tableReadyMs": 434
     },
     "go": {
-      "domContentLoadedMs": 331,
-      "loadMs": 331,
+      "domContentLoadedMs": 305,
+      "loadMs": 305,
       "fcpMs": -1,
-      "themeSwitchMs": 246,
-      "studioLoadMs": 555,
-      "tableReadyMs": 248
+      "themeSwitchMs": 271,
+      "studioLoadMs": 476,
+      "tableReadyMs": 265
     },
     "rust": {
-      "domContentLoadedMs": 327,
-      "loadMs": 328,
+      "domContentLoadedMs": 321,
+      "loadMs": 322,
       "fcpMs": -1,
-      "themeSwitchMs": 267,
-      "studioLoadMs": 520,
-      "tableReadyMs": 258
+      "themeSwitchMs": 257,
+      "studioLoadMs": 509,
+      "tableReadyMs": 545
     }
   },
   "violations": [],

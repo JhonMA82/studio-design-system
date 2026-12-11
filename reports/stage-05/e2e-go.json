@@ -1,8 +1,8 @@
 {
   "app": "go",
   "base": "http://127.0.0.1:8000",
-  "passed": 14,
-  "total": 14,
+  "passed": 13,
+  "total": 13,
   "results": [
     {
       "name": "customers-loads",
@@ -32,7 +32,7 @@
     {
       "name": "detail-shows-record",
       "ok": true,
-      "detail": "Status\nActive\nEmail\nada@stage4.test\nCompany\nAcme\nCreated\n2026-12-11T02:12:49.44765Z\nEdit customer"
+      "detail": "Status\nActive\nEmail\nada@stage4.test\nCompany\nAcme\nCreated\n2026-12-11T23:28:17.719141Z\nEdit customer"
     },
     {
       "name": "edit-persists",
@@ -50,22 +50,17 @@
       "detail": "viewButtons=0"
     },
     {
-      "name": "gallery-loads",
+      "name": "theme-studio-loads",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "gallery-permission-gate",
+      "name": "theme-studio-presets",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "gallery-form-validation",
-      "ok": true,
-      "detail": ""
-    },
-    {
-      "name": "notification-center-opens",
+      "name": "theme-studio-duplicate",
       "ok": true,
       "detail": ""
     },

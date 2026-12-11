@@ -1,5 +1,5 @@
 ▲ Next.js 16.5.1
 - Local:         http://localhost:3101
 - Network:       http://192.168.0.128:3101
-✓ Ready in 434ms
-✓ Running next.config.mjs took 81ms
+✓ Ready in 380ms
+✓ Running next.config.mjs took 43ms
