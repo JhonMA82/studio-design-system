@@ -1,10 +1,10 @@
 {
   "gate": "G03",
   "status": "PASSED",
-  "generatedAt": "2026-12-11T04:06:34.719Z",
-  "startedAt": "2026-12-11T04:06:19.258Z",
+  "generatedAt": "2026-12-11T04:23:57.528Z",
+  "startedAt": "2026-12-11T04:23:40.735Z",
   "commits": {
-    "studio-design-system": "1d4a4038101422ef2d68b2e3fc483691cb5a878f",
+    "studio-design-system": "7c0c23168fd19c2d23326dcc9ce8029f85cfbc16",
     "studio-admin-next": "048cf71cc013af7bd7fb52b04946fe9294f9d4d2",
     "studio-admin-tanstack": "12f16ec4e6abef41ccea9a8ebd20c3039d1422d4",
     "studio-admin-go": "2ef79ceec3d58ba4718572f606824f4a51997f70",
@@ -20,7 +20,7 @@
         "verify:themes"
       ],
       "exitCode": 0,
-      "durationMs": 7382
+      "durationMs": 8067
     },
     {
       "id": "unit",
@@ -31,7 +31,7 @@
         "test:unit"
       ],
       "exitCode": 0,
-      "durationMs": 8035
+      "durationMs": 8680
     },
     {
       "id": "theme-inheritance",

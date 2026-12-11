@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "playful-pop",
+  "name": "Playful Pop",
+  "appearance": {
+    "themeId": "playful-pop",
+    "mode": "light",
+    "typographyId": "outfit",
+    "densityId": "compact",
+    "layoutId": "floating",
+    "sidebarVariant": "floating"
+  },
+  "theme": {
+    "schemaVersion": 1,
+    "id": "playful-pop",
+    "name": "Playful Pop",
+    "extends": "soft-pop",
+    "tokens": {
+      "light": {
+        "primary": "#ff5d8f",
+        "primary-foreground": "#ffffff",
+        "accent": "#ffd166",
+        "radius": "1rem"
+      },
+      "dark": {
+        "primary": "#ff8fab",
+        "accent": "#ffd166"
+      },
+      "shared": {
+        "text-scale": "1.05"
+      }
+    }
+  },
+  "branding": {
+    "name": "Pop Studio",
+    "usePrimaryColor": false
+  }
+}

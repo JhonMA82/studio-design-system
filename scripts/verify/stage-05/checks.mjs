@@ -122,11 +122,11 @@ function modeTokens() {
 function compileTests() {
   mkdirSync(".test-dist", { recursive: true });
   writeFileSync(".test-dist/package.json", JSON.stringify({ type: "commonjs" }) + "\n");
-  runOk("node", ["./node_modules/typescript/bin/tsc", "--ignoreDeprecations", "6.0", "--types", "node", "--module", "commonjs", "--target", "es2022", "--moduleResolution", "node", "--esModuleInterop", "--skipLibCheck", "--strict", "--jsx", "react-jsx", "--outDir", ".test-dist", "packages/theme-engine/src/index.ts", "packages/theme-engine/src/store/preferences-store.ts", "tests/unit/theme-engine.test.ts", "tests/unit/theme-studio-engine.test.ts", "tests/unit/theme-inheritance.test.ts"]);
+  runOk("node", ["./node_modules/typescript/bin/tsc", "--ignoreDeprecations", "6.0", "--types", "node", "--module", "commonjs", "--target", "es2022", "--moduleResolution", "node", "--esModuleInterop", "--skipLibCheck", "--strict", "--jsx", "react-jsx", "--outDir", ".test-dist", "packages/theme-engine/src/index.ts", "packages/theme-engine/src/store/preferences-store.ts", "tests/unit/theme-engine.test.ts", "tests/unit/theme-studio-engine.test.ts", "tests/unit/theme-inheritance.test.ts", "tests/unit/design-profiles.test.ts"]);
 }
 function modeUnit() {
   compileTests();
-  const out = runOk("node", ["--test", ".test-dist/tests/unit/theme-engine.test.js", ".test-dist/tests/unit/theme-studio-engine.test.js", ".test-dist/tests/unit/theme-inheritance.test.js"]);
+  const out = runOk("node", ["--test", ".test-dist/tests/unit/theme-engine.test.js", ".test-dist/tests/unit/theme-studio-engine.test.js", ".test-dist/tests/unit/theme-inheritance.test.js", ".test-dist/tests/unit/design-profiles.test.js"]);
   console.log(out.split("\n").filter(function (l) { return l.indexOf("pass") >= 0 || l.indexOf("fail") >= 0; }).join("\n"));
 }
 function modeThemes() {

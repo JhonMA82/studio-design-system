@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T04:06:54.515Z",
+  "generatedAt": "2026-12-11T04:25:00.850Z",
   "generatedBy": "scripts/verify/gates.mjs gate:status",
   "repositories": {
-    "studio-design-system": "326db57bfc93c650710b6155a3d74d6f16013f25",
+    "studio-design-system": "7c0c23168fd19c2d23326dcc9ce8029f85cfbc16",
     "studio-admin-next": "048cf71cc013af7bd7fb52b04946fe9294f9d4d2",
     "studio-admin-tanstack": "12f16ec4e6abef41ccea9a8ebd20c3039d1422d4",
     "studio-admin-go": "2ef79ceec3d58ba4718572f606824f4a51997f70",
@@ -16,13 +16,13 @@
       "reasons": [],
       "evidence": "reports/gates/G01.json",
       "evidenceCommits": {
-        "studio-design-system": "1d4a4038101422ef2d68b2e3fc483691cb5a878f",
+        "studio-design-system": "7c0c23168fd19c2d23326dcc9ce8029f85cfbc16",
         "studio-admin-next": "048cf71cc013af7bd7fb52b04946fe9294f9d4d2",
         "studio-admin-tanstack": "12f16ec4e6abef41ccea9a8ebd20c3039d1422d4",
         "studio-admin-go": "2ef79ceec3d58ba4718572f606824f4a51997f70",
         "studio-admin-rust": "50d191f769c4f9d88d92db6481f8d498fbf8519e"
       },
-      "generatedAt": "2026-12-11T04:05:58.066Z"
+      "generatedAt": "2026-12-11T04:23:20.494Z"
     },
     {
       "id": "G02",
@@ -31,13 +31,13 @@
       "reasons": [],
       "evidence": "reports/gates/G02.json",
       "evidenceCommits": {
-        "studio-design-system": "1d4a4038101422ef2d68b2e3fc483691cb5a878f",
+        "studio-design-system": "7c0c23168fd19c2d23326dcc9ce8029f85cfbc16",
         "studio-admin-next": "048cf71cc013af7bd7fb52b04946fe9294f9d4d2",
         "studio-admin-tanstack": "12f16ec4e6abef41ccea9a8ebd20c3039d1422d4",
         "studio-admin-go": "2ef79ceec3d58ba4718572f606824f4a51997f70",
         "studio-admin-rust": "50d191f769c4f9d88d92db6481f8d498fbf8519e"
       },
-      "generatedAt": "2026-12-11T04:06:18.523Z"
+      "generatedAt": "2026-12-11T04:23:39.770Z"
     },
     {
       "id": "G03",
@@ -46,13 +46,13 @@
       "reasons": [],
       "evidence": "reports/gates/G03.json",
       "evidenceCommits": {
-        "studio-design-system": "1d4a4038101422ef2d68b2e3fc483691cb5a878f",
+        "studio-design-system": "7c0c23168fd19c2d23326dcc9ce8029f85cfbc16",
         "studio-admin-next": "048cf71cc013af7bd7fb52b04946fe9294f9d4d2",
         "studio-admin-tanstack": "12f16ec4e6abef41ccea9a8ebd20c3039d1422d4",
         "studio-admin-go": "2ef79ceec3d58ba4718572f606824f4a51997f70",
         "studio-admin-rust": "50d191f769c4f9d88d92db6481f8d498fbf8519e"
       },
-      "generatedAt": "2026-12-11T04:06:34.719Z"
+      "generatedAt": "2026-12-11T04:23:57.528Z"
     },
     {
       "id": "G04",
@@ -61,31 +61,35 @@
       "reasons": [],
       "evidence": "reports/gates/G04.json",
       "evidenceCommits": {
-        "studio-design-system": "1d4a4038101422ef2d68b2e3fc483691cb5a878f",
+        "studio-design-system": "7c0c23168fd19c2d23326dcc9ce8029f85cfbc16",
         "studio-admin-next": "048cf71cc013af7bd7fb52b04946fe9294f9d4d2",
         "studio-admin-tanstack": "12f16ec4e6abef41ccea9a8ebd20c3039d1422d4",
         "studio-admin-go": "2ef79ceec3d58ba4718572f606824f4a51997f70",
         "studio-admin-rust": "50d191f769c4f9d88d92db6481f8d498fbf8519e"
       },
-      "generatedAt": "2026-12-11T04:06:45.793Z"
+      "generatedAt": "2026-12-11T04:24:08.676Z"
     },
     {
       "id": "G05",
       "name": "Studio Showcase",
-      "status": "NOT_STARTED",
-      "reasons": [
-        "no evidence; run: npm run gate:verify -- G05"
-      ],
-      "evidence": null,
-      "evidenceCommits": null,
-      "generatedAt": null
+      "status": "PASSED",
+      "reasons": [],
+      "evidence": "reports/gates/G05.json",
+      "evidenceCommits": {
+        "studio-design-system": "7c0c23168fd19c2d23326dcc9ce8029f85cfbc16",
+        "studio-admin-next": "048cf71cc013af7bd7fb52b04946fe9294f9d4d2",
+        "studio-admin-tanstack": "12f16ec4e6abef41ccea9a8ebd20c3039d1422d4",
+        "studio-admin-go": "2ef79ceec3d58ba4718572f606824f4a51997f70",
+        "studio-admin-rust": "50d191f769c4f9d88d92db6481f8d498fbf8519e"
+      },
+      "generatedAt": "2026-12-11T04:24:59.928Z"
     },
     {
       "id": "G06",
       "name": "Theme Studio y Design Profiles",
-      "status": "BLOCKED",
+      "status": "NOT_STARTED",
       "reasons": [
-        "predecessor G05 has no evidence"
+        "no evidence; run: npm run gate:verify -- G06"
       ],
       "evidence": null,
       "evidenceCommits": null,
@@ -96,7 +100,6 @@
       "name": "Adaptadores y puertos Laravel",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G05 has no evidence",
         "predecessor G06 has no evidence"
       ],
       "evidence": null,
@@ -108,7 +111,6 @@
       "name": "Registry y distribucion granular",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G05 has no evidence",
         "predecessor G06 has no evidence",
         "predecessor G07 has no evidence"
       ],
@@ -121,7 +123,6 @@
       "name": "Skills y Reference Matrix",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G05 has no evidence",
         "predecessor G06 has no evidence",
         "predecessor G07 has no evidence",
         "predecessor G08 has no evidence"
@@ -135,7 +136,6 @@
       "name": "Clean Starters (GitHub Templates)",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G05 has no evidence",
         "predecessor G06 has no evidence",
         "predecessor G07 has no evidence",
         "predecessor G08 has no evidence",
@@ -150,7 +150,6 @@
       "name": "Demostracion real de productividad (dominio)",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G05 has no evidence",
         "predecessor G06 has no evidence",
         "predecessor G07 has no evidence",
         "predecessor G08 has no evidence",
@@ -166,7 +165,6 @@
       "name": "Release estable",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G05 has no evidence",
         "predecessor G06 has no evidence",
         "predecessor G07 has no evidence",
         "predecessor G08 has no evidence",

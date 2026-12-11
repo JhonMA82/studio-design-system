@@ -43,6 +43,11 @@
           "type": "registry:file"
         },
         {
+          "path": "../packages/theme-engine/src/contracts/profiles.ts",
+          "target": "src/studio-theme-engine/contracts/profiles.ts",
+          "type": "registry:file"
+        },
+        {
           "path": "../packages/theme-engine/src/contracts/themes.ts",
           "target": "src/studio-theme-engine/contracts/themes.ts",
           "type": "registry:file"
@@ -105,6 +110,11 @@
         {
           "path": "../packages/theme-engine/src/store/preferences-store.ts",
           "target": "src/studio-theme-engine/store/preferences-store.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/validation/profiles.ts",
+          "target": "src/studio-theme-engine/validation/profiles.ts",
           "type": "registry:file"
         },
         {
@@ -517,6 +527,11 @@
           "type": "registry:file"
         },
         {
+          "path": "../packages/theme-engine/src/contracts/profiles.ts",
+          "target": "resources/js/studio-theme-engine/contracts/profiles.ts",
+          "type": "registry:file"
+        },
+        {
           "path": "../packages/theme-engine/src/contracts/themes.ts",
           "target": "resources/js/studio-theme-engine/contracts/themes.ts",
           "type": "registry:file"
@@ -579,6 +594,11 @@
         {
           "path": "../packages/theme-engine/src/store/preferences-store.ts",
           "target": "resources/js/studio-theme-engine/store/preferences-store.ts",
+          "type": "registry:file"
+        },
+        {
+          "path": "../packages/theme-engine/src/validation/profiles.ts",
+          "target": "resources/js/studio-theme-engine/validation/profiles.ts",
           "type": "registry:file"
         },
         {
