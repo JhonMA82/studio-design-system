@@ -150,7 +150,12 @@ check("canonical-browser-and-visual", () => {
   command("canonical-browser-and-visual", root, process.execPath, ["scripts/verify/stage-01/browser.mjs"], {
     STUDIO_G01_OUTPUT: output,
   });
-  evidence.push("browser.json");
+});
+if (existsSync(path.join(output, "browser.json"))) evidence.push("browser.json");
+check("visual-baseline-comparison", () => {
+  if (!existsSync(path.join(output, "browser.json"))) blocked("Browser evidence is required");
+  command("visual-baseline-comparison", root, "python3", ["scripts/verify/stage-01/compare.py", "tests/visual/baselines", output]);
+  evidence.push("visual-differences.json");
 });
 
 const blockers = checks.filter(({ status }) => status !== "PASSED");
