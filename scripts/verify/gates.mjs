@@ -26,7 +26,12 @@ function currentHeads(dirs = projects) {
 
 const EVIDENCE_ONLY = /^(reports\/gates\/|docs\/implementation\/implementation-status\.json|reports\/stage-01\/g01\/|reports\/stage-01\/current\/)/;
 export function commitIsStale(name, evidenceCommit, currentHead, dirs = projects) {
-  if (!evidenceCommit || !currentHead || evidenceCommit === currentHead) return evidenceCommit !== currentHead;
+  // Unknown HEAD (e.g. central-only CI without sibling checkouts) is not stale
+  // evidence; the missing checkout stays visible as null in the status report.
+  // Missing evidence commits are always stale.
+  if (!evidenceCommit) return true;
+  if (!currentHead) return false;
+  if (evidenceCommit === currentHead) return false;
   if (name !== "studio-design-system") return true;
   const res = spawnSync("git", ["-C", dirs[name], "diff", "--name-only", evidenceCommit, currentHead], { encoding: "utf8" });
   if (res.status !== 0) return true;
@@ -228,6 +233,9 @@ function writeStatus() {
 }
 
 function printStatus(status, heads) {
+  for (const [name, head] of Object.entries(status.repositories)) {
+    if (!head) console.log("WARNING: checkout unavailable (HEAD unknown):", name);
+  }
   console.log("Quality gates (revalidated against current HEADs):");
   for (const g of status.gates) {
     console.log(g.id.padEnd(4), g.status.padEnd(12), g.name);
@@ -306,6 +314,9 @@ async function selfTest() {
     wf(path.join(tmp, "copy/a.ts"), "one"); wf(path.join(tmp, "copy/sub/b.ts"), "TAMPERED");
     assert.deepEqual(coreSyncDifferences(path.join(tmp, "central"), { copy: path.join(tmp, "copy") }), ["copy/sub/b.ts"]);
   } finally { const { rmSync } = await import("node:fs"); rmSync(tmp, { recursive: true, force: true }); }
+  assert.equal(commitIsStale("studio-admin-next", "abc", null), false);
+  assert.equal(commitIsStale("studio-admin-next", "abc", "def"), true);
+  assert.equal(commitIsStale("studio-admin-next", null, "def"), true);
   console.log("gate self-test PASSED (predecessor rule, missing check, stale evidence, core desync)");
 }
 
