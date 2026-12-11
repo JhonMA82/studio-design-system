@@ -75,21 +75,16 @@ async function main() {
     await page.waitForTimeout(1500);
     const viewBtns = await page.getByRole("button", { name: "View Ada Lovelace" }).count();
     record("delete-with-confirm", viewBtns === 0, "viewButtons=" + viewBtns);
-    // gallery
-    await page.goto(BASE + "/dashboard/gallery", { waitUntil: "domcontentloaded", timeout: 45000 });
+    // theme-studio (gallery route removed by G10 clean starters; demos live in Showcase)
+    await page.goto(BASE + "/dashboard/theme-studio", { waitUntil: "domcontentloaded", timeout: 45000 });
     await page.waitForTimeout(1800);
-    record("gallery-loads", await page.getByTestId("gallery-root").isVisible(), "");
-    const galleryText = await page.locator("body").innerText();
-    record("gallery-permission-gate", galleryText.indexOf("Gate: denied") >= 0 && galleryText.indexOf("Gate: allowed") >= 0, "");
-    await page.getByTestId("gallery-form-name").fill("");
-    await page.getByTestId("resource-form").locator('button[type="submit"]').first().click();
-    await page.waitForTimeout(600);
-    const galleryFormText = await page.getByTestId("resource-form").first().innerText();
-    record("gallery-form-validation", galleryFormText.indexOf("Name is required") >= 0, "");
-    await page.getByTestId("notification-center-button").first().click();
-    await page.waitForTimeout(600);
-    const notifVisible = await page.getByTestId("notification-panel").isVisible().catch(function () { return false; });
-    record("notification-center-opens", notifVisible, "");
+    record("theme-studio-loads", await page.getByTestId("btn-duplicate-theme").isVisible(), "");
+    const studioText = await page.locator("body").innerText();
+    record("theme-studio-presets", studioText.indexOf("Default") >= 0 && studioText.indexOf("Brutalist") >= 0 && studioText.indexOf("Soft Pop") >= 0 && studioText.indexOf("Tangerine") >= 0, "");
+    await page.getByTestId("btn-duplicate-theme").click();
+    await page.waitForTimeout(1200);
+    const customsText = await page.locator("body").innerText();
+    record("theme-studio-duplicate", customsText.indexOf("copy") >= 0 || customsText.indexOf("Copia") >= 0 || customsText.indexOf("copy") >= 0, "");
     record("no-pageerrors", errors.length === 0, errors.join(" | ").slice(0, 300));
   } catch (e) {
     record("scenario-exception", false, String(e).slice(0, 700));
