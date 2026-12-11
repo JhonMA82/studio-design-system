@@ -9,8 +9,7 @@ Built with the official shadcn CLI (verified with 4.24.1). Source config: regist
 - theme-tokens (registry:theme): default semantic cssVars (light/dark) + stage3 state/density stylesheet -> src/styles/studio-stage3.css
 
 ## Build
-  SHADCN_BIN=/path/to/shadcn node scripts/registry/build-registry.mjs
-Defaults to the shadcn binary inside studio-admin-next/node_modules. CI installs shadcn@4.24.1 globally and sets SHADCN_BIN=shadcn.
+Run `npm ci` in the central repository, then `node scripts/registry/build-registry.mjs`. The build runs the pinned CLI from the central lockfile.
 
 ## Publish
 Host the dist/ directory on any static host so that /r/{name}.json resolves (or upload the release workflow artifact). Consumers add to components.json:

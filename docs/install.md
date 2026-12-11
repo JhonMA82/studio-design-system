@@ -20,7 +20,7 @@ Commands:
   npm run generate-routes
   npm run build
   PORT=3103 node .output/server/index.mjs
-Note: tsc reports the 4 known upstream errors documented in docs/stage-02-integration.md; the production build is the compile gate.
+Run `npm run types:check` before building. CI regenerates the pinned route tree and requires zero TypeScript errors.
 
 ## Laravel Go (studio-admin-go)
 Local development uses SQLite via a non-committed .env (the committed .env.example targets Postgres):

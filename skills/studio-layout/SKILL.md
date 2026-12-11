@@ -1,3 +1,8 @@
+---
+name: studio-layout
+description: "App shell composition and layout modes: classic, floating, inset, rail, topnav, hybrid, double."
+---
+
 # Skill: studio-layout
 
 ## Purpose

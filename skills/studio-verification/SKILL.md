@@ -1,3 +1,8 @@
+---
+name: studio-verification
+description: "Prove changes with real builds, tests and browser scenarios. Gates are computed by scripts, never declared by hand."
+---
+
 # Skill: studio-verification
 
 ## Purpose

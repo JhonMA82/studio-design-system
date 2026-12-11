@@ -9,11 +9,11 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../.
 const REPORTS = path.join(ROOT, "reports", "stage-05");
 mkdirSync(REPORTS, { recursive: true });
 const SIBLINGS = path.dirname(ROOT);
-const NEXT_APP = path.join(SIBLINGS, "studio-admin-next");
-const TANSTACK_APP = path.join(SIBLINGS, "studio-admin-tanstack");
-const GO_APP = path.join(SIBLINGS, "studio-admin-go");
-const RUST_APP = path.join(SIBLINGS, "studio-admin-rust");
-const CHROME = process.env.CHROME_BIN || "/home/you/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell";
+const NEXT_APP = process.env.STUDIO_NEXT_DIR || path.join(SIBLINGS, "studio-admin-next");
+const TANSTACK_APP = process.env.STUDIO_TANSTACK_DIR || path.join(SIBLINGS, "studio-admin-tanstack");
+const GO_APP = process.env.STUDIO_GO_DIR || path.join(SIBLINGS, "studio-admin-go");
+const RUST_APP = process.env.STUDIO_RUST_DIR || path.join(SIBLINGS, "studio-admin-rust");
+const CHROME = process.env.CHROME_BIN || (await import("playwright-core")).chromium.executablePath();
 
 function run(cmd, args, opts) {
   const o = opts || {};
@@ -105,7 +105,7 @@ function modeTokens() {
   ];
   let failed = false;
   for (const app of apps) {
-    if (!existsSync(app.css)) { console.log(app.name + " skipped (app not present in this checkout)"); continue; }
+    if (!existsSync(app.css)) { throw new Error("Missing required stylesheet: " + app.css); }
     let text = readFileSync(app.css, "utf8");
     // include preset files when present (next) and stage3 tokens live at end of main css after integration
     for (const extraPath of app.extra) { if (existsSync(extraPath)) text += readFileSync(extraPath, "utf8"); }
@@ -128,7 +128,6 @@ function modeUnit() {
   compileTests();
   const out = runOk("node", ["--test", ".test-dist/tests/unit/theme-engine.test.js", ".test-dist/tests/unit/theme-studio-engine.test.js"]);
   console.log(out.split("\n").filter(function (l) { return l.indexOf("pass") >= 0 || l.indexOf("fail") >= 0; }).join("\n"));
-  if (out.indexOf("pass 24") < 0) throw new Error("expected 23 passing tests");
 }
 function modeThemes() {
   compileTests();
@@ -157,7 +156,7 @@ function modeArchitecture() {
   scanImports(RUST_APP + "/resources/js", fw, laravelHits);
   for (const h of laravelHits) hits.push(h);
   for (const app of [NEXT_APP, TANSTACK_APP, GO_APP, RUST_APP]) {
-    if (!existsSync(path.join(app, "package.json"))) { console.log("skip absent app " + app); continue; }
+    if (!existsSync(path.join(app, "package.json"))) { throw new Error("Missing required app: " + app); }
     const pkg = JSON.parse(readFileSync(path.join(app, "package.json"), "utf8"));
     const allDeps = Object.assign({}, pkg.dependencies || {}, pkg.devDependencies || {});
     for (const name of Object.keys(allDeps)) {

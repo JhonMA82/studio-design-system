@@ -21,3 +21,17 @@ Necesarias: primitivas y wiring router. Accidentales: tailwind devDep, cn, _data
 
 ## Brechas vs objetivo 0.4
 Sin packages/adapters/registry/skills/tests/scripts-verify hasta Etapa 1 (docs+baseline). Se crean en Etapas 2-5 sin paquetes vacios.
+
+## Revalidación G01
+
+| Brecha histórica | Estado observado y trabajo de la etapa |
+|---|---|
+| Sincronía del motor | Se detectaron seis archivos con diferencias en cada app. Se distribuyó el núcleo central y se agregó comparación por hash. |
+| TypeScript de TanStack | Cuatro errores reproducidos. Se corrigieron sus causas y se retiró la regla que consideraba cuatro errores un éxito. |
+| Registry y PATH | Se fijó shadcn 4.24.1 en el repositorio central y se comprueba el índice y sus cuatro ítems generados. La distribución por stack corresponde a G08. |
+| Bootstrap | La lectura de temas almacenados pasa por la misma validación. Se agregó una prueba de esquema futuro, tema reservado, token no reconocido y CSS rechazado. |
+| Temas y portales | Se leen ambos modos de los presets y se preservan las tres capas al duplicar borradores. Los portales de diálogo y tooltip del laboratorio reciben el contenedor de su vista previa. |
+| Laravel | Existían rutas de prueba heredadas del scaffold. Las pruebas usan SQLite y comprueban la redirección o página actual. Los listados de clientes cargan todos los registros. La paginación y filtros efectivos en servidor corresponden a G04. |
+| Skills | Los once documentos centrales tienen metadatos de Agent Skills. El descubrimiento en los starters y en OMP corresponde a G09. |
+| Autonomía | El port usa activos locales para las fuentes Geist. Persisten recursos y referencias históricas con otro alcance, registrados en el inventario. |
+| Evidencia | La aprobación depende de los comandos, browser y árbol Git actuales. Las capturas históricas son referencias visuales. |

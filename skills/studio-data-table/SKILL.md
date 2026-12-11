@@ -1,3 +1,8 @@
+---
+name: studio-data-table
+description: "Use or extend the universal DataTable pattern correctly (client vs server modes)."
+---
+
 # Skill: studio-data-table
 
 ## Purpose

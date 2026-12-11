@@ -13,6 +13,7 @@ import { sanitizeStoredPreferences, validateAppearancePreferences } from "../../
 import { createThemeRegistry, builtinThemeRegistry } from "../../packages/theme-engine/src/registry/theme-registry";
 import { resolvePreferences, migrateStoredPreferences, toAppearance, fromAppearance } from "../../packages/theme-engine/src/resolver/resolve";
 import { MemoryAdapter, CookieAdapter, LocalStorageAdapter, ServerTransportAdapter, parseCookieString } from "../../packages/theme-engine/src/persistence/adapters";
+import { parseStoredThemes } from "../../packages/theme-engine/src/validation/theme-definition";
 import { buildBootScriptCode } from "../../packages/theme-engine/src/bootstrap/boot-script";
 
 test("defaults and parse valid/invalid", function () {
@@ -154,6 +155,7 @@ test("server transport adapter retries once then succeeds; load failure returns 
 function runBoot(options: { cookie: string; local: Record<string, string>; prefersDark: boolean }) {
   const attrs = new Map<string, string>();
   const classes = new Set<string>();
+  const css = new Map<string, string>();
   const documentFake: Record<string, unknown> = {
     cookie: options.cookie,
     documentElement: {
@@ -165,7 +167,7 @@ function runBoot(options: { cookie: string; local: Record<string, string>; prefe
         remove: function (name: string) { classes.delete(name); },
         contains: function (name: string) { return classes.has(name); },
       },
-      style: {} as Record<string, string>,
+      style: { setProperty: (name: string, value: string) => css.set(name, value) },
     },
   };
   const windowFake: Record<string, unknown> = {
@@ -177,7 +179,7 @@ function runBoot(options: { cookie: string; local: Record<string, string>; prefe
   };
   const context = vm.createContext({ document: documentFake, window: windowFake, console: console });
   vm.runInContext(buildBootScriptCode(), context);
-  return { attrs: attrs, classes: classes, style: (documentFake.documentElement as { style: Record<string, string> }).style };
+  return { attrs, classes, css, style: (documentFake.documentElement as { style: Record<string, string> }).style };
 }
 
 test("boot script: valid cookie applies preset+dark+colorScheme", function () {
@@ -199,4 +201,25 @@ test("boot script: system mode resolves via matchMedia and cross-tab mirror fall
   const r = runBoot({ cookie: "theme_mode=system", local: { "studio:pref:navbar_style": "scroll" }, prefersDark: true });
   assert.equal(r.classes.has("dark"), true);
   assert.equal(r.attrs.get("data-navbar-style"), "scroll");
+});
+
+test("bootstrap and runtime use the same stored theme validation", function () {
+  const raw = JSON.stringify([
+    { schemaVersion: 2, id: "future", name: "Future", tokens: { shared: { primary: "#000" } } },
+    { schemaVersion: 1, id: "default", name: "Changed Default", tokens: { shared: { primary: "#fff" } } },
+    {
+      schemaVersion: 1, id: "custom", name: "Custom",
+      tokens: {
+        shared: { primary: "#fff", radius: "0.5rem", "unknown-token": "red" },
+        dark: { primary: "#000", shadow: "URL(https://example.invalid/image)" },
+      },
+    },
+  ]);
+  const local = { "studio:themes": raw };
+  const [theme] = parseStoredThemes(raw, 20);
+  const boot = runBoot({ cookie: "theme_preset=custom; theme_mode=dark", local, prefersDark: false });
+  const expected = Object.entries({ ...theme.tokens.shared, ...theme.tokens.dark }).map(([name, value]) => ["--" + name, value]);
+  assert.equal(boot.attrs.get("data-theme-preset"), "custom");
+  assert.deepEqual([...boot.css].filter(([key]) => key !== "--app-font-sans"), expected);
+  assert.equal(runBoot({ cookie: "theme_preset=future", local, prefersDark: false }).attrs.get("data-theme-preset"), "default");
 });

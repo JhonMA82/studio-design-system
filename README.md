@@ -33,3 +33,7 @@ node scripts/verify/stage-01/verify.mjs    # genera reports/stage-01/report.json
 ```
 
 Las capturas de referencia viven en `tests/visual/baselines/` (manifest.json con probes de preset/modo por captura). Ver `docs/audit/visual-baseline.md`.
+
+## Verificación de la Etapa 01
+
+`npm run verify:g01` ejecuta la auditoría sobre los cuatro checkouts de aplicaciones, verifica el núcleo y el registry y registra los resultados por commit. Ver [reproducción de G01](docs/audit/g01-runbook.md).
