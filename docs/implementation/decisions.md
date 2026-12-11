@@ -37,3 +37,6 @@ per-PR protection relies on the fast CI jobs above plus gate:status consistency.
 
 ## 2026-12-11 — G10 clean starters keep customers + Theme Studio
 Demo dashboards/apps were removed from the four starters (canonical gallery preserved in Showcase). Kept as fundamental surfaces: auth, clean panel, the DB-backed customers resource (the functional DataTable/form reference; the G11 domain replaces it per app), and Theme Studio — it is the profile-import surface required as preinstalled by G10, and advanced editor capabilities extend via the registry. Demo-only deps (@fullcalendar, d3-geo, topojson, @dnd-kit) uninstalled. Editor copies diverge by stack: Base UI render triggers + @/components in Next/TanStack/Showcase; Radix asChild + @/studio/components in Laravel Go/Rust.
+
+## 2026-12-11 — Stage-05 visual mode aligned with G10 clean starters
+The legacy stage-05 visual mode required mean diff < 2% against upstream demo baselines, which encoded "starter equals upstream demo". G10 deliberately abolished that for starters (demos preserved in Showcase; clean panel budgeted per-route in G01). The legacy mode now captures only kept routes, skips missing baselines, reports the clean-panel diff as deliberate, and still hard-fails regressions on surfaces G10 did not redesign (auth, tolerance 5%).

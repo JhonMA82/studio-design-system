@@ -1,14 +1,14 @@
 {
   "gate": "G10",
   "status": "PASSED",
-  "generatedAt": "2026-12-11T22:25:39.128Z",
-  "startedAt": "2026-12-11T22:24:37.279Z",
+  "generatedAt": "2026-12-11T22:46:00.666Z",
+  "startedAt": "2026-12-11T22:45:00.889Z",
   "commits": {
-    "studio-design-system": "2e9a287499a4a68dc07f957088cc1aa306f99950",
-    "studio-admin-next": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
-    "studio-admin-tanstack": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
-    "studio-admin-go": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
-    "studio-admin-rust": "2d74ab2332106b875a419cc371c934b5a9fa92c6"
+    "studio-design-system": "490db9bb0e810bb54c6d75ea8cd3073272a3432a",
+    "studio-admin-next": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
+    "studio-admin-tanstack": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
+    "studio-admin-go": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
+    "studio-admin-rust": "6a4247df578dbbe0ebd615382883ab63b878142d"
   },
   "checks": [
     {
@@ -22,7 +22,7 @@
         "build"
       ],
       "exitCode": 0,
-      "durationMs": 32666
+      "durationMs": 32294
     },
     {
       "id": "tanstack-build",
@@ -35,7 +35,7 @@
         "build"
       ],
       "exitCode": 0,
-      "durationMs": 15556
+      "durationMs": 13708
     },
     {
       "id": "go-front-build",
@@ -48,7 +48,7 @@
         "build"
       ],
       "exitCode": 0,
-      "durationMs": 6819
+      "durationMs": 7412
     },
     {
       "id": "rust-front-build",
@@ -61,7 +61,7 @@
         "build"
       ],
       "exitCode": 0,
-      "durationMs": 6756
+      "durationMs": 6314
     },
     {
       "id": "clean-starters",

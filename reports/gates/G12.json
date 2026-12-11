@@ -1,0 +1,27 @@
+{
+  "gate": "G12",
+  "status": "FAILED",
+  "generatedAt": "2026-12-11T22:46:32.146Z",
+  "startedAt": "2026-12-11T22:46:10.136Z",
+  "commits": {
+    "studio-design-system": "490db9bb0e810bb54c6d75ea8cd3073272a3432a",
+    "studio-admin-next": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
+    "studio-admin-tanstack": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
+    "studio-admin-go": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
+    "studio-admin-rust": "6a4247df578dbbe0ebd615382883ab63b878142d"
+  },
+  "checks": [
+    {
+      "id": "release",
+      "status": "FAILED",
+      "argv": [
+        "npm",
+        "run",
+        "verify:release"
+      ],
+      "exitCode": 2,
+      "durationMs": 21968,
+      "reason": "exit 2"
+    }
+  ]
+}

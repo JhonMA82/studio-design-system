@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T22:25:48.699Z",
+  "generatedAt": "2026-12-11T22:46:32.784Z",
   "generatedBy": "scripts/verify/gates.mjs gate:status",
   "repositories": {
-    "studio-design-system": "2e9a287499a4a68dc07f957088cc1aa306f99950",
-    "studio-admin-next": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
-    "studio-admin-tanstack": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
-    "studio-admin-go": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
-    "studio-admin-rust": "2d74ab2332106b875a419cc371c934b5a9fa92c6"
+    "studio-design-system": "490db9bb0e810bb54c6d75ea8cd3073272a3432a",
+    "studio-admin-next": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
+    "studio-admin-tanstack": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
+    "studio-admin-go": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
+    "studio-admin-rust": "6a4247df578dbbe0ebd615382883ab63b878142d"
   },
   "gates": [
     {
@@ -16,13 +16,13 @@
       "reasons": [],
       "evidence": "reports/gates/G01.json",
       "evidenceCommits": {
-        "studio-design-system": "2e9a287499a4a68dc07f957088cc1aa306f99950",
-        "studio-admin-next": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
-        "studio-admin-tanstack": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
-        "studio-admin-go": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
-        "studio-admin-rust": "2d74ab2332106b875a419cc371c934b5a9fa92c6"
+        "studio-design-system": "490db9bb0e810bb54c6d75ea8cd3073272a3432a",
+        "studio-admin-next": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
+        "studio-admin-tanstack": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
+        "studio-admin-go": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
+        "studio-admin-rust": "6a4247df578dbbe0ebd615382883ab63b878142d"
       },
-      "generatedAt": "2026-12-11T07:02:38.441Z"
+      "generatedAt": "2026-12-11T22:43:01.346Z"
     },
     {
       "id": "G02",
@@ -31,13 +31,13 @@
       "reasons": [],
       "evidence": "reports/gates/G02.json",
       "evidenceCommits": {
-        "studio-design-system": "2e9a287499a4a68dc07f957088cc1aa306f99950",
-        "studio-admin-next": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
-        "studio-admin-tanstack": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
-        "studio-admin-go": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
-        "studio-admin-rust": "2d74ab2332106b875a419cc371c934b5a9fa92c6"
+        "studio-design-system": "490db9bb0e810bb54c6d75ea8cd3073272a3432a",
+        "studio-admin-next": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
+        "studio-admin-tanstack": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
+        "studio-admin-go": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
+        "studio-admin-rust": "6a4247df578dbbe0ebd615382883ab63b878142d"
       },
-      "generatedAt": "2026-12-11T07:03:06.483Z"
+      "generatedAt": "2026-12-11T22:43:26.009Z"
     },
     {
       "id": "G03",
@@ -46,13 +46,13 @@
       "reasons": [],
       "evidence": "reports/gates/G03.json",
       "evidenceCommits": {
-        "studio-design-system": "2e9a287499a4a68dc07f957088cc1aa306f99950",
-        "studio-admin-next": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
-        "studio-admin-tanstack": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
-        "studio-admin-go": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
-        "studio-admin-rust": "2d74ab2332106b875a419cc371c934b5a9fa92c6"
+        "studio-design-system": "490db9bb0e810bb54c6d75ea8cd3073272a3432a",
+        "studio-admin-next": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
+        "studio-admin-tanstack": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
+        "studio-admin-go": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
+        "studio-admin-rust": "6a4247df578dbbe0ebd615382883ab63b878142d"
       },
-      "generatedAt": "2026-12-11T22:23:18.630Z"
+      "generatedAt": "2026-12-11T22:43:44.132Z"
     },
     {
       "id": "G04",
@@ -61,13 +61,13 @@
       "reasons": [],
       "evidence": "reports/gates/G04.json",
       "evidenceCommits": {
-        "studio-design-system": "2e9a287499a4a68dc07f957088cc1aa306f99950",
-        "studio-admin-next": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
-        "studio-admin-tanstack": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
-        "studio-admin-go": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
-        "studio-admin-rust": "2d74ab2332106b875a419cc371c934b5a9fa92c6"
+        "studio-design-system": "490db9bb0e810bb54c6d75ea8cd3073272a3432a",
+        "studio-admin-next": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
+        "studio-admin-tanstack": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
+        "studio-admin-go": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
+        "studio-admin-rust": "6a4247df578dbbe0ebd615382883ab63b878142d"
       },
-      "generatedAt": "2026-12-11T22:23:30.324Z"
+      "generatedAt": "2026-12-11T22:43:55.504Z"
     },
     {
       "id": "G05",
@@ -76,13 +76,13 @@
       "reasons": [],
       "evidence": "reports/gates/G05.json",
       "evidenceCommits": {
-        "studio-design-system": "2e9a287499a4a68dc07f957088cc1aa306f99950",
-        "studio-admin-next": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
-        "studio-admin-tanstack": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
-        "studio-admin-go": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
-        "studio-admin-rust": "2d74ab2332106b875a419cc371c934b5a9fa92c6"
+        "studio-design-system": "490db9bb0e810bb54c6d75ea8cd3073272a3432a",
+        "studio-admin-next": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
+        "studio-admin-tanstack": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
+        "studio-admin-go": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
+        "studio-admin-rust": "6a4247df578dbbe0ebd615382883ab63b878142d"
       },
-      "generatedAt": "2026-12-11T22:24:18.312Z"
+      "generatedAt": "2026-12-11T22:44:41.749Z"
     },
     {
       "id": "G06",
@@ -91,13 +91,13 @@
       "reasons": [],
       "evidence": "reports/gates/G06.json",
       "evidenceCommits": {
-        "studio-design-system": "2e9a287499a4a68dc07f957088cc1aa306f99950",
-        "studio-admin-next": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
-        "studio-admin-tanstack": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
-        "studio-admin-go": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
-        "studio-admin-rust": "2d74ab2332106b875a419cc371c934b5a9fa92c6"
+        "studio-design-system": "490db9bb0e810bb54c6d75ea8cd3073272a3432a",
+        "studio-admin-next": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
+        "studio-admin-tanstack": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
+        "studio-admin-go": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
+        "studio-admin-rust": "6a4247df578dbbe0ebd615382883ab63b878142d"
       },
-      "generatedAt": "2026-12-11T22:24:27.012Z"
+      "generatedAt": "2026-12-11T22:44:50.571Z"
     },
     {
       "id": "G07",
@@ -106,13 +106,13 @@
       "reasons": [],
       "evidence": "reports/gates/G07.json",
       "evidenceCommits": {
-        "studio-design-system": "2e9a287499a4a68dc07f957088cc1aa306f99950",
-        "studio-admin-next": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
-        "studio-admin-tanstack": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
-        "studio-admin-go": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
-        "studio-admin-rust": "2d74ab2332106b875a419cc371c934b5a9fa92c6"
+        "studio-design-system": "490db9bb0e810bb54c6d75ea8cd3073272a3432a",
+        "studio-admin-next": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
+        "studio-admin-tanstack": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
+        "studio-admin-go": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
+        "studio-admin-rust": "6a4247df578dbbe0ebd615382883ab63b878142d"
       },
-      "generatedAt": "2026-12-11T22:24:29.648Z"
+      "generatedAt": "2026-12-11T22:44:53.110Z"
     },
     {
       "id": "G08",
@@ -121,13 +121,13 @@
       "reasons": [],
       "evidence": "reports/gates/G08.json",
       "evidenceCommits": {
-        "studio-design-system": "2e9a287499a4a68dc07f957088cc1aa306f99950",
-        "studio-admin-next": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
-        "studio-admin-tanstack": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
-        "studio-admin-go": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
-        "studio-admin-rust": "2d74ab2332106b875a419cc371c934b5a9fa92c6"
+        "studio-design-system": "490db9bb0e810bb54c6d75ea8cd3073272a3432a",
+        "studio-admin-next": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
+        "studio-admin-tanstack": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
+        "studio-admin-go": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
+        "studio-admin-rust": "6a4247df578dbbe0ebd615382883ab63b878142d"
       },
-      "generatedAt": "2026-12-11T22:24:34.268Z"
+      "generatedAt": "2026-12-11T22:44:57.754Z"
     },
     {
       "id": "G09",
@@ -136,13 +136,13 @@
       "reasons": [],
       "evidence": "reports/gates/G09.json",
       "evidenceCommits": {
-        "studio-design-system": "2e9a287499a4a68dc07f957088cc1aa306f99950",
-        "studio-admin-next": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
-        "studio-admin-tanstack": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
-        "studio-admin-go": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
-        "studio-admin-rust": "2d74ab2332106b875a419cc371c934b5a9fa92c6"
+        "studio-design-system": "490db9bb0e810bb54c6d75ea8cd3073272a3432a",
+        "studio-admin-next": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
+        "studio-admin-tanstack": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
+        "studio-admin-go": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
+        "studio-admin-rust": "6a4247df578dbbe0ebd615382883ab63b878142d"
       },
-      "generatedAt": "2026-12-11T22:24:36.588Z"
+      "generatedAt": "2026-12-11T22:45:00.150Z"
     },
     {
       "id": "G10",
@@ -151,13 +151,13 @@
       "reasons": [],
       "evidence": "reports/gates/G10.json",
       "evidenceCommits": {
-        "studio-design-system": "2e9a287499a4a68dc07f957088cc1aa306f99950",
-        "studio-admin-next": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
-        "studio-admin-tanstack": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
-        "studio-admin-go": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
-        "studio-admin-rust": "2d74ab2332106b875a419cc371c934b5a9fa92c6"
+        "studio-design-system": "490db9bb0e810bb54c6d75ea8cd3073272a3432a",
+        "studio-admin-next": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
+        "studio-admin-tanstack": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
+        "studio-admin-go": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
+        "studio-admin-rust": "6a4247df578dbbe0ebd615382883ab63b878142d"
       },
-      "generatedAt": "2026-12-11T22:25:39.128Z"
+      "generatedAt": "2026-12-11T22:46:00.666Z"
     },
     {
       "id": "G11",
@@ -166,24 +166,30 @@
       "reasons": [],
       "evidence": "reports/gates/G11.json",
       "evidenceCommits": {
-        "studio-design-system": "2e9a287499a4a68dc07f957088cc1aa306f99950",
-        "studio-admin-next": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
-        "studio-admin-tanstack": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
-        "studio-admin-go": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
-        "studio-admin-rust": "2d74ab2332106b875a419cc371c934b5a9fa92c6"
+        "studio-design-system": "490db9bb0e810bb54c6d75ea8cd3073272a3432a",
+        "studio-admin-next": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
+        "studio-admin-tanstack": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
+        "studio-admin-go": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
+        "studio-admin-rust": "6a4247df578dbbe0ebd615382883ab63b878142d"
       },
-      "generatedAt": "2026-12-11T22:25:48.086Z"
+      "generatedAt": "2026-12-11T22:46:09.523Z"
     },
     {
       "id": "G12",
       "name": "Release estable",
-      "status": "NOT_STARTED",
+      "status": "FAILED",
       "reasons": [
-        "no evidence; run: npm run gate:verify -- G12"
+        "mandatory check release status=FAILED (exit 2)"
       ],
-      "evidence": null,
-      "evidenceCommits": null,
-      "generatedAt": null
+      "evidence": "reports/gates/G12.json",
+      "evidenceCommits": {
+        "studio-design-system": "490db9bb0e810bb54c6d75ea8cd3073272a3432a",
+        "studio-admin-next": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
+        "studio-admin-tanstack": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
+        "studio-admin-go": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
+        "studio-admin-rust": "6a4247df578dbbe0ebd615382883ab63b878142d"
+      },
+      "generatedAt": "2026-12-11T22:46:32.146Z"
     }
   ]
 }
