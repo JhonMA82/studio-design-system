@@ -1,5 +1,5 @@
 {
-  "measuredAt": "2026-12-11T22:49:13.034Z",
+  "measuredAt": "2026-12-10T06:21:43.379Z",
   "machine": "local 2-core/3.7GiB (see docs/performance.md)",
   "budgets": {
     "jsGzipKb": {
@@ -17,54 +17,54 @@
   },
   "bundles": {
     "next": {
-      "jsGzipKb": 475.2,
-      "cssGzipKb": 44.2
+      "jsGzipKb": 1470.3,
+      "cssGzipKb": 108.8
     },
     "tanstack": {
-      "jsGzipKb": 333.1,
-      "cssGzipKb": 36.1
+      "jsGzipKb": 924.7,
+      "cssGzipKb": 98.7
     },
     "go": {
-      "jsGzipKb": 332.4,
-      "cssGzipKb": 39.9
+      "jsGzipKb": 527.6,
+      "cssGzipKb": 52.1
     },
     "rust": {
-      "jsGzipKb": 328.4,
-      "cssGzipKb": 40.3
+      "jsGzipKb": 523.3,
+      "cssGzipKb": 52.4
     }
   },
   "apps": {
     "next": {
-      "domContentLoadedMs": 912,
-      "loadMs": 1060,
-      "fcpMs": 1000,
-      "themeSwitchMs": 264,
-      "studioLoadMs": 641,
-      "tableReadyMs": 614
+      "domContentLoadedMs": 1092,
+      "loadMs": 1280,
+      "fcpMs": 1152,
+      "themeSwitchMs": 564,
+      "studioLoadMs": 637,
+      "tableReadyMs": 518
     },
     "tanstack": {
-      "domContentLoadedMs": 702,
-      "loadMs": 923,
-      "fcpMs": 712,
-      "themeSwitchMs": 264,
-      "studioLoadMs": 618,
-      "tableReadyMs": 461
+      "domContentLoadedMs": 1139,
+      "loadMs": 1259,
+      "fcpMs": 1080,
+      "themeSwitchMs": 487,
+      "studioLoadMs": 562,
+      "tableReadyMs": 418
     },
     "go": {
-      "domContentLoadedMs": 322,
-      "loadMs": 322,
+      "domContentLoadedMs": 375,
+      "loadMs": 375,
       "fcpMs": -1,
-      "themeSwitchMs": 273,
-      "studioLoadMs": 512,
-      "tableReadyMs": 312
+      "themeSwitchMs": 339,
+      "studioLoadMs": 476,
+      "tableReadyMs": 214
     },
     "rust": {
-      "domContentLoadedMs": 419,
-      "loadMs": 419,
+      "domContentLoadedMs": 382,
+      "loadMs": 382,
       "fcpMs": -1,
-      "themeSwitchMs": 267,
-      "studioLoadMs": 532,
-      "tableReadyMs": 236
+      "themeSwitchMs": 383,
+      "studioLoadMs": 518,
+      "tableReadyMs": 186
     }
   },
   "violations": [],

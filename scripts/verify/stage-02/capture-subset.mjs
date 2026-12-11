@@ -7,7 +7,7 @@ const APP_DIR = process.env.APP_DIR;
 const OUT = process.env.BASELINE_OUT;
 const PORT = Number(process.env.PORT || 3102);
 const BASE = "http://127.0.0.1:" + PORT;
-const ROUTES = ["/dashboard/default", "/dashboard/crm", "/dashboard/finance", "/dashboard/analytics", "/dashboard/infrastructure", "/dashboard/users", "/dashboard/profile", "/auth/v1/login", "/"];
+const ROUTES = ["/dashboard/default", "/auth/v1/login", "/dashboard/customers", "/dashboard/theme-studio"];
 function slug(p) { return p === "/" ? "landing" : p.replace(/^\//, "").replaceAll("/", "-"); }
 function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
 async function waitServer() {

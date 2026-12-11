@@ -4,9 +4,19 @@
       "route": "/dashboard/default",
       "violations": [
         {
+          "id": "button-name",
+          "impact": "critical",
+          "nodes": 2
+        },
+        {
+          "id": "page-has-heading-one",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
           "id": "region",
           "impact": "moderate",
-          "nodes": 6
+          "nodes": 38
         }
       ]
     },
@@ -16,17 +26,32 @@
         {
           "id": "region",
           "impact": "moderate",
-          "nodes": 6
+          "nodes": 38
         }
       ]
     },
     {
-      "route": "/",
+      "route": "/dashboard/gallery",
       "violations": [
+        {
+          "id": "landmark-main-is-top-level",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "landmark-no-duplicate-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "landmark-unique",
+          "impact": "moderate",
+          "nodes": 1
+        },
         {
           "id": "region",
           "impact": "moderate",
-          "nodes": 6
+          "nodes": 38
         }
       ]
     },
@@ -36,13 +61,13 @@
         {
           "id": "region",
           "impact": "moderate",
-          "nodes": 6
+          "nodes": 38
         }
       ]
     }
   ],
-  "criticalSeriousNodes": 0,
+  "criticalSeriousNodes": 2,
   "upstreamBaselineButtonNameOnDefault": 3,
-  "defaultPageCriticalSerious": 0,
+  "defaultPageCriticalSerious": 2,
   "newPagesCriticalSerious": 0
 }

@@ -24,7 +24,7 @@ function currentHeads(dirs = projects) {
   return Object.fromEntries(Object.entries(dirs).map(([name, dir]) => [name, gitHead(dir)]));
 }
 
-const EVIDENCE_ONLY = /^(reports\/gates\/|docs\/implementation\/implementation-status\.json|reports\/stage-01\/g01\/|reports\/stage-01\/current\/)/;
+const EVIDENCE_ONLY = /^(reports\/gates\/|docs\/implementation\/implementation-status\.json|reports\/stage-01\/g01\/|reports\/stage-01\/current\/|reports\/stage-05\/)/;
 export function commitIsStale(name, evidenceCommit, currentHead, dirs = projects) {
   // Unknown HEAD (e.g. central-only CI without sibling checkouts) is not stale
   // evidence; the missing checkout stays visible as null in the status report.

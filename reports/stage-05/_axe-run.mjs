@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 const BASE = process.env.BASE_URL;
 const axeSource = readFileSync(process.env.AXE_MIN, 'utf8');
 const browser = await chromium.launch({ executablePath: process.env.CHROME_BIN, args: ['--no-sandbox'] });
-const pages = ['/dashboard/default', '/dashboard/customers', '/', '/dashboard/theme-studio'];
+const pages = ['/dashboard/default', '/dashboard/customers', '/dashboard/gallery', '/dashboard/theme-studio'];
 const results = [];
 for (const route of pages) {
   const page = await (await browser.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
