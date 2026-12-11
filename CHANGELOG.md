@@ -2,6 +2,26 @@
 
 All notable changes to Studio Design System are documented here. Versioning policy: docs/versioning.md.
 
+## [1.2.0] - 2026-12-11
+
+Consolidación G01-G11 del encargo maestro (quality gates secuenciales G01-G12 en scripts/verify/gates.mjs, evidencia automática en reports/gates/).
+
+### Added
+- Gate controller with sequential accreditation (G01-G12), staleness revalidation against the five repository HEADs, negative self-tests, and a scheduled five-repo CI workflow (.github/workflows/g01.yml); branch protection enabled on all five repos.
+- Token foundation module (contracts/tokens.ts): single source for names, defaults and validation; circular/off-contract references also rejected in bootstrap/persistence/import flows. packages/tokens depends only on the foundation.
+- Theme inheritance (extends) with cycle-safe resolution and fully-resolved export; Design Profiles (contracts/profiles.ts) with two example profiles; Theme Studio persists drafts across navigation and gains Simple/Advanced/Expert levels plus profile import/export.
+- Studio Showcase (apps/showcase/): canonical example inventory on the common core.
+- Registry: parallel -laravel items targeting resources/js/ alongside canonical src/ items (install/restore byte-identical verified).
+- Reference Matrix generated from verifiable metadata (docs/reference-matrix.json, 47 entries).
+- G11 domain demonstration: inventory temporary apps on the four clean starters (browser probes in scripts/verify/g11/, evidence in reports/gates/domain-demo.json).
+
+### Changed
+- Clean starters (G10): demo dashboards/apps removed from the four starters (preserved in Showcase), minimal navigation, clean panel without invented stats, demo-only dependencies uninstalled, template READMEs; all four repos are GitHub Templates.
+- Visual G01 gate: per-route changed-pixel budgets (tests/visual/g01-tolerances.json), missing captures fail, skipped baselines reported.
+
+### Gate status at release
+- G01-G11 PASSED with published evidence; G12 accredited by npm run gate:verify -- G12 (see reports/gates/G12.json).
+
 ## [1.1.0] - 2026-12-10
 
 Post-1.0.0 compliance remediation (P0 + Stage 3.1 completions from docs/audit/compliance-audit.md).
