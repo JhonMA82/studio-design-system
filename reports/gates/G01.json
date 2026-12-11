@@ -1,0 +1,30 @@
+{
+  "gate": "G01",
+  "status": "PASSED",
+  "generatedAt": "2026-12-11T03:22:20.321Z",
+  "startedAt": "2026-12-11T03:07:41.261Z",
+  "commits": {
+    "studio-design-system": "b32763ee53d68f07eac7a64646850d2eda2a3405",
+    "studio-admin-next": "934f7cea6e870a190e82dedcfd684095d3e01efa",
+    "studio-admin-tanstack": "078c44d6d39c21a2ef8a3cc4ecf68b56e888d6bf",
+    "studio-admin-go": "b38f99a4939f38e960441790b276e8e1da1d347b",
+    "studio-admin-rust": "32e4d00834c41a62af75d0eff2b0c59d2514b42a"
+  },
+  "checks": [
+    {
+      "id": "verify-g01",
+      "status": "PASSED",
+      "argv": [
+        "npm",
+        "run",
+        "verify:g01"
+      ],
+      "exitCode": 0,
+      "durationMs": 878857
+    },
+    {
+      "id": "g01-evidence",
+      "status": "PASSED"
+    }
+  ]
+}

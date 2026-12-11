@@ -1,514 +1,1470 @@
-[
-  {
-    "stack": "next",
-    "route": "/",
-    "mode": "light",
-    "baseline": "1440x900/default-light-landing.png",
-    "capture": "captures/next/light/landing.png",
-    "changedPixelPercent": 1.7998
+{
+  "summary": {
+    "compared": 64,
+    "passed": 64,
+    "regressions": 0,
+    "skippedNoBaseline": 136,
+    "failures": 0
   },
-  {
-    "stack": "next",
-    "route": "/auth/v1/login",
-    "mode": "light",
-    "baseline": "1440x900/default-light-auth-v1-login.png",
-    "capture": "captures/next/light/auth-v1-login.png",
-    "changedPixelPercent": 0.0
-  },
-  {
-    "stack": "next",
-    "route": "/dashboard/analytics",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-analytics.png",
-    "capture": "captures/next/light/dashboard-analytics.png",
-    "changedPixelPercent": 4.4038
-  },
-  {
-    "stack": "next",
-    "route": "/dashboard/crm",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-crm.png",
-    "capture": "captures/next/light/dashboard-crm.png",
-    "changedPixelPercent": 8.3397
-  },
-  {
-    "stack": "next",
-    "route": "/dashboard/default",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-default.png",
-    "capture": "captures/next/light/dashboard-default.png",
-    "changedPixelPercent": 1.8427
-  },
-  {
-    "stack": "next",
-    "route": "/dashboard/finance",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-finance.png",
-    "capture": "captures/next/light/dashboard-finance.png",
-    "changedPixelPercent": 2.4626
-  },
-  {
-    "stack": "next",
-    "route": "/dashboard/infrastructure",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-infrastructure.png",
-    "capture": "captures/next/light/dashboard-infrastructure.png",
-    "changedPixelPercent": 1.24
-  },
-  {
-    "stack": "next",
-    "route": "/dashboard/profile",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-profile.png",
-    "capture": "captures/next/light/dashboard-profile.png",
-    "changedPixelPercent": 1.3803
-  },
-  {
-    "stack": "next",
-    "route": "/dashboard/users",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-users.png",
-    "capture": "captures/next/light/dashboard-users.png",
-    "changedPixelPercent": 1.2786
-  },
-  {
-    "stack": "next",
-    "route": "/",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-landing.png",
-    "capture": "captures/next/dark/landing.png",
-    "changedPixelPercent": 0.3916
-  },
-  {
-    "stack": "next",
-    "route": "/auth/v1/login",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-auth-v1-login.png",
-    "capture": "captures/next/dark/auth-v1-login.png",
-    "changedPixelPercent": 0.0
-  },
-  {
-    "stack": "next",
-    "route": "/dashboard/analytics",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-analytics.png",
-    "capture": "captures/next/dark/dashboard-analytics.png",
-    "changedPixelPercent": 0.3916
-  },
-  {
-    "stack": "next",
-    "route": "/dashboard/crm",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-crm.png",
-    "capture": "captures/next/dark/dashboard-crm.png",
-    "changedPixelPercent": 0.5189
-  },
-  {
-    "stack": "next",
-    "route": "/dashboard/default",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-default.png",
-    "capture": "captures/next/dark/dashboard-default.png",
-    "changedPixelPercent": 0.1036
-  },
-  {
-    "stack": "next",
-    "route": "/dashboard/finance",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-finance.png",
-    "capture": "captures/next/dark/dashboard-finance.png",
-    "changedPixelPercent": 0.7926
-  },
-  {
-    "stack": "next",
-    "route": "/dashboard/infrastructure",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-infrastructure.png",
-    "capture": "captures/next/dark/dashboard-infrastructure.png",
-    "changedPixelPercent": 0.4196
-  },
-  {
-    "stack": "next",
-    "route": "/dashboard/profile",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-profile.png",
-    "capture": "captures/next/dark/dashboard-profile.png",
-    "changedPixelPercent": 1.3762
-  },
-  {
-    "stack": "next",
-    "route": "/dashboard/users",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-users.png",
-    "capture": "captures/next/dark/dashboard-users.png",
-    "changedPixelPercent": 0.4107
-  },
-  {
-    "stack": "tanstack",
-    "route": "/",
-    "mode": "light",
-    "baseline": "1440x900/default-light-landing.png",
-    "capture": "captures/tanstack/light/landing.png",
-    "changedPixelPercent": 4.5948
-  },
-  {
-    "stack": "tanstack",
-    "route": "/dashboard/analytics",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-analytics.png",
-    "capture": "captures/tanstack/light/dashboard-analytics.png",
-    "changedPixelPercent": 7.1657
-  },
-  {
-    "stack": "tanstack",
-    "route": "/dashboard/crm",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-crm.png",
-    "capture": "captures/tanstack/light/dashboard-crm.png",
-    "changedPixelPercent": 11.5578
-  },
-  {
-    "stack": "tanstack",
-    "route": "/dashboard/default",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-default.png",
-    "capture": "captures/tanstack/light/dashboard-default.png",
-    "changedPixelPercent": 4.6379
-  },
-  {
-    "stack": "tanstack",
-    "route": "/dashboard/finance",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-finance.png",
-    "capture": "captures/tanstack/light/dashboard-finance.png",
-    "changedPixelPercent": 6.2974
-  },
-  {
-    "stack": "tanstack",
-    "route": "/dashboard/infrastructure",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-infrastructure.png",
-    "capture": "captures/tanstack/light/dashboard-infrastructure.png",
-    "changedPixelPercent": 5.4971
-  },
-  {
-    "stack": "tanstack",
-    "route": "/dashboard/profile",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-profile.png",
-    "capture": "captures/tanstack/light/dashboard-profile.png",
-    "changedPixelPercent": 5.5741
-  },
-  {
-    "stack": "tanstack",
-    "route": "/dashboard/users",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-users.png",
-    "capture": "captures/tanstack/light/dashboard-users.png",
-    "changedPixelPercent": 5.6993
-  },
-  {
-    "stack": "tanstack",
-    "route": "/auth/v1/login",
-    "mode": "light",
-    "baseline": "1440x900/default-light-auth-v1-login.png",
-    "capture": "captures/tanstack/light/auth-v1-login.png",
-    "changedPixelPercent": 1.0815
-  },
-  {
-    "stack": "tanstack",
-    "route": "/",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-landing.png",
-    "capture": "captures/tanstack/dark/landing.png",
-    "changedPixelPercent": 5.2336
-  },
-  {
-    "stack": "tanstack",
-    "route": "/dashboard/analytics",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-analytics.png",
-    "capture": "captures/tanstack/dark/dashboard-analytics.png",
-    "changedPixelPercent": 5.6201
-  },
-  {
-    "stack": "tanstack",
-    "route": "/dashboard/crm",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-crm.png",
-    "capture": "captures/tanstack/dark/dashboard-crm.png",
-    "changedPixelPercent": 6.4081
-  },
-  {
-    "stack": "tanstack",
-    "route": "/dashboard/default",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-default.png",
-    "capture": "captures/tanstack/dark/dashboard-default.png",
-    "changedPixelPercent": 4.9487
-  },
-  {
-    "stack": "tanstack",
-    "route": "/dashboard/finance",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-finance.png",
-    "capture": "captures/tanstack/dark/dashboard-finance.png",
-    "changedPixelPercent": 6.6074
-  },
-  {
-    "stack": "tanstack",
-    "route": "/dashboard/infrastructure",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-infrastructure.png",
-    "capture": "captures/tanstack/dark/dashboard-infrastructure.png",
-    "changedPixelPercent": 19.0916
-  },
-  {
-    "stack": "tanstack",
-    "route": "/dashboard/profile",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-profile.png",
-    "capture": "captures/tanstack/dark/dashboard-profile.png",
-    "changedPixelPercent": 12.2071
-  },
-  {
-    "stack": "tanstack",
-    "route": "/dashboard/users",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-users.png",
-    "capture": "captures/tanstack/dark/dashboard-users.png",
-    "changedPixelPercent": 5.9667
-  },
-  {
-    "stack": "tanstack",
-    "route": "/auth/v1/login",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-auth-v1-login.png",
-    "capture": "captures/tanstack/dark/auth-v1-login.png",
-    "changedPixelPercent": 3.2458
-  },
-  {
-    "stack": "go",
-    "route": "/",
-    "mode": "light",
-    "baseline": "1440x900/default-light-landing.png",
-    "capture": "captures/go/light/landing.png",
-    "changedPixelPercent": 4.8635
-  },
-  {
-    "stack": "go",
-    "route": "/dashboard/default",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-default.png",
-    "capture": "captures/go/light/dashboard-default.png",
-    "changedPixelPercent": 4.9063
-  },
-  {
-    "stack": "go",
-    "route": "/dashboard/crm",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-crm.png",
-    "capture": "captures/go/light/dashboard-crm.png",
-    "changedPixelPercent": 4.7122
-  },
-  {
-    "stack": "go",
-    "route": "/dashboard/finance",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-finance.png",
-    "capture": "captures/go/light/dashboard-finance.png",
-    "changedPixelPercent": 6.154
-  },
-  {
-    "stack": "go",
-    "route": "/dashboard/users",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-users.png",
-    "capture": "captures/go/light/dashboard-users.png",
-    "changedPixelPercent": 6.6093
-  },
-  {
-    "stack": "go",
-    "route": "/dashboard/profile",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-profile.png",
-    "capture": "captures/go/light/dashboard-profile.png",
-    "changedPixelPercent": 5.8094
-  },
-  {
-    "stack": "go",
-    "route": "/auth/v1/login",
-    "mode": "light",
-    "baseline": "1440x900/default-light-auth-v1-login.png",
-    "capture": "captures/go/light/auth-v1-login.png",
-    "changedPixelPercent": 0.9101
-  },
-  {
-    "stack": "go",
-    "route": "/",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-landing.png",
-    "capture": "captures/go/dark/landing.png",
-    "changedPixelPercent": 4.925
-  },
-  {
-    "stack": "go",
-    "route": "/dashboard/default",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-default.png",
-    "capture": "captures/go/dark/dashboard-default.png",
-    "changedPixelPercent": 4.7454
-  },
-  {
-    "stack": "go",
-    "route": "/dashboard/crm",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-crm.png",
-    "capture": "captures/go/dark/dashboard-crm.png",
-    "changedPixelPercent": 6.1718
-  },
-  {
-    "stack": "go",
-    "route": "/dashboard/finance",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-finance.png",
-    "capture": "captures/go/dark/dashboard-finance.png",
-    "changedPixelPercent": 6.4096
-  },
-  {
-    "stack": "go",
-    "route": "/dashboard/users",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-users.png",
-    "capture": "captures/go/dark/dashboard-users.png",
-    "changedPixelPercent": 6.6907
-  },
-  {
-    "stack": "go",
-    "route": "/dashboard/profile",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-profile.png",
-    "capture": "captures/go/dark/dashboard-profile.png",
-    "changedPixelPercent": 12.2515
-  },
-  {
-    "stack": "go",
-    "route": "/auth/v1/login",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-auth-v1-login.png",
-    "capture": "captures/go/dark/auth-v1-login.png",
-    "changedPixelPercent": 2.8087
-  },
-  {
-    "stack": "rust",
-    "route": "/",
-    "mode": "light",
-    "baseline": "1440x900/default-light-landing.png",
-    "capture": "captures/rust/light/landing.png",
-    "changedPixelPercent": 4.8635
-  },
-  {
-    "stack": "rust",
-    "route": "/dashboard/default",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-default.png",
-    "capture": "captures/rust/light/dashboard-default.png",
-    "changedPixelPercent": 4.9063
-  },
-  {
-    "stack": "rust",
-    "route": "/dashboard/crm",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-crm.png",
-    "capture": "captures/rust/light/dashboard-crm.png",
-    "changedPixelPercent": 4.7122
-  },
-  {
-    "stack": "rust",
-    "route": "/dashboard/finance",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-finance.png",
-    "capture": "captures/rust/light/dashboard-finance.png",
-    "changedPixelPercent": 6.154
-  },
-  {
-    "stack": "rust",
-    "route": "/dashboard/users",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-users.png",
-    "capture": "captures/rust/light/dashboard-users.png",
-    "changedPixelPercent": 6.6093
-  },
-  {
-    "stack": "rust",
-    "route": "/dashboard/profile",
-    "mode": "light",
-    "baseline": "1440x900/default-light-dashboard-profile.png",
-    "capture": "captures/rust/light/dashboard-profile.png",
-    "changedPixelPercent": 5.8094
-  },
-  {
-    "stack": "rust",
-    "route": "/auth/v1/login",
-    "mode": "light",
-    "baseline": "1440x900/default-light-auth-v1-login.png",
-    "capture": "captures/rust/light/auth-v1-login.png",
-    "changedPixelPercent": 0.9101
-  },
-  {
-    "stack": "rust",
-    "route": "/",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-landing.png",
-    "capture": "captures/rust/dark/landing.png",
-    "changedPixelPercent": 4.925
-  },
-  {
-    "stack": "rust",
-    "route": "/dashboard/default",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-default.png",
-    "capture": "captures/rust/dark/dashboard-default.png",
-    "changedPixelPercent": 4.7454
-  },
-  {
-    "stack": "rust",
-    "route": "/dashboard/crm",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-crm.png",
-    "capture": "captures/rust/dark/dashboard-crm.png",
-    "changedPixelPercent": 6.1718
-  },
-  {
-    "stack": "rust",
-    "route": "/dashboard/finance",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-finance.png",
-    "capture": "captures/rust/dark/dashboard-finance.png",
-    "changedPixelPercent": 6.4096
-  },
-  {
-    "stack": "rust",
-    "route": "/dashboard/users",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-users.png",
-    "capture": "captures/rust/dark/dashboard-users.png",
-    "changedPixelPercent": 6.6907
-  },
-  {
-    "stack": "rust",
-    "route": "/dashboard/profile",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-dashboard-profile.png",
-    "capture": "captures/rust/dark/dashboard-profile.png",
-    "changedPixelPercent": 12.2515
-  },
-  {
-    "stack": "rust",
-    "route": "/auth/v1/login",
-    "mode": "dark",
-    "baseline": "390x844/default-dark-auth-v1-login.png",
-    "capture": "captures/rust/dark/auth-v1-login.png",
-    "changedPixelPercent": 2.8087
-  }
-]
+  "comparisons": [
+    {
+      "stack": "next",
+      "route": "/",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-landing.png",
+      "capture": "captures/next/light/landing.png",
+      "changedPixelPercent": 1.7857,
+      "budgetPercent": 3.25
+    },
+    {
+      "stack": "next",
+      "route": "/auth/v1/login",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-auth-v1-login.png",
+      "capture": "captures/next/light/auth-v1-login.png",
+      "changedPixelPercent": 0.0,
+      "budgetPercent": 2.0
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/analytics",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-analytics.png",
+      "capture": "captures/next/light/dashboard-analytics.png",
+      "changedPixelPercent": 4.3897,
+      "budgetPercent": 6.5
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/crm",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-crm.png",
+      "capture": "captures/next/light/dashboard-crm.png",
+      "changedPixelPercent": 8.3256,
+      "budgetPercent": 11.42
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/default",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-default.png",
+      "capture": "captures/next/light/dashboard-default.png",
+      "changedPixelPercent": 1.8286,
+      "budgetPercent": 3.3
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/finance",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-finance.png",
+      "capture": "captures/next/light/dashboard-finance.png",
+      "changedPixelPercent": 2.4485,
+      "budgetPercent": 4.08
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/infrastructure",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-infrastructure.png",
+      "capture": "captures/next/light/dashboard-infrastructure.png",
+      "changedPixelPercent": 1.2188,
+      "budgetPercent": 2.55
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/profile",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-profile.png",
+      "capture": "captures/next/light/dashboard-profile.png",
+      "changedPixelPercent": 1.3663,
+      "budgetPercent": 2.73
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/users",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-users.png",
+      "capture": "captures/next/light/dashboard-users.png",
+      "changedPixelPercent": 1.2597,
+      "budgetPercent": 2.6
+    },
+    {
+      "stack": "next",
+      "route": "/",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-landing.png",
+      "capture": "captures/next/dark/landing.png",
+      "changedPixelPercent": 0.3169,
+      "budgetPercent": 2.0
+    },
+    {
+      "stack": "next",
+      "route": "/auth/v1/login",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-auth-v1-login.png",
+      "capture": "captures/next/dark/auth-v1-login.png",
+      "changedPixelPercent": 0.0,
+      "budgetPercent": 2.0
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/analytics",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-analytics.png",
+      "capture": "captures/next/dark/dashboard-analytics.png",
+      "changedPixelPercent": 0.3169,
+      "budgetPercent": 2.0
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/crm",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-crm.png",
+      "capture": "captures/next/dark/dashboard-crm.png",
+      "changedPixelPercent": 0.4442,
+      "budgetPercent": 2.0
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/default",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-default.png",
+      "capture": "captures/next/dark/dashboard-default.png",
+      "changedPixelPercent": 0.0289,
+      "budgetPercent": 2.0
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/finance",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-finance.png",
+      "capture": "captures/next/dark/dashboard-finance.png",
+      "changedPixelPercent": 0.7179,
+      "budgetPercent": 2.0
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/infrastructure",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-infrastructure.png",
+      "capture": "captures/next/dark/dashboard-infrastructure.png",
+      "changedPixelPercent": 0.3169,
+      "budgetPercent": 2.0
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/profile",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-profile.png",
+      "capture": "captures/next/dark/dashboard-profile.png",
+      "changedPixelPercent": 1.3015,
+      "budgetPercent": 2.72
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/users",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-users.png",
+      "capture": "captures/next/dark/dashboard-users.png",
+      "changedPixelPercent": 0.3169,
+      "budgetPercent": 2.0
+    },
+    {
+      "stack": "tanstack",
+      "route": "/",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-landing.png",
+      "capture": "captures/tanstack/light/landing.png",
+      "changedPixelPercent": 4.2602,
+      "budgetPercent": 6.74
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/analytics",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-analytics.png",
+      "capture": "captures/tanstack/light/dashboard-analytics.png",
+      "changedPixelPercent": 6.9688,
+      "budgetPercent": 9.96
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/crm",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-crm.png",
+      "capture": "captures/tanstack/light/dashboard-crm.png",
+      "changedPixelPercent": 11.188,
+      "budgetPercent": 15.45
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/default",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-default.png",
+      "capture": "captures/tanstack/light/dashboard-default.png",
+      "changedPixelPercent": 4.3031,
+      "budgetPercent": 6.8
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/finance",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-finance.png",
+      "capture": "captures/tanstack/light/dashboard-finance.png",
+      "changedPixelPercent": 5.8606,
+      "budgetPercent": 8.87
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/infrastructure",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-infrastructure.png",
+      "capture": "captures/tanstack/light/dashboard-infrastructure.png",
+      "changedPixelPercent": 5.2045,
+      "budgetPercent": 7.87
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/profile",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-profile.png",
+      "capture": "captures/tanstack/light/dashboard-profile.png",
+      "changedPixelPercent": 5.3365,
+      "budgetPercent": 7.97
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/users",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-users.png",
+      "capture": "captures/tanstack/light/dashboard-users.png",
+      "changedPixelPercent": 5.2187,
+      "budgetPercent": 8.12
+    },
+    {
+      "stack": "tanstack",
+      "route": "/auth/v1/login",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-auth-v1-login.png",
+      "capture": "captures/tanstack/light/auth-v1-login.png",
+      "changedPixelPercent": 1.0103,
+      "budgetPercent": 2.35
+    },
+    {
+      "stack": "tanstack",
+      "route": "/",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-landing.png",
+      "capture": "captures/tanstack/dark/landing.png",
+      "changedPixelPercent": 4.3286,
+      "budgetPercent": 7.54
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/analytics",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-analytics.png",
+      "capture": "captures/tanstack/dark/dashboard-analytics.png",
+      "changedPixelPercent": 4.9377,
+      "budgetPercent": 8.03
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/crm",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-crm.png",
+      "capture": "captures/tanstack/dark/dashboard-crm.png",
+      "changedPixelPercent": 5.6271,
+      "budgetPercent": 9.01
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/default",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-default.png",
+      "capture": "captures/tanstack/dark/dashboard-default.png",
+      "changedPixelPercent": 4.043,
+      "budgetPercent": 7.19
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/finance",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-finance.png",
+      "capture": "captures/tanstack/dark/dashboard-finance.png",
+      "changedPixelPercent": 5.8133,
+      "budgetPercent": 9.26
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/infrastructure",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-infrastructure.png",
+      "capture": "captures/tanstack/dark/dashboard-infrastructure.png",
+      "changedPixelPercent": 7.5741,
+      "budgetPercent": 24.86
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/profile",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-profile.png",
+      "capture": "captures/tanstack/dark/dashboard-profile.png",
+      "changedPixelPercent": 11.6551,
+      "budgetPercent": 16.26
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/users",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-users.png",
+      "capture": "captures/tanstack/dark/dashboard-users.png",
+      "changedPixelPercent": 5.3454,
+      "budgetPercent": 8.46
+    },
+    {
+      "stack": "tanstack",
+      "route": "/auth/v1/login",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-auth-v1-login.png",
+      "capture": "captures/tanstack/dark/auth-v1-login.png",
+      "changedPixelPercent": 2.8087,
+      "budgetPercent": 5.06
+    },
+    {
+      "stack": "go",
+      "route": "/",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-landing.png",
+      "capture": "captures/go/light/landing.png",
+      "changedPixelPercent": 4.8575,
+      "budgetPercent": 7.08
+    },
+    {
+      "stack": "go",
+      "route": "/dashboard/default",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-default.png",
+      "capture": "captures/go/light/dashboard-default.png",
+      "changedPixelPercent": 4.9197,
+      "budgetPercent": 7.13
+    },
+    {
+      "stack": "go",
+      "route": "/dashboard/crm",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-crm.png",
+      "capture": "captures/go/light/dashboard-crm.png",
+      "changedPixelPercent": 4.667,
+      "budgetPercent": 6.89
+    },
+    {
+      "stack": "go",
+      "route": "/dashboard/finance",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-finance.png",
+      "capture": "captures/go/light/dashboard-finance.png",
+      "changedPixelPercent": 6.1088,
+      "budgetPercent": 8.69
+    },
+    {
+      "stack": "go",
+      "route": "/dashboard/users",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-users.png",
+      "capture": "captures/go/light/dashboard-users.png",
+      "changedPixelPercent": 6.5641,
+      "budgetPercent": 9.26
+    },
+    {
+      "stack": "go",
+      "route": "/dashboard/profile",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-profile.png",
+      "capture": "captures/go/light/dashboard-profile.png",
+      "changedPixelPercent": 5.6157,
+      "budgetPercent": 8.26
+    },
+    {
+      "stack": "go",
+      "route": "/auth/v1/login",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-auth-v1-login.png",
+      "capture": "captures/go/light/auth-v1-login.png",
+      "changedPixelPercent": 0.9101,
+      "budgetPercent": 2.14
+    },
+    {
+      "stack": "go",
+      "route": "/",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-landing.png",
+      "capture": "captures/go/dark/landing.png",
+      "changedPixelPercent": 4.767,
+      "budgetPercent": 7.16
+    },
+    {
+      "stack": "go",
+      "route": "/dashboard/default",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-default.png",
+      "capture": "captures/go/dark/dashboard-default.png",
+      "changedPixelPercent": 4.9013,
+      "budgetPercent": 6.93
+    },
+    {
+      "stack": "go",
+      "route": "/dashboard/crm",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-crm.png",
+      "capture": "captures/go/dark/dashboard-crm.png",
+      "changedPixelPercent": 6.0138,
+      "budgetPercent": 8.71
+    },
+    {
+      "stack": "go",
+      "route": "/dashboard/finance",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-finance.png",
+      "capture": "captures/go/dark/dashboard-finance.png",
+      "changedPixelPercent": 6.2517,
+      "budgetPercent": 9.01
+    },
+    {
+      "stack": "go",
+      "route": "/dashboard/users",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-users.png",
+      "capture": "captures/go/dark/dashboard-users.png",
+      "changedPixelPercent": 6.5135,
+      "budgetPercent": 9.36
+    },
+    {
+      "stack": "go",
+      "route": "/dashboard/profile",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-profile.png",
+      "capture": "captures/go/dark/dashboard-profile.png",
+      "changedPixelPercent": 11.1089,
+      "budgetPercent": 16.31
+    },
+    {
+      "stack": "go",
+      "route": "/auth/v1/login",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-auth-v1-login.png",
+      "capture": "captures/go/dark/auth-v1-login.png",
+      "changedPixelPercent": 2.8087,
+      "budgetPercent": 4.51
+    },
+    {
+      "stack": "rust",
+      "route": "/",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-landing.png",
+      "capture": "captures/rust/light/landing.png",
+      "changedPixelPercent": 4.9871,
+      "budgetPercent": 7.08
+    },
+    {
+      "stack": "rust",
+      "route": "/dashboard/default",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-default.png",
+      "capture": "captures/rust/light/dashboard-default.png",
+      "changedPixelPercent": 4.9647,
+      "budgetPercent": 7.13
+    },
+    {
+      "stack": "rust",
+      "route": "/dashboard/crm",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-crm.png",
+      "capture": "captures/rust/light/dashboard-crm.png",
+      "changedPixelPercent": 4.667,
+      "budgetPercent": 6.89
+    },
+    {
+      "stack": "rust",
+      "route": "/dashboard/finance",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-finance.png",
+      "capture": "captures/rust/light/dashboard-finance.png",
+      "changedPixelPercent": 6.1088,
+      "budgetPercent": 8.69
+    },
+    {
+      "stack": "rust",
+      "route": "/dashboard/users",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-users.png",
+      "capture": "captures/rust/light/dashboard-users.png",
+      "changedPixelPercent": 6.5641,
+      "budgetPercent": 9.26
+    },
+    {
+      "stack": "rust",
+      "route": "/dashboard/profile",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-dashboard-profile.png",
+      "capture": "captures/rust/light/dashboard-profile.png",
+      "changedPixelPercent": 5.6157,
+      "budgetPercent": 8.26
+    },
+    {
+      "stack": "rust",
+      "route": "/auth/v1/login",
+      "mode": "light",
+      "status": "PASS",
+      "baseline": "1440x900/default-light-auth-v1-login.png",
+      "capture": "captures/rust/light/auth-v1-login.png",
+      "changedPixelPercent": 0.9101,
+      "budgetPercent": 2.14
+    },
+    {
+      "stack": "rust",
+      "route": "/",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-landing.png",
+      "capture": "captures/rust/dark/landing.png",
+      "changedPixelPercent": 4.767,
+      "budgetPercent": 7.16
+    },
+    {
+      "stack": "rust",
+      "route": "/dashboard/default",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-default.png",
+      "capture": "captures/rust/dark/dashboard-default.png",
+      "changedPixelPercent": 4.9013,
+      "budgetPercent": 6.93
+    },
+    {
+      "stack": "rust",
+      "route": "/dashboard/crm",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-crm.png",
+      "capture": "captures/rust/dark/dashboard-crm.png",
+      "changedPixelPercent": 6.0138,
+      "budgetPercent": 8.71
+    },
+    {
+      "stack": "rust",
+      "route": "/dashboard/finance",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-finance.png",
+      "capture": "captures/rust/dark/dashboard-finance.png",
+      "changedPixelPercent": 6.2517,
+      "budgetPercent": 9.01
+    },
+    {
+      "stack": "rust",
+      "route": "/dashboard/users",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-users.png",
+      "capture": "captures/rust/dark/dashboard-users.png",
+      "changedPixelPercent": 6.5135,
+      "budgetPercent": 9.36
+    },
+    {
+      "stack": "rust",
+      "route": "/dashboard/profile",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-dashboard-profile.png",
+      "capture": "captures/rust/dark/dashboard-profile.png",
+      "changedPixelPercent": 11.1089,
+      "budgetPercent": 16.31
+    },
+    {
+      "stack": "rust",
+      "route": "/auth/v1/login",
+      "mode": "dark",
+      "status": "PASS",
+      "baseline": "390x844/default-dark-auth-v1-login.png",
+      "capture": "captures/rust/dark/auth-v1-login.png",
+      "changedPixelPercent": 2.8087,
+      "budgetPercent": 4.51
+    }
+  ],
+  "skippedNoBaseline": [
+    {
+      "stack": "next",
+      "route": "/auth/v1/register",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-auth-v1-register.png"
+    },
+    {
+      "stack": "next",
+      "route": "/auth/v2/login",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-auth-v2-login.png"
+    },
+    {
+      "stack": "next",
+      "route": "/auth/v2/register",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-auth-v2-register.png"
+    },
+    {
+      "stack": "next",
+      "route": "/chat",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-chat.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/analytics-v1",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-analytics-v1.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/crm-v1",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-crm-v1.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/default-v1",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-default-v1.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/finance-v1",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-finance-v1.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/academy",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-academy.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/calendar",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-calendar.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/chat",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-chat.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/coming-soon",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-coming-soon.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/crypto",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-crypto.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/customers",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-customers.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/ecommerce",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-ecommerce.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/file-manager",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-file-manager.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/gallery",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-gallery.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/hr",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-hr.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/invoice",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-invoice.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/kanban",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-kanban.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/logistics",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-logistics.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/mail",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-mail.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/patient-monitoring",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-patient-monitoring.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/productivity",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-productivity.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/products",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-products.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/roles",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-roles.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/tasks",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-tasks.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/theme-studio",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-theme-studio.png"
+    },
+    {
+      "stack": "next",
+      "route": "/mail",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-mail.png"
+    },
+    {
+      "stack": "next",
+      "route": "/unauthorized",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-unauthorized.png"
+    },
+    {
+      "stack": "next",
+      "route": "/auth/v1/register",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-auth-v1-register.png"
+    },
+    {
+      "stack": "next",
+      "route": "/auth/v2/login",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-auth-v2-login.png"
+    },
+    {
+      "stack": "next",
+      "route": "/auth/v2/register",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-auth-v2-register.png"
+    },
+    {
+      "stack": "next",
+      "route": "/chat",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-chat.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/analytics-v1",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-analytics-v1.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/crm-v1",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-crm-v1.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/default-v1",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-default-v1.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/finance-v1",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-finance-v1.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/academy",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-academy.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/calendar",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-calendar.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/chat",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-chat.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/coming-soon",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-coming-soon.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/crypto",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-crypto.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/customers",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-customers.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/ecommerce",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-ecommerce.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/file-manager",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-file-manager.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/gallery",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-gallery.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/hr",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-hr.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/invoice",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-invoice.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/kanban",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-kanban.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/logistics",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-logistics.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/mail",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-mail.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/patient-monitoring",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-patient-monitoring.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/productivity",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-productivity.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/products",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-products.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/roles",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-roles.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/tasks",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-tasks.png"
+    },
+    {
+      "stack": "next",
+      "route": "/dashboard/theme-studio",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-theme-studio.png"
+    },
+    {
+      "stack": "next",
+      "route": "/mail",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-mail.png"
+    },
+    {
+      "stack": "next",
+      "route": "/unauthorized",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-unauthorized.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/chat",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-chat.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/mail",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-mail.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/unauthorized",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-unauthorized.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/academy",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-academy.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/calendar",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-calendar.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/chat",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-chat.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/coming-soon",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-coming-soon.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/crypto",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-crypto.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/customers",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-customers.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/ecommerce",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-ecommerce.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/file-manager",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-file-manager.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/gallery",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-gallery.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/hr",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-hr.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/invoice",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-invoice.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/kanban",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-kanban.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/logistics",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-logistics.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/mail",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-mail.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/patient-monitoring",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-patient-monitoring.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/productivity",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-productivity.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/products",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-products.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/roles",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-roles.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/tasks",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-tasks.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/theme-studio",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-theme-studio.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/auth/v1/register",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-auth-v1-register.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/auth/v2/login",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-auth-v2-login.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/auth/v2/register",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-auth-v2-register.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/analytics-v1",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-analytics-v1.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/crm-v1",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-crm-v1.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/default-v1",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-default-v1.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/finance-v1",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-finance-v1.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/chat",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-chat.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/mail",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-mail.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/unauthorized",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-unauthorized.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/academy",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-academy.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/calendar",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-calendar.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/chat",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-chat.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/coming-soon",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-coming-soon.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/crypto",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-crypto.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/customers",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-customers.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/ecommerce",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-ecommerce.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/file-manager",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-file-manager.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/gallery",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-gallery.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/hr",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-hr.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/invoice",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-invoice.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/kanban",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-kanban.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/logistics",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-logistics.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/mail",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-mail.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/patient-monitoring",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-patient-monitoring.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/productivity",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-productivity.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/products",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-products.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/roles",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-roles.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/tasks",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-tasks.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/theme-studio",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-theme-studio.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/auth/v1/register",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-auth-v1-register.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/auth/v2/login",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-auth-v2-login.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/auth/v2/register",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-auth-v2-register.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/analytics-v1",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-analytics-v1.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/crm-v1",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-crm-v1.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/default-v1",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-default-v1.png"
+    },
+    {
+      "stack": "tanstack",
+      "route": "/dashboard/finance-v1",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-finance-v1.png"
+    },
+    {
+      "stack": "go",
+      "route": "/dashboard/theme-studio",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-theme-studio.png"
+    },
+    {
+      "stack": "go",
+      "route": "/dashboard/gallery",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-gallery.png"
+    },
+    {
+      "stack": "go",
+      "route": "/dashboard/customers",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-customers.png"
+    },
+    {
+      "stack": "go",
+      "route": "/dashboard/theme-studio",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-theme-studio.png"
+    },
+    {
+      "stack": "go",
+      "route": "/dashboard/gallery",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-gallery.png"
+    },
+    {
+      "stack": "go",
+      "route": "/dashboard/customers",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-customers.png"
+    },
+    {
+      "stack": "rust",
+      "route": "/dashboard/customers",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-customers.png"
+    },
+    {
+      "stack": "rust",
+      "route": "/dashboard/theme-studio",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-theme-studio.png"
+    },
+    {
+      "stack": "rust",
+      "route": "/dashboard/gallery",
+      "mode": "light",
+      "reason": "no pinned baseline for 1440x900/default-light-dashboard-gallery.png"
+    },
+    {
+      "stack": "rust",
+      "route": "/dashboard/customers",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-customers.png"
+    },
+    {
+      "stack": "rust",
+      "route": "/dashboard/theme-studio",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-theme-studio.png"
+    },
+    {
+      "stack": "rust",
+      "route": "/dashboard/gallery",
+      "mode": "dark",
+      "reason": "no pinned baseline for 390x844/default-dark-dashboard-gallery.png"
+    }
+  ],
+  "failures": []
+}

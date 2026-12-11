@@ -1,9 +1,9 @@
 {
   "repositories": {
     "studio-design-system": {
-      "commit": "f49fb8481215fac54c9b411254262e74d249f740",
-      "source": "https://github.com/JhonMA82/studio-design-system/tree/f49fb8481215fac54c9b411254262e74d249f740",
-      "trackedFiles": 752,
+      "commit": "b32763ee53d68f07eac7a64646850d2eda2a3405",
+      "source": "https://github.com/JhonMA82/studio-design-system/tree/b32763ee53d68f07eac7a64646850d2eda2a3405",
+      "trackedFiles": 776,
       "routes": [],
       "routeEntryFiles": [],
       "components": [
@@ -65,6 +65,7 @@
       ],
       "workflows": [
         ".github/workflows/ci.yml",
+        ".github/workflows/g01.yml",
         ".github/workflows/release.yml"
       ],
       "skills": [
@@ -83,9 +84,9 @@
       ]
     },
     "studio-admin-next": {
-      "commit": "1802a4b7bd37e137d2c0768463f5d4a6c4e213a3",
-      "source": "https://github.com/JhonMA82/studio-admin-next/tree/1802a4b7bd37e137d2c0768463f5d4a6c4e213a3",
-      "trackedFiles": 435,
+      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
+      "source": "https://github.com/JhonMA82/studio-admin-next/tree/934f7cea6e870a190e82dedcfd684095d3e01efa",
+      "trackedFiles": 437,
       "routes": [
         "src/app/(external)/page.tsx",
         "src/app/(main)/auth/v1/login/page.tsx",
@@ -389,6 +390,7 @@
         "src/app/(main)/mail/_components/use-mail.ts",
         "src/components/app-logo.tsx",
         "src/components/branded-logo.tsx",
+        "src/components/branded-name.tsx",
         "src/components/calendar/event-calendar-views.tsx",
         "src/components/date-range-picker.tsx",
         "src/components/simple-icon.tsx",
@@ -555,9 +557,9 @@
       "skills": []
     },
     "studio-admin-tanstack": {
-      "commit": "e070072d6294ccd3551506cac79d8ccf39372e9f",
-      "source": "https://github.com/JhonMA82/studio-admin-tanstack/tree/e070072d6294ccd3551506cac79d8ccf39372e9f",
-      "trackedFiles": 450,
+      "commit": "078c44d6d39c21a2ef8a3cc4ecf68b56e888d6bf",
+      "source": "https://github.com/JhonMA82/studio-admin-tanstack/tree/078c44d6d39c21a2ef8a3cc4ecf68b56e888d6bf",
+      "trackedFiles": 452,
       "routes": [
         "src/routeTree.gen.ts",
         "src/routes/(external)/index.tsx",
@@ -862,6 +864,7 @@
       "components": [
         "src/components/app-logo.tsx",
         "src/components/branded-logo.tsx",
+        "src/components/branded-name.tsx",
         "src/components/calendar/event-calendar-views.tsx",
         "src/components/date-range-picker.tsx",
         "src/components/font-runtime.tsx",
@@ -1242,9 +1245,9 @@
       "skills": []
     },
     "studio-admin-go": {
-      "commit": "e99d0aab6045bc5c5324e39257ee6f438fc71d50",
-      "source": "https://github.com/JhonMA82/studio-admin-go/tree/e99d0aab6045bc5c5324e39257ee6f438fc71d50",
-      "trackedFiles": 488,
+      "commit": "b38f99a4939f38e960441790b276e8e1da1d347b",
+      "source": "https://github.com/JhonMA82/studio-admin-go/tree/b38f99a4939f38e960441790b276e8e1da1d347b",
+      "trackedFiles": 489,
       "routes": [
         "handlers/customers/customers.go",
         "handlers/welcome/welcome.go",
@@ -1684,9 +1687,9 @@
       ]
     },
     "studio-admin-rust": {
-      "commit": "8be01652ac706b96f8eaf4df6ff5442bd229f0c9",
-      "source": "https://github.com/JhonMA82/studio-admin-rust/tree/8be01652ac706b96f8eaf4df6ff5442bd229f0c9",
-      "trackedFiles": 492,
+      "commit": "32e4d00834c41a62af75d0eff2b0c59d2514b42a",
+      "source": "https://github.com/JhonMA82/studio-admin-rust/tree/32e4d00834c41a62af75d0eff2b0c59d2514b42a",
+      "trackedFiles": 493,
       "routes": [
         "resources/js/pages/Error.tsx",
         "resources/js/pages/Reference/auth/v1/login.tsx",
