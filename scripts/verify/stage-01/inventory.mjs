@@ -20,7 +20,7 @@ export function git(dir, ...args) {
 function analyze(name, dir, commit, owner) {
   const files = git(dir, "ls-tree", "-r", "--name-only", commit).split("\n");
   const component = /(?:^|\/)(?:components|_components|-components|studio-(?:patterns|theme-editor)|packages\/(?:patterns|theme-editor)\/src)\/.*\.(?:tsx?|css)$/;
-  const route = /(?:^src\/app\/(?:.*\/)?(?:page|layout|route|not-found|error|loading)\.[jt]sx?$)|^src\/(?:routes\/.*\.tsx?$|routeTree\.gen\.ts$)|^routes\/.*\.go$|^resources\/js\/pages\/.*\.tsx$|^(handlers|src\/http\/handlers)\/.*\.(go|rs)$/;
+  const route = /(?:^src\/app\/(?:.*\/)?(?:page|layout|route|not-found|error|loading)\.[jt]sx?$)|^src\/(?:routes\/.*\.(?:tsx?|rs)$|routeTree\.gen\.ts$)|^routes\/.*\.go$|^resources\/js\/pages\/.*\.tsx$|^(handlers|src\/http\/handlers)\/.*\.(go|rs)$/;
   const routes = files.filter((file) => route.test(file));
   const manifestPath = path.join(dir, "package-lock.json");
   const lock = JSON.parse(readFileSync(manifestPath, "utf8"));

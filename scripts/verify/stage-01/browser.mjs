@@ -64,7 +64,7 @@ async function visit(context, base, stack, route, mode) {
     if (route === "/dashboard/default" || route === "/dashboard/theme-studio") {
       await page.addScriptTag({ path: axe });
       const violations = await page.evaluate(async () => (await globalThis.axe.run()).violations
-        .filter(({ impact }) => impact === "serious" || impact === "critical").map(({ id, nodes }) => ({ id, nodes: nodes.map(({ target }) => target) })));
+        .filter(({ impact }) => impact === "serious" || impact === "critical").map(({ id, nodes }) => ({ id, nodes: nodes.map(({ target, html, failureSummary }) => ({ target, html, failureSummary })) })));
       if (violations.length) results.failures.push({ stack, route, mode, accessibility: violations });
     }
     if (route === "/dashboard/theme-studio" && mode === "light") {
