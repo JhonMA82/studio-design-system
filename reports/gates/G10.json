@@ -1,0 +1,82 @@
+{
+  "gate": "G10",
+  "status": "PASSED",
+  "generatedAt": "2026-12-11T06:29:10.654Z",
+  "startedAt": "2026-12-11T06:27:30.731Z",
+  "commits": {
+    "studio-design-system": "29d84ff85aad6fb7f8a5e1709e60e183e7329b04",
+    "studio-admin-next": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
+    "studio-admin-tanstack": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
+    "studio-admin-go": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
+    "studio-admin-rust": "2d74ab2332106b875a419cc371c934b5a9fa92c6"
+  },
+  "checks": [
+    {
+      "id": "next-build",
+      "status": "PASSED",
+      "argv": [
+        "npm",
+        "--prefix",
+        "../studio-admin-next",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "durationMs": 50383
+    },
+    {
+      "id": "tanstack-build",
+      "status": "PASSED",
+      "argv": [
+        "npm",
+        "--prefix",
+        "../studio-admin-tanstack",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "durationMs": 29050
+    },
+    {
+      "id": "go-front-build",
+      "status": "PASSED",
+      "argv": [
+        "npm",
+        "--prefix",
+        "../studio-admin-go",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "durationMs": 10200
+    },
+    {
+      "id": "rust-front-build",
+      "status": "PASSED",
+      "argv": [
+        "npm",
+        "--prefix",
+        "../studio-admin-rust",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "durationMs": 10192
+    },
+    {
+      "id": "clean-starters",
+      "status": "PASSED",
+      "reason": ""
+    },
+    {
+      "id": "clean-readmes",
+      "status": "PASSED",
+      "reason": ""
+    },
+    {
+      "id": "clean-dashboard",
+      "status": "PASSED",
+      "reason": ""
+    }
+  ]
+}

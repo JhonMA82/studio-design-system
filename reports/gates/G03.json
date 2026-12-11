@@ -1,14 +1,14 @@
 {
   "gate": "G03",
   "status": "PASSED",
-  "generatedAt": "2026-12-11T05:39:52.176Z",
-  "startedAt": "2026-12-11T05:39:35.412Z",
+  "generatedAt": "2026-12-11T06:26:13.490Z",
+  "startedAt": "2026-12-11T06:25:56.940Z",
   "commits": {
-    "studio-design-system": "5dcb372a373fda4c2344525c0a4d5bee2cc1bc37",
-    "studio-admin-next": "d2fd6e3cae995bac07baefc110bd8df5d30c44f0",
-    "studio-admin-tanstack": "71940fb948b85af495989205dcc8ad71ba6e47ef",
-    "studio-admin-go": "aef4d0a64b0d72812710fba152f0e57cff5ac29d",
-    "studio-admin-rust": "73769dd98974c8c5c81b7f74342bddf05383ab17"
+    "studio-design-system": "29d84ff85aad6fb7f8a5e1709e60e183e7329b04",
+    "studio-admin-next": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
+    "studio-admin-tanstack": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
+    "studio-admin-go": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
+    "studio-admin-rust": "2d74ab2332106b875a419cc371c934b5a9fa92c6"
   },
   "checks": [
     {
@@ -20,7 +20,7 @@
         "verify:themes"
       ],
       "exitCode": 0,
-      "durationMs": 7479
+      "durationMs": 7772
     },
     {
       "id": "unit",
@@ -31,7 +31,7 @@
         "test:unit"
       ],
       "exitCode": 0,
-      "durationMs": 9246
+      "durationMs": 8734
     },
     {
       "id": "theme-inheritance",

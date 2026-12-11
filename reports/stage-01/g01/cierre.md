@@ -1,23 +1,23 @@
-# Cierre G01 — ejecución acreditada 2026-12-11T05:39:12.396Z
+# Cierre G01 — ejecución acreditada 2026-12-11T06:25:30.580Z
 
-Gate controller: `npm run gate:verify -- G01` → `reports/gates/G01.json` (PASSED). Cadena acreditada hasta G09 en reports/gates/.
+Gate controller: `npm run gate:verify -- G01` → `reports/gates/G01.json` (PASSED). Cadena acreditada hasta G10 en reports/gates/.
 Runner: `npm run verify:g01`. Logs y capturas: `reports/stage-01/current/` (gitignoreado; artefacto CI `g01-evidence`).
 
 ## Commits verificados
 
 | Repositorio | Commit |
 |---|---|
-| studio-design-system | `5dcb372a373fda4c2344525c0a4d5bee2cc1bc37` |
-| studio-admin-next | `d2fd6e3cae995bac07baefc110bd8df5d30c44f0` |
-| studio-admin-tanstack | `71940fb948b85af495989205dcc8ad71ba6e47ef` |
-| studio-admin-go | `aef4d0a64b0d72812710fba152f0e57cff5ac29d` |
-| studio-admin-rust | `73769dd98974c8c5c81b7f74342bddf05383ab17` |
+| studio-design-system | `29d84ff85aad6fb7f8a5e1709e60e183e7329b04` |
+| studio-admin-next | `1c5f10be84f5988f250d15df5d45bb889377c9ab` |
+| studio-admin-tanstack | `32c17d94f8cd3252fc9eed9969714fef7758aa73` |
+| studio-admin-go | `4f281e5089cbb9e830ad3f8861c1abfd34636a9f` |
+| studio-admin-rust | `2d74ab2332106b875a419cc371c934b5a9fa92c6` |
 
 ## Resultados
 
 - Checks del runner: 37, fallidos/bloqueados: 0.
 - Pruebas contadas: 39 passed, 0 failed, 0 skipped.
-- Chromium 159.0.8154.6: capturas por stack {'next': 80, 'tanstack': 80, 'go': 20, 'rust': 20}; fallos navegador/accesibilidad: 0.
-- Visual: 64/64 dentro de presupuesto por ruta, 0 regresiones, 136 omitidas sin baseline (listadas), 0 fallos.
+- Chromium 159.0.8154.6: capturas por stack {'next': 20, 'tanstack': 20, 'go': 10, 'rust': 10}; fallos navegador/accesibilidad: 0.
+- Visual: 24/24 dentro de presupuesto por ruta, 0 regresiones, 36 omitidas sin baseline (listadas), 0 fallos.
 
 Resumen durable versionado; artefactos completos en reports/stage-01/current/ y artefacto CI g01-evidence.

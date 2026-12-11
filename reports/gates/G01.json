@@ -1,10 +1,10 @@
 {
   "gate": "G01",
-  "status": "FAILED",
-  "generatedAt": "2026-12-11T06:16:05.565Z",
-  "startedAt": "2026-12-11T06:07:06.505Z",
+  "status": "PASSED",
+  "generatedAt": "2026-12-11T06:25:31.951Z",
+  "startedAt": "2026-12-11T06:16:44.244Z",
   "commits": {
-    "studio-design-system": "0e9fde2d748692d4d5149de1112ed22fb775bb7e",
+    "studio-design-system": "29d84ff85aad6fb7f8a5e1709e60e183e7329b04",
     "studio-admin-next": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
     "studio-admin-tanstack": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
     "studio-admin-go": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
@@ -13,20 +13,18 @@
   "checks": [
     {
       "id": "verify-g01",
-      "status": "FAILED",
+      "status": "PASSED",
       "argv": [
         "npm",
         "run",
         "verify:g01"
       ],
-      "exitCode": 1,
-      "durationMs": 538999,
-      "reason": "exit 1"
+      "exitCode": 0,
+      "durationMs": 526987
     },
     {
       "id": "g01-evidence",
-      "status": "FAILED",
-      "reason": "g01.json status=FAILED"
+      "status": "PASSED"
     }
   ]
 }
