@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T03:51:45.462Z",
+  "generatedAt": "2026-12-11T04:06:53.347Z",
   "generatedBy": "scripts/verify/gates.mjs gate:status",
   "repositories": {
-    "studio-design-system": "c9bb1cb9e6f61da4565344bddf7167b4d6c021ba",
+    "studio-design-system": "1d4a4038101422ef2d68b2e3fc483691cb5a878f",
     "studio-admin-next": "048cf71cc013af7bd7fb52b04946fe9294f9d4d2",
     "studio-admin-tanstack": "12f16ec4e6abef41ccea9a8ebd20c3039d1422d4",
     "studio-admin-go": "2ef79ceec3d58ba4718572f606824f4a51997f70",
@@ -16,13 +16,13 @@
       "reasons": [],
       "evidence": "reports/gates/G01.json",
       "evidenceCommits": {
-        "studio-design-system": "c9bb1cb9e6f61da4565344bddf7167b4d6c021ba",
+        "studio-design-system": "1d4a4038101422ef2d68b2e3fc483691cb5a878f",
         "studio-admin-next": "048cf71cc013af7bd7fb52b04946fe9294f9d4d2",
         "studio-admin-tanstack": "12f16ec4e6abef41ccea9a8ebd20c3039d1422d4",
         "studio-admin-go": "2ef79ceec3d58ba4718572f606824f4a51997f70",
         "studio-admin-rust": "50d191f769c4f9d88d92db6481f8d498fbf8519e"
       },
-      "generatedAt": "2026-12-11T03:51:09.173Z"
+      "generatedAt": "2026-12-11T04:05:58.066Z"
     },
     {
       "id": "G02",
@@ -31,13 +31,13 @@
       "reasons": [],
       "evidence": "reports/gates/G02.json",
       "evidenceCommits": {
-        "studio-design-system": "c9bb1cb9e6f61da4565344bddf7167b4d6c021ba",
+        "studio-design-system": "1d4a4038101422ef2d68b2e3fc483691cb5a878f",
         "studio-admin-next": "048cf71cc013af7bd7fb52b04946fe9294f9d4d2",
         "studio-admin-tanstack": "12f16ec4e6abef41ccea9a8ebd20c3039d1422d4",
         "studio-admin-go": "2ef79ceec3d58ba4718572f606824f4a51997f70",
         "studio-admin-rust": "50d191f769c4f9d88d92db6481f8d498fbf8519e"
       },
-      "generatedAt": "2026-12-11T03:51:28.979Z"
+      "generatedAt": "2026-12-11T04:06:18.523Z"
     },
     {
       "id": "G03",
@@ -46,31 +46,35 @@
       "reasons": [],
       "evidence": "reports/gates/G03.json",
       "evidenceCommits": {
-        "studio-design-system": "c9bb1cb9e6f61da4565344bddf7167b4d6c021ba",
+        "studio-design-system": "1d4a4038101422ef2d68b2e3fc483691cb5a878f",
         "studio-admin-next": "048cf71cc013af7bd7fb52b04946fe9294f9d4d2",
         "studio-admin-tanstack": "12f16ec4e6abef41ccea9a8ebd20c3039d1422d4",
         "studio-admin-go": "2ef79ceec3d58ba4718572f606824f4a51997f70",
         "studio-admin-rust": "50d191f769c4f9d88d92db6481f8d498fbf8519e"
       },
-      "generatedAt": "2026-12-11T03:51:44.858Z"
+      "generatedAt": "2026-12-11T04:06:34.719Z"
     },
     {
       "id": "G04",
       "name": "Componentes, patrones y bloques",
-      "status": "NOT_STARTED",
-      "reasons": [
-        "no evidence; run: npm run gate:verify -- G04"
-      ],
-      "evidence": null,
-      "evidenceCommits": null,
-      "generatedAt": null
+      "status": "PASSED",
+      "reasons": [],
+      "evidence": "reports/gates/G04.json",
+      "evidenceCommits": {
+        "studio-design-system": "1d4a4038101422ef2d68b2e3fc483691cb5a878f",
+        "studio-admin-next": "048cf71cc013af7bd7fb52b04946fe9294f9d4d2",
+        "studio-admin-tanstack": "12f16ec4e6abef41ccea9a8ebd20c3039d1422d4",
+        "studio-admin-go": "2ef79ceec3d58ba4718572f606824f4a51997f70",
+        "studio-admin-rust": "50d191f769c4f9d88d92db6481f8d498fbf8519e"
+      },
+      "generatedAt": "2026-12-11T04:06:45.793Z"
     },
     {
       "id": "G05",
       "name": "Studio Showcase",
-      "status": "BLOCKED",
+      "status": "NOT_STARTED",
       "reasons": [
-        "predecessor G04 has no evidence"
+        "no evidence; run: npm run gate:verify -- G05"
       ],
       "evidence": null,
       "evidenceCommits": null,
@@ -81,7 +85,6 @@
       "name": "Theme Studio y Design Profiles",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G04 has no evidence",
         "predecessor G05 has no evidence"
       ],
       "evidence": null,
@@ -93,7 +96,6 @@
       "name": "Adaptadores y puertos Laravel",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G04 has no evidence",
         "predecessor G05 has no evidence",
         "predecessor G06 has no evidence"
       ],
@@ -106,7 +108,6 @@
       "name": "Registry y distribucion granular",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G04 has no evidence",
         "predecessor G05 has no evidence",
         "predecessor G06 has no evidence",
         "predecessor G07 has no evidence"
@@ -120,7 +121,6 @@
       "name": "Skills y Reference Matrix",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G04 has no evidence",
         "predecessor G05 has no evidence",
         "predecessor G06 has no evidence",
         "predecessor G07 has no evidence",
@@ -135,7 +135,6 @@
       "name": "Clean Starters (GitHub Templates)",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G04 has no evidence",
         "predecessor G05 has no evidence",
         "predecessor G06 has no evidence",
         "predecessor G07 has no evidence",
@@ -151,7 +150,6 @@
       "name": "Demostracion real de productividad (dominio)",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G04 has no evidence",
         "predecessor G05 has no evidence",
         "predecessor G06 has no evidence",
         "predecessor G07 has no evidence",
@@ -168,7 +166,6 @@
       "name": "Release estable",
       "status": "BLOCKED",
       "reasons": [
-        "predecessor G04 has no evidence",
         "predecessor G05 has no evidence",
         "predecessor G06 has no evidence",
         "predecessor G07 has no evidence",

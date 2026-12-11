@@ -284,7 +284,7 @@
       "status": "PASS",
       "baseline": "390x844/default-dark-landing.png",
       "capture": "captures/tanstack/dark/landing.png",
-      "changedPixelPercent": 4.3286,
+      "changedPixelPercent": 4.3289,
       "budgetPercent": 7.54
     },
     {
@@ -514,7 +514,7 @@
       "status": "PASS",
       "baseline": "1440x900/default-light-landing.png",
       "capture": "captures/rust/light/landing.png",
-      "changedPixelPercent": 4.9871,
+      "changedPixelPercent": 4.9044,
       "budgetPercent": 7.08
     },
     {
@@ -524,7 +524,7 @@
       "status": "PASS",
       "baseline": "1440x900/default-light-dashboard-default.png",
       "capture": "captures/rust/light/dashboard-default.png",
-      "changedPixelPercent": 4.9647,
+      "changedPixelPercent": 4.9197,
       "budgetPercent": 7.13
     },
     {
