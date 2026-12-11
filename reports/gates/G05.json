@@ -1,14 +1,14 @@
 {
   "gate": "G05",
   "status": "PASSED",
-  "generatedAt": "2026-12-11T04:24:59.928Z",
-  "startedAt": "2026-12-11T04:24:09.293Z",
+  "generatedAt": "2026-12-11T05:06:47.694Z",
+  "startedAt": "2026-12-11T05:06:02.123Z",
   "commits": {
-    "studio-design-system": "7c0c23168fd19c2d23326dcc9ce8029f85cfbc16",
-    "studio-admin-next": "048cf71cc013af7bd7fb52b04946fe9294f9d4d2",
-    "studio-admin-tanstack": "12f16ec4e6abef41ccea9a8ebd20c3039d1422d4",
-    "studio-admin-go": "2ef79ceec3d58ba4718572f606824f4a51997f70",
-    "studio-admin-rust": "50d191f769c4f9d88d92db6481f8d498fbf8519e"
+    "studio-design-system": "088d346ba31419879d71882a643833b477b49d2c",
+    "studio-admin-next": "d2fd6e3cae995bac07baefc110bd8df5d30c44f0",
+    "studio-admin-tanstack": "71940fb948b85af495989205dcc8ad71ba6e47ef",
+    "studio-admin-go": "aef4d0a64b0d72812710fba152f0e57cff5ac29d",
+    "studio-admin-rust": "73769dd98974c8c5c81b7f74342bddf05383ab17"
   },
   "checks": [
     {
@@ -22,7 +22,7 @@
         "types:check"
       ],
       "exitCode": 0,
-      "durationMs": 50577
+      "durationMs": 45527
     },
     {
       "id": "showcase-app",

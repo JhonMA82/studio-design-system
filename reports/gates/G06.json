@@ -1,0 +1,31 @@
+{
+  "gate": "G06",
+  "status": "PASSED",
+  "generatedAt": "2026-12-11T05:06:56.730Z",
+  "startedAt": "2026-12-11T05:06:48.346Z",
+  "commits": {
+    "studio-design-system": "088d346ba31419879d71882a643833b477b49d2c",
+    "studio-admin-next": "d2fd6e3cae995bac07baefc110bd8df5d30c44f0",
+    "studio-admin-tanstack": "71940fb948b85af495989205dcc8ad71ba6e47ef",
+    "studio-admin-go": "aef4d0a64b0d72812710fba152f0e57cff5ac29d",
+    "studio-admin-rust": "73769dd98974c8c5c81b7f74342bddf05383ab17"
+  },
+  "checks": [
+    {
+      "id": "themes",
+      "status": "PASSED",
+      "argv": [
+        "npm",
+        "run",
+        "verify:themes"
+      ],
+      "exitCode": 0,
+      "durationMs": 8340
+    },
+    {
+      "id": "design-profiles",
+      "status": "PASSED",
+      "reason": ""
+    }
+  ]
+}

@@ -284,7 +284,7 @@
       "status": "PASS",
       "baseline": "390x844/default-dark-landing.png",
       "capture": "captures/tanstack/dark/landing.png",
-      "changedPixelPercent": 4.3289,
+      "changedPixelPercent": 4.3286,
       "budgetPercent": 7.54
     },
     {
@@ -374,7 +374,7 @@
       "status": "PASS",
       "baseline": "1440x900/default-light-landing.png",
       "capture": "captures/go/light/landing.png",
-      "changedPixelPercent": 4.8575,
+      "changedPixelPercent": 4.922,
       "budgetPercent": 7.08
     },
     {
@@ -384,7 +384,7 @@
       "status": "PASS",
       "baseline": "1440x900/default-light-dashboard-default.png",
       "capture": "captures/go/light/dashboard-default.png",
-      "changedPixelPercent": 4.9197,
+      "changedPixelPercent": 4.9896,
       "budgetPercent": 7.13
     },
     {
@@ -514,7 +514,7 @@
       "status": "PASS",
       "baseline": "1440x900/default-light-landing.png",
       "capture": "captures/rust/light/landing.png",
-      "changedPixelPercent": 4.9044,
+      "changedPixelPercent": 4.9015,
       "budgetPercent": 7.08
     },
     {
@@ -524,7 +524,7 @@
       "status": "PASS",
       "baseline": "1440x900/default-light-dashboard-default.png",
       "capture": "captures/rust/light/dashboard-default.png",
-      "changedPixelPercent": 4.9197,
+      "changedPixelPercent": 4.9471,
       "budgetPercent": 7.13
     },
     {
