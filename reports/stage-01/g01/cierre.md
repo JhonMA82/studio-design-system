@@ -1,13 +1,13 @@
-# Cierre G01 — ejecución acreditada 2026-12-11T06:25:30.580Z
+# Cierre G01 — ejecución acreditada 2026-12-11T07:02:38.027Z
 
-Gate controller: `npm run gate:verify -- G01` → `reports/gates/G01.json` (PASSED). Cadena acreditada hasta G10 en reports/gates/.
+Gate controller: `npm run gate:verify -- G01` → `reports/gates/G01.json` (PASSED). Cadena acreditada hasta G11 en reports/gates/.
 Runner: `npm run verify:g01`. Logs y capturas: `reports/stage-01/current/` (gitignoreado; artefacto CI `g01-evidence`).
 
 ## Commits verificados
 
 | Repositorio | Commit |
 |---|---|
-| studio-design-system | `29d84ff85aad6fb7f8a5e1709e60e183e7329b04` |
+| studio-design-system | `2e9a287499a4a68dc07f957088cc1aa306f99950` |
 | studio-admin-next | `1c5f10be84f5988f250d15df5d45bb889377c9ab` |
 | studio-admin-tanstack | `32c17d94f8cd3252fc9eed9969714fef7758aa73` |
 | studio-admin-go | `4f281e5089cbb9e830ad3f8861c1abfd34636a9f` |

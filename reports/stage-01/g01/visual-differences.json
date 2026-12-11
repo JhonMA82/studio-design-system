@@ -34,7 +34,7 @@
       "status": "PASS",
       "baseline": "1440x900/default-light-dashboard-default.png",
       "capture": "captures/next/light/dashboard-default.png",
-      "changedPixelPercent": 6.1521,
+      "changedPixelPercent": 6.21,
       "budgetPercent": 8.76
     },
     {

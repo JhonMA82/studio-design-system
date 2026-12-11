@@ -1,9 +1,9 @@
 {
   "repositories": {
     "studio-design-system": {
-      "commit": "29d84ff85aad6fb7f8a5e1709e60e183e7329b04",
-      "source": "https://github.com/JhonMA82/studio-design-system/tree/29d84ff85aad6fb7f8a5e1709e60e183e7329b04",
-      "trackedFiles": 1242,
+      "commit": "2e9a287499a4a68dc07f957088cc1aa306f99950",
+      "source": "https://github.com/JhonMA82/studio-design-system/tree/2e9a287499a4a68dc07f957088cc1aa306f99950",
+      "trackedFiles": 1248,
       "routes": [],
       "routeEntryFiles": [],
       "components": [

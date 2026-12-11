@@ -2,11 +2,11 @@
   "stage": 1,
   "gate": "G01",
   "status": "PASSED",
-  "generatedAt": "2026-12-11T06:25:30.580Z",
+  "generatedAt": "2026-12-11T07:02:38.027Z",
   "repositories": {
     "studio-design-system": {
-      "commit": "29d84ff85aad6fb7f8a5e1709e60e183e7329b04",
-      "tree": "0d168473526d3796d4f02a2d17238debffd4f632"
+      "commit": "2e9a287499a4a68dc07f957088cc1aa306f99950",
+      "tree": "4f6ebf9c1b17089e33dd69b7fac2b678ee88f825"
     },
     "studio-admin-next": {
       "commit": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
