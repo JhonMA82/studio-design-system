@@ -3,6 +3,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { DEFAULT_TOKENS_LIGHT, DEFAULT_TOKENS_DARK } from "../../packages/theme-engine/src/contracts/themes.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const REG_DIR = path.join(ROOT, "registry");
@@ -24,20 +25,6 @@ function listFiles(base) {
   walk(base, "");
   return out.sort();
 }
-
-function parseTokenBlock(source, startMarker, endMarker) {
-  const start = source.indexOf(startMarker);
-  const block = source.slice(start, source.indexOf(endMarker, start));
-  const out = {};
-  const re = /(?:^|\n)\s*"?([a-z][a-z0-9-]*)"?\s*:\s*"([^"]+)"/g;
-  let m;
-  while ((m = re.exec(block)) !== null) out[m[1]] = m[2];
-  return out;
-}
-
-const themesSource = readFileSync(path.join(ROOT, "packages/theme-engine/src/contracts/themes.ts"), "utf8");
-const lightVars = parseTokenBlock(themesSource, "DEFAULT_TOKENS_LIGHT", "DEFAULT_TOKENS_DARK");
-const darkVars = parseTokenBlock(themesSource, "DEFAULT_TOKENS_DARK", "};");
 
 const engineFiles = listFiles(path.join(ROOT, "packages/theme-engine/src")).map(function (rel) {
   return { path: "../packages/theme-engine/src/" + rel, target: "src/studio-theme-engine/" + rel, type: "registry:file" };
@@ -93,7 +80,7 @@ const registry = {
       type: "registry:theme",
       title: "Studio Theme Tokens",
       description: "Default semantic tokens (light/dark) plus Stage 3 state tokens and density stylesheet.",
-      cssVars: { light: lightVars, dark: darkVars },
+      cssVars: { light: DEFAULT_TOKENS_LIGHT, dark: DEFAULT_TOKENS_DARK },
       files: [
         {
           path: "../packages/theme-engine/styles/stage3.css",

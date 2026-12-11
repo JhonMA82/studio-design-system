@@ -18,7 +18,8 @@
     "verify:registry": "node scripts/verify/stage-05/checks.mjs registry",
     "verify:release": "node scripts/verify/stage-05/checks.mjs release",
     "verify:perf": "node scripts/verify/stage-05/checks.mjs perf",
-    "verify:g01": "node scripts/verify/stage-01/verify.mjs"
+    "verify:g01": "node scripts/verify/stage-01/verify.mjs",
+    "test:tokens": "node scripts/verify/stage-02/tokens.mjs"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.0.0",
