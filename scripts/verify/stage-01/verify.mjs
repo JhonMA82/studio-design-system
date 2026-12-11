@@ -43,7 +43,15 @@ function command(label, dir, executable, args, env = {}) {
 }
 
 function requireClean(dir) {
-  const changes = git(dir, "status", "--porcelain", "--untracked-files=no");
+  // Evidence files written by the gate controller during the run (reports/gates/*,
+  // implementation-status.json) are not code changes and must not fail this check.
+  const changes = git(dir, "status", "--porcelain", "--untracked-files=no")
+    .split("
+")
+    .filter(Boolean)
+    .filter((line) => !/^(reports\/gates\/|docs\/implementation\/implementation-status\.json)/.test(line.slice(3).trim().split(" -> ").pop() ?? ""))
+    .join("
+");
   if (changes) throw new Error("Tracked worktree differs from HEAD: " + changes);
 }
 
