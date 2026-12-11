@@ -36,12 +36,12 @@ function publicRoutes(stack, dir, name) {
     return [...block.matchAll(/['"]([^'"]+)['"]:/g)].map((m) => m[1])
       .filter((url) => !url.includes("$") && url !== "/auth/v2" && url !== "/dashboard/");
   }
-  const sourcePaths = paths.filter((file) => /.(go|rs)$/.test(file));
+  const sourcePaths = paths.filter((file) => /(?:^|\/)routes\/web\.(?:go|rs)$|^(?:handlers|src\/http\/handlers)\//.test(file));
   const found = sourcePaths.flatMap((file) => {
     const source = readFileSync(path.join(dir, file), "utf8");
     return [...source.matchAll(/route\.(?:Get|get)\("(\/[^"]*)"/g)].map((match) => match[1]);
   });
-  return [...new Set(found.filter((url) => url !== "/api/version"))];
+  return [...new Set(found)];
 }
 
 async function visit(context, base, stack, route, mode) {
