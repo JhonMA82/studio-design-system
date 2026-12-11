@@ -107,7 +107,7 @@ checks.licensesInventory = licenses && licenses.countsByLicense && licenses.coun
 const perf = readJson(path.join(R5, "performance.json"));
 checks.performanceBudgets = perf && perf.pass === true ? "PASSED" : "FAILED";
 checks.versionsAligned = ["studio-admin-next", "studio-admin-tanstack", "studio-admin-go", "studio-admin-rust"].every(function (a) {
-  return readText(path.join(SIBLINGS, a, "VERSION")).indexOf("1.0.0") >= 0;
+  return readText(path.join(SIBLINGS, a, "VERSION")).indexOf("1.1.0") >= 0;
 }) ? "PASSED" : "FAILED";
 
 let head = "unknown";

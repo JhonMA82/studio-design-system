@@ -1,31 +1,32 @@
-✔ defaults and parse valid/invalid (2.991398ms)
-✔ fonts: 19 unique ids (0.454418ms)
-✔ builtin presets seed matches upstream primaries (2.597408ms)
-✔ sanitize drops unknown keys and invalid values with issues (1.204967ms)
-✔ resolver precedence defaults < app < user < preview, invalid replaced by lower valid (1.313589ms)
-✔ migration v0 cookie-map and future version safety (0.774705ms)
-✔ appearance mapping roundtrip and strict validation (2.222603ms)
-✔ memory adapter clone isolation and reset (1.150109ms)
-✔ cookie adapter roundtrip + cross-tab mirror + invalid cookie ignored on load sanitize (1.754673ms)
-✔ localStorage adapter and quota failure propagation (1.65668ms)
-✔ server transport adapter retries once then succeeds; load failure returns null (1.150622ms)
-✔ boot script: valid cookie applies preset+dark+colorScheme (7.894727ms)
-✔ boot script: malicious/invalid values fall back to defaults (2.836212ms)
-✔ boot script: system mode resolves via matchMedia and cross-tab mirror fallback (2.05892ms)
-✔ theme definition valid + builtin immutable + invalid values dropped/rejected (6.726697ms)
-✔ json import roundtrip + flat token import + oversize rejection (1.22389ms)
-✔ css import allowlist: :root/.dark ok, @import/url rejected (8.775459ms)
-✔ css export emits preset selectors (0.85388ms)
-✔ contrast known ratios (3.933155ms)
-✔ branding validation: logo data urls and primary color (10.229254ms)
-✔ custom themes storage roundtrip registers ids for parsePreference (1.392532ms)
-✔ density/layout defaults migrate from stage2 stored prefs (1.169813ms)
-✔ boot applies custom theme tokens and accepts custom id, rejects hostile token values (15.05624ms)
-ℹ tests 23
+✔ defaults and parse valid/invalid (3.176673ms)
+✔ fonts: 19 unique ids (0.471569ms)
+✔ builtin presets seed matches upstream primaries (2.256686ms)
+✔ sanitize drops unknown keys and invalid values with issues (0.840676ms)
+✔ resolver precedence defaults < app < user < preview, invalid replaced by lower valid (1.096686ms)
+✔ migration v0 cookie-map and future version safety (0.750078ms)
+✔ appearance mapping roundtrip and strict validation (1.028383ms)
+✔ memory adapter clone isolation and reset (1.287164ms)
+✔ cookie adapter roundtrip + cross-tab mirror + invalid cookie ignored on load sanitize (2.525686ms)
+✔ localStorage adapter and quota failure propagation (2.005134ms)
+✔ server transport adapter retries once then succeeds; load failure returns null (1.318025ms)
+✔ boot script: valid cookie applies preset+dark+colorScheme (8.491072ms)
+✔ boot script: malicious/invalid values fall back to defaults (2.461414ms)
+✔ boot script: system mode resolves via matchMedia and cross-tab mirror fallback (2.48649ms)
+✔ theme definition valid + builtin immutable + invalid values dropped/rejected (5.317405ms)
+✔ json import roundtrip + flat token import + oversize rejection (1.122858ms)
+✔ css import allowlist: :root/.dark ok, @import/url rejected (1.919135ms)
+✔ css export emits preset selectors (0.722019ms)
+✔ contrast known ratios (3.180303ms)
+✔ branding validation: logo data urls and primary color (1.313463ms)
+✔ custom themes storage roundtrip registers ids for parsePreference (1.163467ms)
+✔ density/layout defaults migrate from stage2 stored prefs (0.95838ms)
+✔ boot applies custom theme tokens and accepts custom id, rejects hostile token values (8.594662ms)
+✔ stage 3.1 tokens: numeric validation, pending/chart defaults, motion preference migration (1.163537ms)
+ℹ tests 24
 ℹ suites 0
-ℹ pass 23
+ℹ pass 24
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 639.728046
+ℹ duration_ms 404.784389

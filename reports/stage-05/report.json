@@ -2,8 +2,8 @@
   "stage": 5,
   "gate": "G5",
   "status": "PASSED",
-  "testedCommit": "5fe82a5b02634cd475741c3f3b5fafb25f708670",
-  "generatedAt": "2026-12-10T05:05:56.743Z",
+  "testedCommit": "4b6fe91638f1cce86de183223177e40e3c841049",
+  "generatedAt": "2026-12-11T02:16:23.019Z",
   "checks": {
     "engineTests23": "PASSED",
     "releaseRunComplete": "PASSED",
@@ -26,6 +26,7 @@
     "workflowsPresent": "PASSED",
     "docsPresent": "PASSED",
     "licensesInventory": "PASSED",
+    "performanceBudgets": "PASSED",
     "versionsAligned": "PASSED"
   },
   "blockers": [],
@@ -39,7 +40,7 @@
     ],
     "updateCheck": "reports/stage-05/update-check.json",
     "accessibility": "reports/stage-05/accessibility.json",
-    "visualMeanDiffPct": 1.3288,
+    "visualMeanDiffPct": 1.677,
     "e2e": [
       {
         "app": "next",
