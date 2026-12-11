@@ -1,0 +1,10 @@
+{
+  "name": "@studio/design-tokens",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Design-token contracts, defaults and validation (foundation layer). Consumed by the Theme Engine; depends on nothing above it.",
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}

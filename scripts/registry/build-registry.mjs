@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { DEFAULT_TOKENS_LIGHT, DEFAULT_TOKENS_DARK } from "../../packages/theme-engine/src/contracts/themes.ts";
+import { DEFAULT_TOKENS_LIGHT, DEFAULT_TOKENS_DARK } from "../../packages/theme-engine/src/contracts/tokens.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const REG_DIR = path.join(ROOT, "registry");

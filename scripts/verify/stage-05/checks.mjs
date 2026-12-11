@@ -91,7 +91,7 @@ function parseCssVars(text) {
   return out;
 }
 function modeTokens() {
-  const themesSrc = readFileSync(path.join(ROOT, "packages/theme-engine/src/contracts/themes.ts"), "utf8");
+  const themesSrc = readFileSync(path.join(ROOT, "packages/theme-engine/src/contracts/tokens.ts"), "utf8");
   const tokenNames = [];
   const namesBlock = themesSrc.slice(themesSrc.indexOf("THEME_TOKEN_NAMES"), themesSrc.indexOf("] as const;", themesSrc.indexOf("THEME_TOKEN_NAMES")));
   const nameRe = /"([a-z][a-z0-9-]*)"/g;
