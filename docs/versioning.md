@@ -1,25 +1,25 @@
 # Versioning policy
 
-Studio Design System releases use Semantic Versioning 2.0.0 per artifact. The design-system release (currently 1.0.0) aligns its artifacts; framework versions are independent and never mixed into artifact versions.
+Studio Design System releases use Semantic Versioning 2.0.0 per artifact. The design-system release (currently 1.1.0) aligns its artifacts; framework versions are independent and never mixed into artifact versions.
 
 ## Artifacts and versions
 
 | Artifact | Version source | Current | Compatibility promise |
 |---|---|---|---|
-| Design token contract | THEME_TOKEN_NAMES + DEFAULT_TOKENS in packages/theme-engine/src/contracts/themes.ts | 1.0.0 | Token names are stable within a major. Removing/renaming a token is a breaking change. |
+| Design token contract | THEME_TOKEN_NAMES + DEFAULT_TOKENS in packages/theme-engine/src/contracts/themes.ts | 1.1.0 | Token names are stable within a major. Removing/renaming a token is a breaking change. |
 | Theme format (JSON/CSS exchange) | ThemeDefinition.schemaVersion + validateThemeDefinition | schemaVersion 1 | Readers accept v1; writers emit v1. A new schemaVersion requires a migration in resolver/migrateStoredPreferences. |
-| Theme Engine | packages/theme-engine/package.json + STUDIO_THEME_ENGINE_VERSION | 1.0.0 | Preference keys/defaults/attributes are stable within a major. New keys with safe defaults are minor. |
-| Patterns | packages/patterns/package.json | 1.0.0 | Component props are stable within a major; DataTable server/client prop contract is part of it. |
-| Theme Editor | packages/theme-editor/package.json | 1.0.0 | UI surface (routes/testids) stable within a major. |
-| Adapters (next/tanstack/browser/inertia) | adapters/ in central repo | 1.0.0 | Boot script output contract (attributes applied) stable within a major. |
-| Registry (@studio) | registry/dist items | 1.0.0 | Item names stable; file contents follow the artifact versions above. Breaking item changes require a major bump + changelog entry. |
+| Theme Engine | packages/theme-engine/package.json + STUDIO_THEME_ENGINE_VERSION | 1.1.0 | Preference keys/defaults/attributes are stable within a major. New keys with safe defaults are minor. |
+| Patterns | packages/patterns/package.json | 1.1.0 | Component props are stable within a major; DataTable server/client prop contract is part of it. |
+| Theme Editor | packages/theme-editor/package.json | 1.1.0 | UI surface (routes/testids) stable within a major. |
+| Adapters (next/tanstack/browser/inertia) | adapters/ in central repo | 1.1.0 | Boot script output contract (attributes applied) stable within a major. |
+| Registry (@studio) | registry/dist items | 1.1.0 | Item names stable; file contents follow the artifact versions above. Breaking item changes require a major bump + changelog entry. |
 
 ## Breaking changes and migrations
 - Breaking: removing a preference key, changing a default that alters the normal-density/preset visuals, renaming tokens or registry items, changing ThemeDefinition v1 validation semantics.
 - Migrations: stored preferences migrate via migrateStoredPreferences (unknown/future versions fall back to safe defaults with issues recorded). Custom themes in localStorage (studio:themes) are untouched by upgrades.
 - Deprecations are announced one minor before removal, with the replacement documented in CHANGELOG.
 
-## Minimum verified framework versions (1.0.0 matrix)
+## Minimum verified framework versions (1.1.0 matrix)
 - Node ^22.18.0 || ^24.11.0 || >=26.0.0 (scaffold engines; CI uses 22)
 - React 19.3.x (all stacks)
 - Next.js 16.5.1 (studio-admin-next lockfile)

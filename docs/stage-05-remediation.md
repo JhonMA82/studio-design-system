@@ -7,9 +7,9 @@ Closes the P0/P1 backlog from docs/audit/compliance-audit.md. Ships as 1.1.0.
 - docs/performance.md records measured values + budgets (derived from measurement, enforced by verify:perf and gate G5 check performanceBudgets). Reports: reports/stage-05/performance.json.
 - FCP is not captured by the headless shell on the Laravel stacks (-1 recorded and excluded for those two; DCL/load still budgeted).
 
-## P0.2 Publish + CI + registry URL — DONE (with hosting via jsDelivr)
+## P0.2 Publish + CI + registry URL — DONE (with hosting via raw.githubusercontent.com)
 - Five public repos created under the maintainer account (JhonMA82): studio-design-system, studio-admin-next, studio-admin-tanstack, studio-admin-go, studio-admin-rust. Branches and v1.0.0 tags pushed; GitHub Actions runs verified per repo (Next/Go/Rust/TanStack green after routeTree regeneration; central green after relative-path and shadcn-PATH fixes).
-- Registry public URL: https://cdn.jsdelivr.net/gh/JhonMA82/studio-design-system@v1.1.0/registry/dist/r/{name}.json — verified with a real shadcn add from a clean copy (see release log). No GitHub Pages needed.
+- Registry public URL: https://raw.githubusercontent.com/JhonMA82/studio-design-system/v1.1.0/registry/dist/r/{name}.json — verified with a real shadcn add from a clean copy (see release log). No GitHub Pages needed.
 
 ## P0.3 TanStack fonts — DONE
 - Engine boot embeds the font-family map and sets --app-font-sans pre-hydration.
