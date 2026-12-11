@@ -92,6 +92,21 @@ const registry = {
   ],
 };
 
+// Laravel ports install under resources/js/, not src/. Emit parallel
+// "-laravel" items with rewritten targets; the src/ items stay canonical for
+// Next/TanStack. Registry dependencies are rewritten to the -laravel names.
+for (const item of [...registry.items]) {
+  if (!item.files || !item.files.length) continue;
+  registry.items.push({
+    ...item,
+    name: item.name + "-laravel",
+    title: item.title + " (Laravel)",
+    description: item.description + " Targets resources/js/ for Laravel Go/Rust ports.",
+    files: item.files.map(function (f) { return { ...f, target: f.target.replace(/^src\//, "resources/js/") }; }),
+    ...(item.registryDependencies ? { registryDependencies: item.registryDependencies.map(function (d) { return d + "-laravel"; }) } : {}),
+  });
+}
+
 mkdirSync(REG_DIR, { recursive: true });
 writeFileSync(path.join(REG_DIR, "registry.json"), JSON.stringify(registry, null, 2) + "\n");
 console.log("wrote registry.json items=" + registry.items.length + " engineFiles=" + engineFiles.length + " patternFiles=" + patternFiles.length);

@@ -119,6 +119,11 @@ function postPatterns() {
     ? { id: "priority-patterns", status: "FAILED", reason: "missing: " + missing.join(",") }
     : { id: "priority-patterns", status: "PASSED" };
 }
+function postDataTableServer() {
+  const text = readFileSync(path.join(ROOT, "packages/patterns/src/data/data-table.tsx"), "utf8");
+  const ok = text.includes("manualPagination:") && text.includes("DataTableServerProps") && text.includes("pageCount");
+  return { id: "data-table-server-mode", status: ok ? "PASSED" : "FAILED", reason: ok ? "" : "DataTable pattern lacks demonstrable server pagination mode" };
+}
 function postShowcase() {
   const ok = existsSync(path.join(ROOT, "apps/showcase/package.json"));
   return { id: "showcase-app", status: ok ? "PASSED" : "FAILED", reason: ok ? "" : "apps/showcase does not exist yet" };
@@ -154,7 +159,7 @@ export const GATES = [
   { id: "G01", name: "Consolidacion integral de los cinco repositorios", steps: [npm("verify-g01", "verify:g01")], requiredChecks: ["verify-g01", "g01-evidence"], postconditions: [postG01] },
   { id: "G02", name: "Contrato de Design Tokens y direccion de dependencias", steps: [npm("test-tokens", "test:tokens"), npm("unit", "test:unit")], requiredChecks: ["test-tokens", "unit", "token-dependency-direction", "builtin-presets"], postconditions: [postTokenDirection, postPresets] },
   { id: "G03", name: "Theme Engine (herencia, resolucion, persistencia)", steps: [npm("themes", "verify:themes"), npm("unit", "test:unit")], requiredChecks: ["themes", "unit", "theme-inheritance"], postconditions: [postThemeInheritance] },
-  { id: "G04", name: "Componentes, patrones y bloques", steps: [npm("architecture", "verify:architecture"), npm("unit", "test:unit")], requiredChecks: ["architecture", "unit", "priority-patterns"], postconditions: [postPatterns] },
+  { id: "G04", name: "Componentes, patrones y bloques", steps: [npm("architecture", "verify:architecture"), npm("unit", "test:unit")], requiredChecks: ["architecture", "unit", "priority-patterns", "data-table-server-mode"], postconditions: [postPatterns, postDataTableServer] },
   { id: "G05", name: "Studio Showcase", steps: [npm("types", "verify:types")], requiredChecks: ["types", "showcase-app"], postconditions: [postShowcase] },
   { id: "G06", name: "Theme Studio y Design Profiles", steps: [npm("themes", "verify:themes")], requiredChecks: ["themes", "design-profiles"], postconditions: [postProfiles] },
   { id: "G07", name: "Adaptadores y puertos Laravel", steps: [npm("architecture", "verify:architecture")], requiredChecks: ["architecture"], postconditions: [] },

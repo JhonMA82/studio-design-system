@@ -1,14 +1,14 @@
 {
   "gate": "G02",
   "status": "PASSED",
-  "generatedAt": "2026-12-11T03:23:23.652Z",
-  "startedAt": "2026-12-11T03:23:10.792Z",
+  "generatedAt": "2026-12-11T03:51:28.979Z",
+  "startedAt": "2026-12-11T03:51:16.363Z",
   "commits": {
-    "studio-design-system": "6167be8c55df44ab02389d22c64a163425700d08",
-    "studio-admin-next": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-    "studio-admin-tanstack": "078c44d6d39c21a2ef8a3cc4ecf68b56e888d6bf",
-    "studio-admin-go": "b38f99a4939f38e960441790b276e8e1da1d347b",
-    "studio-admin-rust": "32e4d00834c41a62af75d0eff2b0c59d2514b42a"
+    "studio-design-system": "c9bb1cb9e6f61da4565344bddf7167b4d6c021ba",
+    "studio-admin-next": "048cf71cc013af7bd7fb52b04946fe9294f9d4d2",
+    "studio-admin-tanstack": "12f16ec4e6abef41ccea9a8ebd20c3039d1422d4",
+    "studio-admin-go": "2ef79ceec3d58ba4718572f606824f4a51997f70",
+    "studio-admin-rust": "50d191f769c4f9d88d92db6481f8d498fbf8519e"
   },
   "checks": [
     {
@@ -20,7 +20,7 @@
         "test:tokens"
       ],
       "exitCode": 0,
-      "durationMs": 4725
+      "durationMs": 4618
     },
     {
       "id": "unit",
@@ -31,7 +31,7 @@
         "test:unit"
       ],
       "exitCode": 0,
-      "durationMs": 8088
+      "durationMs": 7956
     },
     {
       "id": "token-dependency-direction",
