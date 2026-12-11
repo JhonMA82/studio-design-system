@@ -27,9 +27,10 @@ lint, themes, unit, test:tokens, architecture/registry and the gate
 self-tests. Branch protection requiring the scheduled check cannot be enforced
 per-PR; see limitation below.
 
-## Limitation — GitHub branch protection
-Branch-protection / required-checks configuration depends on repository plan and
-admin permissions at configuration time. Until an admin enables protection for
-the g01 workflow check on main in the five repositories, the gate rules are
-enforced by the controller and by CI failure visibility, not by server-side
-rejection of direct pushes. Do not claim otherwise.
+## 2026-12-11 — Branch protection enabled (5 repositories)
+PUT /repos/{owner}/{repo}/branches/main/protection succeeded on all five repos:
+required status checks (strict) — central: core, registry, gates; starters: build.
+enforce_admins=false: the repo owner can still push directly (stage evidence
+workflow), while pull requests and non-admin pushes are gated by CI. Force-push
+and deletion are disabled. The scheduled G01 workflow is not a per-PR check, so
+per-PR protection relies on the fast CI jobs above plus gate:status consistency.

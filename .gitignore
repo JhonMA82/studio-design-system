@@ -4,3 +4,5 @@ node_modules/
 .test-dist/
 registry/.staging/
 reports/stage-01/current/
+apps/showcase/node_modules/
+apps/showcase/.output/
