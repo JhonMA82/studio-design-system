@@ -1,10 +1,10 @@
 {
   "gate": "G04",
   "status": "PASSED",
-  "generatedAt": "2026-12-11T05:06:01.427Z",
-  "startedAt": "2026-12-11T05:05:49.873Z",
+  "generatedAt": "2026-12-11T05:22:56.030Z",
+  "startedAt": "2026-12-11T05:22:42.828Z",
   "commits": {
-    "studio-design-system": "088d346ba31419879d71882a643833b477b49d2c",
+    "studio-design-system": "25ca7047ef910ee2ae66ef896e7f89ef36ac82b1",
     "studio-admin-next": "d2fd6e3cae995bac07baefc110bd8df5d30c44f0",
     "studio-admin-tanstack": "71940fb948b85af495989205dcc8ad71ba6e47ef",
     "studio-admin-go": "aef4d0a64b0d72812710fba152f0e57cff5ac29d",
@@ -20,7 +20,7 @@
         "verify:architecture"
       ],
       "exitCode": 0,
-      "durationMs": 2133
+      "durationMs": 2985
     },
     {
       "id": "unit",
@@ -31,7 +31,7 @@
         "test:unit"
       ],
       "exitCode": 0,
-      "durationMs": 9345
+      "durationMs": 10172
     },
     {
       "id": "priority-patterns",
