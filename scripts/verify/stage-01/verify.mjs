@@ -107,11 +107,8 @@ for (const [name, dir] of Object.entries(projects)) {
       unit: () => npm("unit", "run", "test:unit"),
     }
     : {
-      types: () => {
-        if (name.endsWith("-tanstack")) npm("routes", "run", "generate-routes");
-        return name.endsWith("-next") ? npm("types", "exec", "--no", "--", "tsc", "--noEmit") : npm("types", "run", "types:check");
-      },
       build: () => npm("build", "run", "build"),
+      types: () => name.endsWith("-next") ? npm("types", "exec", "--no", "--", "tsc", "--noEmit") : npm("types", "run", "types:check"),
     };
 
   if (name.endsWith("-go")) {

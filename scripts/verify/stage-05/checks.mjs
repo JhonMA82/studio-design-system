@@ -145,15 +145,21 @@ function scanImports(dir, patterns, hits) {
     }
   }
 }
-function modeArchitecture() {
-  const fw = ["from \"next/", "from \"@tanstack/react-start", "from \"@tanstack/react-router", "from \"@inertiajs/", "from \"next-themes"];
+const frameworkImports = ["from \"next/", "from \"@tanstack/react-start", "from \"@tanstack/react-router", "from \"@inertiajs/", "from \"next-themes"];
+function modeCoreArchitecture() {
   const hits = [];
   for (const sub of ["contracts", "validation", "registry", "resolver", "runtime", "persistence", "bootstrap", "accessibility", "io", "branding"]) {
-    scanImports(path.join(ROOT, "packages/theme-engine/src", sub), fw, hits);
+    scanImports(path.join(ROOT, "packages/theme-engine/src", sub), frameworkImports, hits);
   }
+  if (hits.length > 0) throw new Error("core architecture violations:\n" + hits.join("\n"));
+}
+
+function modeArchitecture() {
+  modeCoreArchitecture();
+  const hits = [];
   const laravelHits = [];
-  scanImports(GO_APP + "/resources/js", fw, laravelHits);
-  scanImports(RUST_APP + "/resources/js", fw, laravelHits);
+  scanImports(GO_APP + "/resources/js", frameworkImports, laravelHits);
+  scanImports(RUST_APP + "/resources/js", frameworkImports, laravelHits);
   for (const h of laravelHits) hits.push(h);
   for (const app of [NEXT_APP, TANSTACK_APP, GO_APP, RUST_APP]) {
     if (!existsSync(path.join(app, "package.json"))) { throw new Error("Missing required app: " + app); }
@@ -389,6 +395,7 @@ async function main() {
     tokens: async function () { modeTokens(); },
     themes: async function () { modeThemes(); },
     architecture: async function () { modeArchitecture(); },
+    "core-architecture": async function () { modeCoreArchitecture(); },
     unit: async function () { modeUnit(); },
     integration: modeIntegration,
     accessibility: modeAccessibility,

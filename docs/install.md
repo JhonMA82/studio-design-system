@@ -17,10 +17,10 @@ Routes: /dashboard/default, /dashboard/customers, /dashboard/gallery, /dashboard
 ## TanStack Start (studio-admin-tanstack)
 Commands:
   npm ci --ignore-scripts --no-audit --no-fund
-  npm run generate-routes
   npm run build
+  npm run types:check
   PORT=3103 node .output/server/index.mjs
-Run `npm run types:check` before building. CI regenerates the pinned route tree and requires zero TypeScript errors.
+The Start build regenerates the route tree and CI checks the resulting tree and requires zero TypeScript errors.
 
 ## Laravel Go (studio-admin-go)
 Local development uses SQLite via a non-committed .env (the committed .env.example targets Postgres):

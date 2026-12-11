@@ -9,7 +9,7 @@ import { chromium } from "playwright-core";
 import { projects } from "./inventory.mjs";
 
 const root = projects["studio-design-system"];
-const output = process.env.STUDIO_G01_OUTPUT;
+const output = process.env.STUDIO_G01_OUTPUT || path.join(root, "reports/stage-01/current");
 const auditFile = path.join(output, "canonical-inventory.json");
 const browser = await chromium.launch({ executablePath: process.env.CHROME_BIN || undefined });
 const inventory = JSON.parse(readFileSync(auditFile, "utf8")).repositories;
@@ -88,7 +88,7 @@ try {
     const dir = projects[name];
     const port = await portForAudit();
     const base = "http://127.0.0.1:" + port;
-    const env = { ...process.env, PORT: String(port), APP_URL: base, NEXT_TELEMETRY_DISABLED: "1" };
+    const env = { ...process.env, PORT: String(port), SERVER_PORT: String(port), SERVER_HOST: "127.0.0.1", APP_URL: base, NEXT_TELEMETRY_DISABLED: "1" };
     let executable = process.execPath;
     let args;
     const logfile = path.join(output, stack + "-server.log");
