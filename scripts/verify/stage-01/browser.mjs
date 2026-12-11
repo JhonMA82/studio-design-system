@@ -68,6 +68,34 @@ async function visit(context, base, stack, route, mode) {
       if (violations.length) results.failures.push({ stack, route, mode, accessibility: violations });
     }
     if (route === "/dashboard/theme-studio" && mode === "light") {
+      const preset = await context.newPage();
+      try {
+        await context.addCookies([{ name: "theme_preset", value: "brutalist", url: base }]);
+        await preset.goto(base + route, { waitUntil: "domcontentloaded", timeout: 25_000 });
+        const snapshot = await preset.evaluate(() => {
+          const root = document.documentElement;
+          const dark = root.classList.contains("dark");
+          const keys = ["primary", "radius", "shadow"];
+          const values = () => Object.fromEntries(keys.map((key) => [key, getComputedStyle(root).getPropertyValue("--" + key).trim()]));
+          root.classList.remove("dark");
+          const lightValues = values();
+          root.classList.add("dark");
+          const darkValues = values();
+          root.classList.toggle("dark", dark);
+          return { light: lightValues, dark: darkValues };
+        });
+        await preset.getByTestId("btn-duplicate-theme").click({ timeout: 8000 });
+        const duplicated = await preset.evaluate(() => JSON.parse(localStorage.getItem("studio:themes") ?? "[]").find((theme) => theme.id === "brutalist-copy")?.tokens);
+        assert.ok(duplicated, "Brutalist preset was not saved");
+        for (const mode of ["light", "dark"]) {
+          for (const [key, value] of Object.entries(snapshot[mode])) {
+            if (value) assert.equal(duplicated[mode][key], value, mode + " " + key);
+          }
+        }
+      } finally {
+        await preset.close();
+        await context.addCookies([{ name: "theme_preset", value: "default", url: base }]);
+      }
       await page.getByTestId("btn-duplicate-theme").click();
       await page.getByTestId("token-popover").fill("#fef4ff");
       await page.getByRole("button", { name: "Abrir diálogo" }).click();
