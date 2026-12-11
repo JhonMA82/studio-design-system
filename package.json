@@ -19,7 +19,11 @@
     "verify:release": "node scripts/verify/stage-05/checks.mjs release",
     "verify:perf": "node scripts/verify/stage-05/checks.mjs perf",
     "verify:g01": "node scripts/verify/stage-01/verify.mjs",
-    "test:tokens": "node scripts/verify/stage-02/tokens.mjs"
+    "test:tokens": "node scripts/verify/stage-02/tokens.mjs",
+    "gate:status": "node scripts/verify/gates.mjs status",
+    "gate:verify": "node scripts/verify/gates.mjs verify",
+    "gate:verify-all": "node scripts/verify/gates.mjs verify-all",
+    "gate:self-test": "node scripts/verify/gates.mjs self-test"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.0.0",

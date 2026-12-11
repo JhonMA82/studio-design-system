@@ -18,6 +18,7 @@ jobs:
       - run: npm run verify:types
       - run: npm run verify:lint
       - run: npm run verify:themes
+      - run: npm run test:tokens
       - run: node scripts/verify/stage-05/checks.mjs core-architecture
       - run: npm run test:unit
   registry:
@@ -37,3 +38,15 @@ jobs:
           test -f registry/dist/r/theme-studio.json
           test -f registry/dist/r/theme-tokens.json
           test -f registry/dist/r/registry.json
+
+  gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run gate:self-test
+      - run: npm run gate:status

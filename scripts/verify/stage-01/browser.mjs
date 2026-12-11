@@ -61,6 +61,11 @@ async function visit(context, base, stack, route, mode) {
     const file = (route === "/" ? "landing" : route.slice(1).replaceAll("/", "-")) + ".png";
     await page.screenshot({ path: path.join(folder, file), animations: "disabled", timeout: 15_000 });
     assert.deepEqual(errors, []);
+    if ((route === "/dashboard/default" || route === "/dashboard/theme-studio") && mode === "light") {
+      for (let i = 0; i < 3; i++) await page.keyboard.press("Tab");
+      const focused = await page.evaluate(() => { const el = document.activeElement; return el ? el.tagName : ""; });
+      assert.ok(focused && focused !== "BODY", "keyboard navigation did not move focus to an interactive element (got " + focused + ")");
+    }
     if (route === "/dashboard/default" || route === "/dashboard/theme-studio") {
       await page.addScriptTag({ path: axe });
       const violations = await page.evaluate(async () => (await globalThis.axe.run()).violations
@@ -105,7 +110,8 @@ async function visit(context, base, stack, route, mode) {
       await page.keyboard.press("Escape");
       await dialog.waitFor({ state: "hidden" });
     }
-    return { route, mode, viewport: page.viewportSize(), status: response.status(), capture: path.relative(output, path.join(folder, file)) };
+    const fontFamily = await page.evaluate(() => getComputedStyle(document.body).fontFamily);
+    return { route, mode, viewport: page.viewportSize(), status: response.status(), fontFamily, capture: path.relative(output, path.join(folder, file)) };
   } finally {
     await page.close();
   }

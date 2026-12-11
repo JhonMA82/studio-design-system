@@ -1,0 +1,71 @@
+name: G01 integral verification (five repositories)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * 1"
+concurrency:
+  group: g01-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  g01:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: studio-design-system
+      - uses: actions/checkout@v4
+        with:
+          repository: JhonMA82/studio-admin-next
+          path: studio-admin-next
+      - uses: actions/checkout@v4
+        with:
+          repository: JhonMA82/studio-admin-tanstack
+          path: studio-admin-tanstack
+      - uses: actions/checkout@v4
+        with:
+          repository: JhonMA82/studio-admin-go
+          path: studio-admin-go
+      - uses: actions/checkout@v4
+        with:
+          repository: JhonMA82/studio-admin-rust
+          path: studio-admin-rust
+      - name: Pinned upstream clones (docs/audit/upstream.json)
+        run: |
+          set -e
+          mkdir -p upstream
+          for spec in "next-shadcn-admin-dashboard 0574f01d1d91ac844c538c9a51e38b1cbd73bc1c" "next-shadcn-admin-dashboard-baseui 4741780fb6d3c1b31a347b3a79da7960f8bd8eee" "next-shadcn-admin-dashboard-aria 2eadc751e9060074f0e88f7d47753d775e11676b" "tanstack-shadcn-admin-dashboard 66e4e521689963382d7010daea1f2328f0f56e6f"; do
+            set -- $spec
+            git clone --quiet https://github.com/arhamkhnz/$1 upstream/$1
+            git -C upstream/$1 checkout --quiet $2
+          done
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.27"
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pillow
+      - name: Run G01 through the gate controller
+        working-directory: studio-design-system
+        env:
+          STUDIO_NEXT_DIR: ${{ github.workspace }}/studio-admin-next
+          STUDIO_TANSTACK_DIR: ${{ github.workspace }}/studio-admin-tanstack
+          STUDIO_GO_DIR: ${{ github.workspace }}/studio-admin-go
+          STUDIO_RUST_DIR: ${{ github.workspace }}/studio-admin-rust
+          STUDIO_UPSTREAM_DIR: ${{ github.workspace }}/upstream
+        run: |
+          npm ci --no-audit --no-fund
+          node node_modules/playwright-core/cli.js install --only-shell chromium
+          npm run gate:verify -- G01
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: g01-evidence
+          path: |
+            studio-design-system/reports/stage-01/current
+            studio-design-system/reports/gates

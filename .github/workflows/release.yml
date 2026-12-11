@@ -16,6 +16,7 @@ jobs:
       - run: npm run verify:types
       - run: npm run verify:lint
       - run: npm run verify:themes
+      - run: npm run test:tokens
       - run: node scripts/verify/stage-05/checks.mjs core-architecture
       - run: npm run test:unit
   registry:
