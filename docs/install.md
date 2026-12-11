@@ -12,7 +12,7 @@ Commands (from the app root):
   ./node_modules/.bin/tsc --noEmit
   NODE_OPTIONS=--max-old-space-size=2048 npm run build
   ./node_modules/.bin/next start -p 3101
-Routes: /dashboard/default, /dashboard/customers, /dashboard/gallery, /dashboard/theme-studio.
+Routes: /dashboard/default, /dashboard/customers, /dashboard/theme-studio.
 
 ## TanStack Start (studio-admin-tanstack)
 Commands:
@@ -32,7 +32,7 @@ Local development uses SQLite via a non-committed .env (the committed .env.examp
   go build -o studio-admin-go-bin .
   ./studio-admin-go-bin migrate
   ./studio-admin-go-bin
-Server: http://127.0.0.1:8000 (APP_URL). Routes: /dashboard/default, /dashboard/customers (real DB CRUD), /dashboard/gallery, /dashboard/theme-studio, /auth/v1/login.
+Server: http://127.0.0.1:8000 (APP_URL). Routes: /dashboard/default, /dashboard/customers (real DB CRUD), /dashboard/theme-studio, /auth/v1/login.
 
 ## Laravel Rust (studio-admin-rust)
 Local development uses SQLite via a non-committed .env (quote APP_NAME values containing spaces):
