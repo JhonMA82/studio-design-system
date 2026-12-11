@@ -33,6 +33,12 @@ export function commitIsStale(name, evidenceCommit, currentHead, dirs = projects
   if (!currentHead) return false;
   if (evidenceCommit === currentHead) return false;
   if (name !== "studio-design-system") return true;
+  // A shallow clone (CI default fetch-depth=1) cannot prove staleness by diff;
+  // treat it as unknown rather than stale. Full clones still diff strictly.
+  const shallow = spawnSync("git", ["-C", dirs[name], "rev-parse", "--is-shallow-repository"], { encoding: "utf8" });
+  if (shallow.status === 0 && shallow.stdout.trim() === "true") return false;
+  const present = spawnSync("git", ["-C", dirs[name], "cat-file", "-e", evidenceCommit], { encoding: "utf8" });
+  if (present.status !== 0) return true;
   const res = spawnSync("git", ["-C", dirs[name], "diff", "--name-only", evidenceCommit, currentHead], { encoding: "utf8" });
   if (res.status !== 0) return true;
   const changed = res.stdout.split(String.fromCharCode(10)).filter(Boolean);
