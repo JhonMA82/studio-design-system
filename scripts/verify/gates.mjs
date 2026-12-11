@@ -220,8 +220,21 @@ function postCleanDashboard() {
   return { id: "clean-dashboard", status: reasons.length ? "FAILED" : "PASSED", reason: reasons.slice(0, 4).join(", ") };
 }
 function postDomainDemo() {
-  const ok = existsSync(path.join(ROOT, "reports/gates/domain-demo.json"));
-  return { id: "domain-demo-evidence", status: ok ? "PASSED" : "FAILED", reason: ok ? "" : "no G11 domain-demo evidence (reports/gates/domain-demo.json)" };
+  const file = path.join(ROOT, "reports/gates/domain-demo.json");
+  if (!existsSync(file)) return { id: "domain-demo-evidence", status: "FAILED", reason: "no G11 domain-demo evidence (reports/gates/domain-demo.json)" };
+  let demo;
+  try { demo = JSON.parse(readFileSync(file, "utf8")); } catch { return { id: "domain-demo-evidence", status: "FAILED", reason: "domain-demo.json is corrupt" }; }
+  const reasons = [];
+  for (const stack of ["go", "rust", "next", "tanstack"]) {
+    const s = demo.stacks?.[stack];
+    if (!s) { reasons.push(stack + ": missing"); continue; }
+    for (const key of ["paginationOk", "createOk", "movementOk", "categoryCreated", "duplicateRejected"]) {
+      if (s.checks?.[key] !== true) reasons.push(stack + ": " + key + " != true");
+    }
+    if (s.checks?.profileApplied?.preset !== "consulting-navy") reasons.push(stack + ": profile not applied");
+  }
+  if (demo.registryCapability?.byteIdentical !== true) reasons.push("registry restore not byte-identical");
+  return { id: "domain-demo-evidence", status: reasons.length ? "FAILED" : "PASSED", reason: reasons.slice(0, 5).join(", ") };
 }
 
 const npm = (id, ...args) => ({ id, argv: ["npm", ["run", ...args]] });

@@ -1,0 +1,180 @@
+{
+  "generatedBy": "G11 domain demonstration (temporary apps in /tmp/opencode/g11-{go,rust,next,tanstack}, built from clean-starter HEADs via git archive; probes in scripts/verify/g11/)",
+  "domain": "inventory: categories, warehouses, products (SKU/name/category/warehouse/price/stock), stock movements (in/out adjusting stock), dashboard with real counts and low-stock list",
+  "profile": {
+    "id": "consulting-navy",
+    "source": "packages/theme-engine/profiles/consulting-navy.json (extends default)",
+    "appliedInAllStacks": true,
+    "verifiedPrimary": "#1e3a5f"
+  },
+  "registryCapability": {
+    "stack": "next",
+    "item": "@studio/theme-engine",
+    "procedure": "deleted src/studio-theme-engine in temp app, restored via shadcn add from local registry server (registry/dist)",
+    "filesBefore": 23,
+    "filesAfter": 23,
+    "byteIdentical": true
+  },
+  "authorization": {
+    "go": "PermissionGate roles in UI + full server-side validation (starter has no auth middleware; same posture as the customers reference module)",
+    "rust": "PermissionGate roles in UI + full server-side validation (same starter posture)",
+    "next": "mutations require x-demo-role: admin header (403 verified in probe: roleGuardOk)",
+    "tanstack": "mutations require demo_role=admin cookie in server functions (rejection verified in probe: roleGuardOk)"
+  },
+  "stacks": {
+    "go": {
+      "baseCommit": "4f281e5089cbb9e830ad3f8861c1abfd34636a9f",
+      "checks": {
+        "dashboardSeeded": true,
+        "lowStockVisible": true,
+        "seedProductsVisible": true,
+        "paginationOk": true,
+        "searchOk": true,
+        "createOk": true,
+        "duplicateRejected": true,
+        "movementOk": true,
+        "categoryCreated": true,
+        "profileApplied": {
+          "preset": "consulting-navy",
+          "primary": "#1e3a5f"
+        },
+        "pageErrors": []
+      },
+      "productivity": {
+        "filesAdded": [
+          "database/migrations/0001_01_01_000004_create_inventory_tables.go",
+          "handlers/inventory/movements.go",
+          "handlers/inventory/products.go",
+          "models/inventory.go",
+          "resources/js/pages/Reference/dashboard/inventory-setup.tsx",
+          "resources/js/pages/Reference/dashboard/movements.tsx",
+          "resources/js/pages/Reference/dashboard/products.tsx"
+        ],
+        "filesAddedCount": 7,
+        "filesModified": [
+          "database/migrations/migrations.go",
+          "resources/js/admin/navigation.ts",
+          "resources/js/studio/dashboard/default/page.tsx",
+          "resources/js/studio/navigation/sidebar/sidebar-items.ts",
+          "routes/web.go"
+        ],
+        "filesModifiedCount": 5,
+        "linesInNewFiles": 706
+      }
+    },
+    "rust": {
+      "baseCommit": "2d74ab2332106b875a419cc371c934b5a9fa92c6",
+      "checks": {
+        "dashboardSeeded": true,
+        "lowStockVisible": true,
+        "seedProductsVisible": true,
+        "paginationOk": true,
+        "searchOk": true,
+        "createOk": true,
+        "duplicateRejected": true,
+        "movementOk": true,
+        "categoryCreated": true,
+        "profileApplied": {
+          "preset": "consulting-navy",
+          "primary": "#1e3a5f"
+        },
+        "pageErrors": []
+      },
+      "productivity": {
+        "filesAdded": [
+          "database/migrations/0001_01_01_000004_create_inventory_tables.rs",
+          "resources/js/pages/Reference/dashboard/inventory-setup.tsx",
+          "resources/js/pages/Reference/dashboard/movements.tsx",
+          "resources/js/pages/Reference/dashboard/products.tsx",
+          "src/http/handlers/inventory.rs"
+        ],
+        "filesAddedCount": 5,
+        "filesModified": [
+          "resources/js/admin/navigation.ts",
+          "resources/js/studio/dashboard/default/page.tsx",
+          "resources/js/studio/navigation/sidebar/sidebar-items.ts",
+          "src/http/handlers/mod.rs",
+          "src/routes/web.rs"
+        ],
+        "filesModifiedCount": 5,
+        "linesInNewFiles": 625
+      }
+    },
+    "next": {
+      "baseCommit": "1c5f10be84f5988f250d15df5d45bb889377c9ab",
+      "checks": {
+        "dashboardSeeded": true,
+        "lowStockVisible": true,
+        "seedProductsVisible": true,
+        "paginationOk": true,
+        "searchOk": true,
+        "createOk": true,
+        "duplicateRejected": true,
+        "movementOk": true,
+        "categoryCreated": true,
+        "profileApplied": {
+          "preset": "consulting-navy",
+          "primary": "#1e3a5f"
+        },
+        "pageErrors": [],
+        "roleGuardOk": true
+      },
+      "productivity": {
+        "filesAdded": [
+          "src/app/api/inventory/dashboard/route.ts",
+          "src/app/api/inventory/lookups/route.ts",
+          "src/app/api/inventory/movements/route.ts",
+          "src/app/api/inventory/products/[id]/route.ts",
+          "src/app/api/inventory/products/route.ts",
+          "src/lib/inventory/store.ts"
+        ],
+        "filesAddedCount": 6,
+        "filesModified": [
+          "components.json",
+          "'src/app/(main)/dashboard/default/page.tsx'",
+          "src/navigation/sidebar/sidebar-items.ts",
+          "tsconfig.tsbuildinfo"
+        ],
+        "filesModifiedCount": 4,
+        "linesInNewFiles": 207
+      }
+    },
+    "tanstack": {
+      "baseCommit": "32c17d94f8cd3252fc9eed9969714fef7758aa73",
+      "checks": {
+        "dashboardSeeded": true,
+        "lowStockVisible": true,
+        "seedProductsVisible": true,
+        "paginationOk": true,
+        "searchOk": true,
+        "createOk": true,
+        "duplicateRejected": true,
+        "movementOk": true,
+        "categoryCreated": true,
+        "profileApplied": {
+          "preset": "consulting-navy",
+          "primary": "#1e3a5f"
+        },
+        "pageErrors": [],
+        "roleGuardOk": true
+      },
+      "productivity": {
+        "filesAdded": [
+          "src/lib/inventory/functions.ts",
+          "src/lib/inventory/server-store.ts",
+          "src/routes/(main)/dashboard/products/route.tsx",
+          "src/routes/(main)/dashboard/movements/route.tsx",
+          "src/routes/(main)/dashboard/inventory-setup/route.tsx"
+        ],
+        "filesAddedCount": 5,
+        "filesModified": [
+          "src/navigation/sidebar/sidebar-items.ts",
+          "src/routeTree.gen.ts",
+          "src/routes/(main)/dashboard/default/route.tsx"
+        ],
+        "filesModifiedCount": 3,
+        "linesInNewFiles": 386
+      }
+    }
+  }
+}
