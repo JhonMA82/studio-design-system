@@ -32,7 +32,7 @@
     {
       "name": "detail-shows-record",
       "ok": true,
-      "detail": "Status\nActive\nEmail\nada@stage4.test\nCompany\nAcme\nCreated\n2026-12-11T23:28:43.687352+00:00\nEdit custo"
+      "detail": "Status\nActive\nEmail\nada@stage4.test\nCompany\nAcme\nCreated\n2026-12-12T00:31:01.108810+00:00\nEdit custo"
     },
     {
       "name": "edit-persists",

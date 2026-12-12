@@ -2,27 +2,27 @@
   "stage": 1,
   "gate": "G01",
   "status": "PASSED",
-  "generatedAt": "2026-12-11T23:21:07.692Z",
+  "generatedAt": "2026-12-12T00:24:01.277Z",
   "repositories": {
     "studio-design-system": {
-      "commit": "abf55d78c538e7f3ced36f058c208a9c3a0788d9",
-      "tree": "0a90140757ef86b3c7d2324a44a14bcbe8a0e94f"
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "tree": "01f212bb5e6c5db78c7ef0f41d5783bed72d7cb9"
     },
     "studio-admin-next": {
-      "commit": "4341afff1987dda3771ab98fb22fed3ee06bf4e0",
-      "tree": "ec38c4e54b6c46c7a2fdab8a7fd242338163159c"
+      "commit": "6d850424769588818da6213fc821b1c5e8b6a34e",
+      "tree": "64a4e64f2edd389ecc9f58ca42aa5e52e3dbca38"
     },
     "studio-admin-tanstack": {
-      "commit": "2c28b0eb3653029ef2d5097a8cf2c71d9b232628",
-      "tree": "9c15b6b26730e035ccc43f1fc01241759a3e69d2"
+      "commit": "47b7b4657b2c3a631858d43ce62bb86abd9d7316",
+      "tree": "d2dc33ec7b465bc6cd974eb67fb17dba6546ae52"
     },
     "studio-admin-go": {
-      "commit": "1930838c10ba8fb7a046981f7c47ae2f0fdfce51",
-      "tree": "e89cc30e4091abff6761b992b184911f9f7f1f33"
+      "commit": "39ebd26323108b0381815ef130f269e2ed2f32e9",
+      "tree": "2180d52583e37c7653748d17294494c3e19183e0"
     },
     "studio-admin-rust": {
-      "commit": "6a4247df578dbbe0ebd615382883ab63b878142d",
-      "tree": "b9a61957b5e216cb34671750e1efefc2cf9b0303"
+      "commit": "fea6a44e91066e7e1f11cd5b7fe2457af9e7ca94",
+      "tree": "6e8e9c41ad52c085660fd30c2e762c4da7919a75"
     }
   },
   "checks": [

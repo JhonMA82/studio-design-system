@@ -1,5 +1,5 @@
 {
-  "measuredAt": "2026-12-11T23:24:38.103Z",
+  "measuredAt": "2026-12-12T00:27:00.595Z",
   "machine": "local 2-core/3.7GiB (see docs/performance.md)",
   "budgets": {
     "jsGzipKb": {
@@ -17,54 +17,54 @@
   },
   "bundles": {
     "next": {
-      "jsGzipKb": 475.2,
+      "jsGzipKb": 475.3,
       "cssGzipKb": 44.2
     },
     "tanstack": {
-      "jsGzipKb": 333.1,
+      "jsGzipKb": 333.2,
       "cssGzipKb": 36.1
     },
     "go": {
-      "jsGzipKb": 332.4,
+      "jsGzipKb": 332.5,
       "cssGzipKb": 39.9
     },
     "rust": {
-      "jsGzipKb": 328.4,
+      "jsGzipKb": 328.5,
       "cssGzipKb": 40.3
     }
   },
   "apps": {
     "next": {
-      "domContentLoadedMs": 373,
-      "loadMs": 822,
-      "fcpMs": 740,
-      "themeSwitchMs": 267,
-      "studioLoadMs": 601,
-      "tableReadyMs": 501
+      "domContentLoadedMs": 835,
+      "loadMs": 960,
+      "fcpMs": 880,
+      "themeSwitchMs": 264,
+      "studioLoadMs": 518,
+      "tableReadyMs": 440
     },
     "tanstack": {
-      "domContentLoadedMs": 701,
-      "loadMs": 881,
-      "fcpMs": 776,
-      "themeSwitchMs": 249,
-      "studioLoadMs": 566,
-      "tableReadyMs": 434
+      "domContentLoadedMs": 597,
+      "loadMs": 1179,
+      "fcpMs": 648,
+      "themeSwitchMs": 231,
+      "studioLoadMs": 478,
+      "tableReadyMs": 334
     },
     "go": {
-      "domContentLoadedMs": 305,
-      "loadMs": 305,
+      "domContentLoadedMs": 255,
+      "loadMs": 258,
       "fcpMs": -1,
-      "themeSwitchMs": 271,
-      "studioLoadMs": 476,
-      "tableReadyMs": 265
+      "themeSwitchMs": 211,
+      "studioLoadMs": 379,
+      "tableReadyMs": 174
     },
     "rust": {
-      "domContentLoadedMs": 321,
-      "loadMs": 322,
+      "domContentLoadedMs": 272,
+      "loadMs": 272,
       "fcpMs": -1,
-      "themeSwitchMs": 257,
-      "studioLoadMs": 509,
-      "tableReadyMs": 545
+      "themeSwitchMs": 224,
+      "studioLoadMs": 413,
+      "tableReadyMs": 199
     }
   },
   "violations": [],
