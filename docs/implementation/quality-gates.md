@@ -11,6 +11,8 @@ scripts/verify/gates.mjs is the single accreditation path.
 - npm run gate:verify-all — sequential G01→G12, stops at first failure.
 - npm run gate:self-test — negative tests: predecessor rule, missing mandatory
   check, stale evidence, intentional core desync (full-tree hash comparison).
+- G09's reference-matrix postcondition validates that every canonical file,
+  pattern path and skill referenced by docs/reference-matrix.json exists.
 
 Staleness: evidence records the five tested commits. A later central commit that
 only adds evidence files (reports/gates/, implementation-status.json,

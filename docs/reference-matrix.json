@@ -1,7 +1,7 @@
 {
   "generatedBy": "scripts/verify/generate-reference-matrix.mjs",
-  "source": "reports/stage-01/g01/canonical-inventory.json (studio-admin-next @ 934f7cea6e870a190e82dedcfd684095d3e01efa)",
-  "canonicalCommit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
+  "source": "reports/stage-01/g01/canonical-inventory.json (clean starters) + apps/showcase/src/routes (central edc6fb0da28d98ae53c549cef56aa11a8e6643d7)",
+  "canonicalCommit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
   "skillNames": [
     "studio",
     "studio-accessibility",
@@ -19,31 +19,129 @@
   "patternCount": 38,
   "entries": [
     {
-      "id": "next-external",
-      "stack": "next",
-      "category": "screen",
-      "canonicalFile": "src/app/(external)/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(external)/page.tsx",
+      "id": "go-reference-auth-v1-login",
+      "stack": "go",
+      "category": "authentication",
+      "canonicalFile": "resources/js/pages/Reference/auth/v1/login.tsx",
+      "commit": "39ebd26323108b0381815ef130f269e2ed2f32e9",
+      "url": "https://github.com/JhonMA82/studio-admin-go/blob/39ebd26323108b0381815ef130f269e2ed2f32e9/resources/js/pages/Reference/auth/v1/login.tsx",
       "components": [],
-      "patterns": [],
+      "patterns": [
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx"
+      ],
       "skills": [
         "studio-framework",
-        "studio-components"
+        "studio-forms",
+        "studio-accessibility"
       ],
-      "registryItems": []
+      "registryItems": [
+        "@studio/patterns"
+      ]
     },
     {
-      "id": "next-layouttsx",
+      "id": "go-reference-dashboard-customers",
+      "stack": "go",
+      "category": "crud-resource",
+      "canonicalFile": "resources/js/pages/Reference/dashboard/customers.tsx",
+      "commit": "39ebd26323108b0381815ef130f269e2ed2f32e9",
+      "url": "https://github.com/JhonMA82/studio-admin-go/blob/39ebd26323108b0381815ef130f269e2ed2f32e9/resources/js/pages/Reference/dashboard/customers.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/communication/inline-alert.tsx",
+        "packages/patterns/src/communication/notification-center.tsx",
+        "packages/patterns/src/communication/toast.ts",
+        "packages/patterns/src/data/bulk-actions.tsx",
+        "packages/patterns/src/data/column-visibility.tsx",
+        "packages/patterns/src/data/data-export-action.tsx",
+        "packages/patterns/src/data/data-table.tsx",
+        "packages/patterns/src/data/filter-bar.tsx",
+        "packages/patterns/src/data/pagination.tsx",
+        "packages/patterns/src/data/search-input.tsx",
+        "packages/patterns/src/data/table-features.ts",
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx",
+        "packages/patterns/src/states/confirm-dialog.tsx"
+      ],
+      "skills": [
+        "studio-resource",
+        "studio-data-table",
+        "studio-forms"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "go-reference-dashboard-default",
+      "stack": "go",
+      "category": "dashboard",
+      "canonicalFile": "resources/js/pages/Reference/dashboard/default.tsx",
+      "commit": "39ebd26323108b0381815ef130f269e2ed2f32e9",
+      "url": "https://github.com/JhonMA82/studio-admin-go/blob/39ebd26323108b0381815ef130f269e2ed2f32e9/resources/js/pages/Reference/dashboard/default.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/dashboards/activity-feed.tsx",
+        "packages/patterns/src/dashboards/chart-container.tsx",
+        "packages/patterns/src/dashboards/dashboard-grid.tsx",
+        "packages/patterns/src/dashboards/date-period-selector.tsx",
+        "packages/patterns/src/dashboards/metric-card.tsx",
+        "packages/patterns/src/dashboards/stat-card.tsx"
+      ],
+      "skills": [
+        "studio-dashboard",
+        "studio-components"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "go-reference-dashboard-theme-studio",
+      "stack": "go",
+      "category": "theme",
+      "canonicalFile": "resources/js/pages/Reference/dashboard/theme-studio.tsx",
+      "commit": "39ebd26323108b0381815ef130f269e2ed2f32e9",
+      "url": "https://github.com/JhonMA82/studio-admin-go/blob/39ebd26323108b0381815ef130f269e2ed2f32e9/resources/js/pages/Reference/dashboard/theme-studio.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/states/empty-state.tsx",
+        "packages/patterns/src/structure/responsive-navigation.tsx"
+      ],
+      "skills": [
+        "studio-theme",
+        "studio-design-system",
+        "studio-accessibility"
+      ],
+      "registryItems": [
+        "@studio/theme-studio",
+        "@studio/theme-engine",
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "next-external",
       "stack": "next",
-      "category": "screen",
-      "canonicalFile": "src/app/layout.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/layout.tsx",
+      "category": "landing",
+      "canonicalFile": "src/app/(external)/page.tsx",
+      "commit": "6d850424769588818da6213fc821b1c5e8b6a34e",
+      "url": "https://github.com/JhonMA82/studio-admin-next/blob/6d850424769588818da6213fc821b1c5e8b6a34e/src/app/(external)/page.tsx",
       "components": [],
       "patterns": [],
       "skills": [
-        "studio-framework",
+        "studio-layout",
         "studio-components"
       ],
       "registryItems": []
@@ -53,724 +151,104 @@
       "stack": "next",
       "category": "authentication",
       "canonicalFile": "src/app/(main)/auth/v1/login/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/auth/v1/login/page.tsx",
+      "commit": "6d850424769588818da6213fc821b1c5e8b6a34e",
+      "url": "https://github.com/JhonMA82/studio-admin-next/blob/6d850424769588818da6213fc821b1c5e8b6a34e/src/app/(main)/auth/v1/login/page.tsx",
       "components": [],
-      "patterns": [],
+      "patterns": [
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx"
+      ],
       "skills": [
         "studio-framework",
         "studio-forms",
         "studio-accessibility"
       ],
-      "registryItems": []
+      "registryItems": [
+        "@studio/patterns"
+      ]
     },
     {
       "id": "next-main-auth-v1-register",
       "stack": "next",
       "category": "authentication",
       "canonicalFile": "src/app/(main)/auth/v1/register/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/auth/v1/register/page.tsx",
+      "commit": "6d850424769588818da6213fc821b1c5e8b6a34e",
+      "url": "https://github.com/JhonMA82/studio-admin-next/blob/6d850424769588818da6213fc821b1c5e8b6a34e/src/app/(main)/auth/v1/register/page.tsx",
       "components": [],
-      "patterns": [],
+      "patterns": [
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx"
+      ],
       "skills": [
         "studio-framework",
         "studio-forms",
         "studio-accessibility"
       ],
-      "registryItems": []
-    },
-    {
-      "id": "next-main-auth-v2",
-      "stack": "next",
-      "category": "authentication",
-      "canonicalFile": "src/app/(main)/auth/v2/layout.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/auth/v2/layout.tsx",
-      "components": [],
-      "patterns": [],
-      "skills": [
-        "studio-framework",
-        "studio-forms",
-        "studio-accessibility"
-      ],
-      "registryItems": []
+      "registryItems": [
+        "@studio/patterns"
+      ]
     },
     {
       "id": "next-main-auth-v2-login",
       "stack": "next",
       "category": "authentication",
       "canonicalFile": "src/app/(main)/auth/v2/login/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/auth/v2/login/page.tsx",
+      "commit": "6d850424769588818da6213fc821b1c5e8b6a34e",
+      "url": "https://github.com/JhonMA82/studio-admin-next/blob/6d850424769588818da6213fc821b1c5e8b6a34e/src/app/(main)/auth/v2/login/page.tsx",
       "components": [],
-      "patterns": [],
+      "patterns": [
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx"
+      ],
       "skills": [
         "studio-framework",
         "studio-forms",
         "studio-accessibility"
       ],
-      "registryItems": []
+      "registryItems": [
+        "@studio/patterns"
+      ]
     },
     {
       "id": "next-main-auth-v2-register",
       "stack": "next",
       "category": "authentication",
       "canonicalFile": "src/app/(main)/auth/v2/register/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/auth/v2/register/page.tsx",
+      "commit": "6d850424769588818da6213fc821b1c5e8b6a34e",
+      "url": "https://github.com/JhonMA82/studio-admin-next/blob/6d850424769588818da6213fc821b1c5e8b6a34e/src/app/(main)/auth/v2/register/page.tsx",
       "components": [],
-      "patterns": [],
+      "patterns": [
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx"
+      ],
       "skills": [
         "studio-framework",
         "studio-forms",
         "studio-accessibility"
-      ],
-      "registryItems": []
-    },
-    {
-      "id": "next-main-chat",
-      "stack": "next",
-      "category": "messaging",
-      "canonicalFile": "src/app/(main)/chat/layout.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/chat/layout.tsx",
-      "components": [
-        "src/app/(main)/chat/_components/chat-conversation-list.tsx",
-        "src/app/(main)/chat/_components/chat-header.tsx",
-        "src/app/(main)/chat/_components/chat-profile-details.tsx",
-        "src/app/(main)/chat/_components/chat-sidebar.tsx",
-        "src/app/(main)/chat/_components/chat-thread.tsx",
-        "src/app/(main)/chat/_components/chat.tsx",
-        "src/app/(main)/chat/_components/data.ts",
-        "src/app/(main)/chat/_components/use-chat.ts"
-      ],
-      "patterns": [],
-      "skills": [
-        "studio-framework",
-        "studio-layout"
-      ],
-      "registryItems": []
-    },
-    {
-      "id": "next-main-chat",
-      "stack": "next",
-      "category": "messaging",
-      "canonicalFile": "src/app/(main)/chat/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/chat/page.tsx",
-      "components": [
-        "src/app/(main)/chat/_components/chat-conversation-list.tsx",
-        "src/app/(main)/chat/_components/chat-header.tsx",
-        "src/app/(main)/chat/_components/chat-profile-details.tsx",
-        "src/app/(main)/chat/_components/chat-sidebar.tsx",
-        "src/app/(main)/chat/_components/chat-thread.tsx",
-        "src/app/(main)/chat/_components/chat.tsx",
-        "src/app/(main)/chat/_components/data.ts",
-        "src/app/(main)/chat/_components/use-chat.ts"
-      ],
-      "patterns": [],
-      "skills": [
-        "studio-framework",
-        "studio-layout"
-      ],
-      "registryItems": []
-    },
-    {
-      "id": "next-main-dashboard",
-      "stack": "next",
-      "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/layout.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/layout.tsx",
-      "components": [
-        "src/app/(main)/dashboard/(legacy)/analytics-v1/_components/analytics-actions-manager-queue.tsx",
-        "src/app/(main)/dashboard/(legacy)/analytics-v1/_components/analytics-actions-risk-ledger.tsx",
-        "src/app/(main)/dashboard/(legacy)/analytics-v1/_components/analytics-drivers-coverage-triage.tsx",
-        "src/app/(main)/dashboard/(legacy)/analytics-v1/_components/analytics-drivers-forecast-target.tsx",
-        "src/app/(main)/dashboard/(legacy)/analytics-v1/_components/analytics-overview.tsx",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/crm.config.ts",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/insight-cards.tsx",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/operational-cards.tsx",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/overview-cards.tsx",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/recent-leads-table/columns.tsx",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/recent-leads-table/schema.ts",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/recent-leads-table/table.tsx",
-        "src/app/(main)/dashboard/(legacy)/default-v1/_components/chart-area-interactive.tsx",
-        "src/app/(main)/dashboard/(legacy)/default-v1/_components/proposal-sections-table/columns.tsx",
-        "src/app/(main)/dashboard/(legacy)/default-v1/_components/proposal-sections-table/schema.ts",
-        "src/app/(main)/dashboard/(legacy)/default-v1/_components/proposal-sections-table/table.tsx",
-        "src/app/(main)/dashboard/(legacy)/default-v1/_components/section-cards.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/card-overview.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/cash-flow-overview.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/income-reliability.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/kpis/monthly-cash-flow.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/kpis/net-worth.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/kpis/primary-account.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/kpis/savings-rate.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/spending-breakdown.tsx",
-        "src/app/(main)/dashboard/_components/header/account-switcher.tsx",
-        "src/app/(main)/dashboard/_components/header/github-repositories-menu.tsx",
-        "src/app/(main)/dashboard/_components/header/layout-controls.tsx",
-        "src/app/(main)/dashboard/_components/header/search-dialog.tsx",
-        "src/app/(main)/dashboard/_components/header/theme-switcher.tsx",
-        "src/app/(main)/dashboard/_components/header/top-nav.tsx",
-        "src/app/(main)/dashboard/_components/sidebar/app-sidebar.tsx",
-        "src/app/(main)/dashboard/_components/sidebar/nav-main.tsx",
-        "src/app/(main)/dashboard/_components/sidebar/nav-user.tsx",
-        "src/app/(main)/dashboard/_components/sidebar/support-card.tsx",
-        "src/app/(main)/dashboard/academy/_components/assignment-status.tsx",
-        "src/app/(main)/dashboard/academy/_components/class-schedule.tsx",
-        "src/app/(main)/dashboard/academy/_components/kpi-cards.tsx",
-        "src/app/(main)/dashboard/academy/_components/performance-highlights.tsx",
-        "src/app/(main)/dashboard/academy/_components/upcoming-events.tsx",
-        "src/app/(main)/dashboard/analytics/_components/analytics-kpi-strip.tsx",
-        "src/app/(main)/dashboard/analytics/_components/analytics-toolbar.tsx",
-        "src/app/(main)/dashboard/analytics/_components/realtime-visitors.tsx",
-        "src/app/(main)/dashboard/analytics/_components/top-pages.tsx",
-        "src/app/(main)/dashboard/analytics/_components/top-traffic-sources.tsx",
-        "src/app/(main)/dashboard/analytics/_components/traffic-quality.tsx",
-        "src/app/(main)/dashboard/calendar/_components/calendar.tsx",
-        "src/app/(main)/dashboard/calendar/_components/events-data.ts",
-        "src/app/(main)/dashboard/crm/_components/kpi-cards.tsx",
-        "src/app/(main)/dashboard/crm/_components/opportunities-section.tsx",
-        "src/app/(main)/dashboard/crm/_components/opportunities-table/columns.tsx",
-        "src/app/(main)/dashboard/crm/_components/opportunities-table/schema.ts",
-        "src/app/(main)/dashboard/crm/_components/pipeline-activity.tsx",
-        "src/app/(main)/dashboard/crm/_components/task-reminders.tsx",
-        "src/app/(main)/dashboard/crypto/_components/account-activity.tsx",
-        "src/app/(main)/dashboard/crypto/_components/activity-columns.tsx",
-        "src/app/(main)/dashboard/crypto/_components/exchange-allocation.tsx",
-        "src/app/(main)/dashboard/crypto/_components/exchange-card.tsx",
-        "src/app/(main)/dashboard/crypto/_components/monthly-pnl.tsx",
-        "src/app/(main)/dashboard/crypto/_components/portfolio-holdings.tsx",
-        "src/app/(main)/dashboard/crypto/_components/price-chart.tsx",
-        "src/app/(main)/dashboard/customers/_components/customer-form.tsx",
-        "src/app/(main)/dashboard/customers/_components/customers-columns.tsx",
-        "src/app/(main)/dashboard/customers/_components/customers-data.ts",
-        "src/app/(main)/dashboard/customers/_components/customers-page.tsx",
-        "src/app/(main)/dashboard/default/_components/metric-cards.tsx",
-        "src/app/(main)/dashboard/default/_components/performance-overview.tsx",
-        "src/app/(main)/dashboard/default/_components/recent-customers-table/columns.tsx",
-        "src/app/(main)/dashboard/default/_components/recent-customers-table/schema.ts",
-        "src/app/(main)/dashboard/default/_components/recent-customers-table/table.tsx",
-        "src/app/(main)/dashboard/default/_components/subscriber-overview.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/customer-reviews.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/inventory.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/kpi-strip.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/recent-orders-table/columns.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/recent-orders-table/formatters.ts",
-        "src/app/(main)/dashboard/ecommerce/_components/recent-orders-table/schema.ts",
-        "src/app/(main)/dashboard/ecommerce/_components/recent-orders.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/store-traffic.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/top-products.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/traffic-sources.tsx",
-        "src/app/(main)/dashboard/file-manager/_components/data.ts",
-        "src/app/(main)/dashboard/file-manager/_components/file-actions.tsx",
-        "src/app/(main)/dashboard/file-manager/_components/file-grid-view.tsx",
-        "src/app/(main)/dashboard/file-manager/_components/file-list-view.tsx",
-        "src/app/(main)/dashboard/file-manager/_components/file-manager-toolbar.tsx",
-        "src/app/(main)/dashboard/file-manager/_components/folders-section.tsx",
-        "src/app/(main)/dashboard/finance/_components/balance-distribution-card.tsx",
-        "src/app/(main)/dashboard/finance/_components/finance-notification.tsx",
-        "src/app/(main)/dashboard/finance/_components/income-breakdown.tsx",
-        "src/app/(main)/dashboard/finance/_components/overview-kpis.tsx",
-        "src/app/(main)/dashboard/finance/_components/quick-actions.tsx",
-        "src/app/(main)/dashboard/finance/_components/transactions-overview-card.tsx",
-        "src/app/(main)/dashboard/finance/_components/upcoming-transactions.tsx",
-        "src/app/(main)/dashboard/finance/_components/wallet.tsx",
-        "src/app/(main)/dashboard/gallery/_components/gallery.tsx",
-        "src/app/(main)/dashboard/hr/_components/attendance-overview.tsx",
-        "src/app/(main)/dashboard/hr/_components/employee-tenure.tsx",
-        "src/app/(main)/dashboard/hr/_components/gender-distribution.tsx",
-        "src/app/(main)/dashboard/hr/_components/hiring-pipeline.tsx",
-        "src/app/(main)/dashboard/hr/_components/kpi-cards.tsx",
-        "src/app/(main)/dashboard/hr/_components/overtime-overview.tsx",
-        "src/app/(main)/dashboard/infrastructure/_components/infrastructure-data.ts",
-        "src/app/(main)/dashboard/infrastructure/_components/infrastructure-header.tsx",
-        "src/app/(main)/dashboard/infrastructure/_components/project-environments.tsx",
-        "src/app/(main)/dashboard/invoice/_components/client-selector.tsx",
-        "src/app/(main)/dashboard/invoice/_components/data.ts",
-        "src/app/(main)/dashboard/invoice/_components/invoice-adjustments.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice-details.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice-form.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice-items.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice-paper.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice-preview.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice.tsx",
-        "src/app/(main)/dashboard/invoice/_components/print-invoice.tsx",
-        "src/app/(main)/dashboard/invoice/_components/use-visible-center-position.ts",
-        "src/app/(main)/dashboard/kanban/_components/data.ts",
-        "src/app/(main)/dashboard/kanban/_components/kanban-column.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban-list-dnd.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban-list.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban-table-columns.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban-table-dnd.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban-table.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban.tsx",
-        "src/app/(main)/dashboard/kanban/_components/sortable-task-card.tsx",
-        "src/app/(main)/dashboard/kanban/_components/task-card.tsx",
-        "src/app/(main)/dashboard/kanban/_components/task-priority.ts",
-        "src/app/(main)/dashboard/kanban/_components/task-status.ts",
-        "src/app/(main)/dashboard/kanban/_components/types.ts",
-        "src/app/(main)/dashboard/kanban/_components/utils.ts",
-        "src/app/(main)/dashboard/logistics/_components/logistics.tsx",
-        "src/app/(main)/dashboard/logistics/_components/shipment-data.ts",
-        "src/app/(main)/dashboard/logistics/_components/shipment-details.tsx",
-        "src/app/(main)/dashboard/logistics/_components/shipment-list.tsx",
-        "src/app/(main)/dashboard/logistics/_components/shipment-route-map.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/chart-grid.ts",
-        "src/app/(main)/dashboard/patient-monitoring/_components/data.ts",
-        "src/app/(main)/dashboard/patient-monitoring/_components/patient-card.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/patient-detail.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/patient-monitoring.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/patient-trends.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/realtime-utils.ts",
-        "src/app/(main)/dashboard/patient-monitoring/_components/use-patient-vital-series.ts",
-        "src/app/(main)/dashboard/patient-monitoring/_components/use-realtime-tick.ts",
-        "src/app/(main)/dashboard/patient-monitoring/_components/vital-waveform.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/waveform-data.ts",
-        "src/app/(main)/dashboard/productivity/_components/calendar-panel.tsx",
-        "src/app/(main)/dashboard/productivity/_components/focus-card.tsx",
-        "src/app/(main)/dashboard/productivity/_components/projects-section.tsx",
-        "src/app/(main)/dashboard/productivity/_components/quick-actions.tsx",
-        "src/app/(main)/dashboard/productivity/_components/quote-card.tsx",
-        "src/app/(main)/dashboard/productivity/_components/recent-notes-card.tsx",
-        "src/app/(main)/dashboard/productivity/_components/summary-cards.tsx",
-        "src/app/(main)/dashboard/productivity/_components/tasks-section.tsx",
-        "src/app/(main)/dashboard/productivity/_components/weekly-summary-card.tsx",
-        "src/app/(main)/dashboard/products/_components/add-product-drawer.tsx",
-        "src/app/(main)/dashboard/products/_components/product-form.tsx",
-        "src/app/(main)/dashboard/products/_components/product-images-field.tsx",
-        "src/app/(main)/dashboard/products/_components/products-columns.tsx",
-        "src/app/(main)/dashboard/products/_components/products-table.tsx",
-        "src/app/(main)/dashboard/products/_components/products.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-data.ts",
-        "src/app/(main)/dashboard/profile/_components/profile-documents.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-employment-details.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-header.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-overview.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-personal-details.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-status-sidebar.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-time-off-details.tsx",
-        "src/app/(main)/dashboard/roles/_components/roles-table/columns.tsx",
-        "src/app/(main)/dashboard/roles/_components/roles-table/data.ts",
-        "src/app/(main)/dashboard/roles/_components/roles-table/table.tsx",
-        "src/app/(main)/dashboard/roles/_components/roles.tsx",
-        "src/app/(main)/dashboard/tasks/_components/columns.tsx",
-        "src/app/(main)/dashboard/tasks/_components/data.ts",
-        "src/app/(main)/dashboard/tasks/_components/task-priority-filter.tsx",
-        "src/app/(main)/dashboard/tasks/_components/task-status-filter.tsx",
-        "src/app/(main)/dashboard/tasks/_components/tasks-toolbar.tsx",
-        "src/app/(main)/dashboard/tasks/_components/tasks.tsx",
-        "src/app/(main)/dashboard/users/_components/data.tsx",
-        "src/app/(main)/dashboard/users/_components/users-columns.tsx",
-        "src/app/(main)/dashboard/users/_components/users-table.tsx",
-        "src/app/(main)/dashboard/users/_components/users.tsx"
-      ],
-      "patterns": [
-        "packages/patterns/src/dashboards/activity-feed.tsx",
-        "packages/patterns/src/dashboards/chart-container.tsx",
-        "packages/patterns/src/dashboards/dashboard-grid.tsx",
-        "packages/patterns/src/dashboards/date-period-selector.tsx",
-        "packages/patterns/src/dashboards/metric-card.tsx",
-        "packages/patterns/src/dashboards/stat-card.tsx",
-        "packages/patterns/src/structure/section.tsx"
-      ],
-      "skills": [
-        "studio-dashboard",
-        "studio-components"
-      ],
-      "registryItems": [
-        "@studio/patterns"
-      ]
-    },
-    {
-      "id": "next-main-dashboard",
-      "stack": "next",
-      "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/page.tsx",
-      "components": [
-        "src/app/(main)/dashboard/(legacy)/analytics-v1/_components/analytics-actions-manager-queue.tsx",
-        "src/app/(main)/dashboard/(legacy)/analytics-v1/_components/analytics-actions-risk-ledger.tsx",
-        "src/app/(main)/dashboard/(legacy)/analytics-v1/_components/analytics-drivers-coverage-triage.tsx",
-        "src/app/(main)/dashboard/(legacy)/analytics-v1/_components/analytics-drivers-forecast-target.tsx",
-        "src/app/(main)/dashboard/(legacy)/analytics-v1/_components/analytics-overview.tsx",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/crm.config.ts",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/insight-cards.tsx",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/operational-cards.tsx",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/overview-cards.tsx",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/recent-leads-table/columns.tsx",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/recent-leads-table/schema.ts",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/recent-leads-table/table.tsx",
-        "src/app/(main)/dashboard/(legacy)/default-v1/_components/chart-area-interactive.tsx",
-        "src/app/(main)/dashboard/(legacy)/default-v1/_components/proposal-sections-table/columns.tsx",
-        "src/app/(main)/dashboard/(legacy)/default-v1/_components/proposal-sections-table/schema.ts",
-        "src/app/(main)/dashboard/(legacy)/default-v1/_components/proposal-sections-table/table.tsx",
-        "src/app/(main)/dashboard/(legacy)/default-v1/_components/section-cards.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/card-overview.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/cash-flow-overview.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/income-reliability.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/kpis/monthly-cash-flow.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/kpis/net-worth.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/kpis/primary-account.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/kpis/savings-rate.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/spending-breakdown.tsx",
-        "src/app/(main)/dashboard/_components/header/account-switcher.tsx",
-        "src/app/(main)/dashboard/_components/header/github-repositories-menu.tsx",
-        "src/app/(main)/dashboard/_components/header/layout-controls.tsx",
-        "src/app/(main)/dashboard/_components/header/search-dialog.tsx",
-        "src/app/(main)/dashboard/_components/header/theme-switcher.tsx",
-        "src/app/(main)/dashboard/_components/header/top-nav.tsx",
-        "src/app/(main)/dashboard/_components/sidebar/app-sidebar.tsx",
-        "src/app/(main)/dashboard/_components/sidebar/nav-main.tsx",
-        "src/app/(main)/dashboard/_components/sidebar/nav-user.tsx",
-        "src/app/(main)/dashboard/_components/sidebar/support-card.tsx",
-        "src/app/(main)/dashboard/academy/_components/assignment-status.tsx",
-        "src/app/(main)/dashboard/academy/_components/class-schedule.tsx",
-        "src/app/(main)/dashboard/academy/_components/kpi-cards.tsx",
-        "src/app/(main)/dashboard/academy/_components/performance-highlights.tsx",
-        "src/app/(main)/dashboard/academy/_components/upcoming-events.tsx",
-        "src/app/(main)/dashboard/analytics/_components/analytics-kpi-strip.tsx",
-        "src/app/(main)/dashboard/analytics/_components/analytics-toolbar.tsx",
-        "src/app/(main)/dashboard/analytics/_components/realtime-visitors.tsx",
-        "src/app/(main)/dashboard/analytics/_components/top-pages.tsx",
-        "src/app/(main)/dashboard/analytics/_components/top-traffic-sources.tsx",
-        "src/app/(main)/dashboard/analytics/_components/traffic-quality.tsx",
-        "src/app/(main)/dashboard/calendar/_components/calendar.tsx",
-        "src/app/(main)/dashboard/calendar/_components/events-data.ts",
-        "src/app/(main)/dashboard/crm/_components/kpi-cards.tsx",
-        "src/app/(main)/dashboard/crm/_components/opportunities-section.tsx",
-        "src/app/(main)/dashboard/crm/_components/opportunities-table/columns.tsx",
-        "src/app/(main)/dashboard/crm/_components/opportunities-table/schema.ts",
-        "src/app/(main)/dashboard/crm/_components/pipeline-activity.tsx",
-        "src/app/(main)/dashboard/crm/_components/task-reminders.tsx",
-        "src/app/(main)/dashboard/crypto/_components/account-activity.tsx",
-        "src/app/(main)/dashboard/crypto/_components/activity-columns.tsx",
-        "src/app/(main)/dashboard/crypto/_components/exchange-allocation.tsx",
-        "src/app/(main)/dashboard/crypto/_components/exchange-card.tsx",
-        "src/app/(main)/dashboard/crypto/_components/monthly-pnl.tsx",
-        "src/app/(main)/dashboard/crypto/_components/portfolio-holdings.tsx",
-        "src/app/(main)/dashboard/crypto/_components/price-chart.tsx",
-        "src/app/(main)/dashboard/customers/_components/customer-form.tsx",
-        "src/app/(main)/dashboard/customers/_components/customers-columns.tsx",
-        "src/app/(main)/dashboard/customers/_components/customers-data.ts",
-        "src/app/(main)/dashboard/customers/_components/customers-page.tsx",
-        "src/app/(main)/dashboard/default/_components/metric-cards.tsx",
-        "src/app/(main)/dashboard/default/_components/performance-overview.tsx",
-        "src/app/(main)/dashboard/default/_components/recent-customers-table/columns.tsx",
-        "src/app/(main)/dashboard/default/_components/recent-customers-table/schema.ts",
-        "src/app/(main)/dashboard/default/_components/recent-customers-table/table.tsx",
-        "src/app/(main)/dashboard/default/_components/subscriber-overview.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/customer-reviews.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/inventory.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/kpi-strip.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/recent-orders-table/columns.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/recent-orders-table/formatters.ts",
-        "src/app/(main)/dashboard/ecommerce/_components/recent-orders-table/schema.ts",
-        "src/app/(main)/dashboard/ecommerce/_components/recent-orders.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/store-traffic.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/top-products.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/traffic-sources.tsx",
-        "src/app/(main)/dashboard/file-manager/_components/data.ts",
-        "src/app/(main)/dashboard/file-manager/_components/file-actions.tsx",
-        "src/app/(main)/dashboard/file-manager/_components/file-grid-view.tsx",
-        "src/app/(main)/dashboard/file-manager/_components/file-list-view.tsx",
-        "src/app/(main)/dashboard/file-manager/_components/file-manager-toolbar.tsx",
-        "src/app/(main)/dashboard/file-manager/_components/folders-section.tsx",
-        "src/app/(main)/dashboard/finance/_components/balance-distribution-card.tsx",
-        "src/app/(main)/dashboard/finance/_components/finance-notification.tsx",
-        "src/app/(main)/dashboard/finance/_components/income-breakdown.tsx",
-        "src/app/(main)/dashboard/finance/_components/overview-kpis.tsx",
-        "src/app/(main)/dashboard/finance/_components/quick-actions.tsx",
-        "src/app/(main)/dashboard/finance/_components/transactions-overview-card.tsx",
-        "src/app/(main)/dashboard/finance/_components/upcoming-transactions.tsx",
-        "src/app/(main)/dashboard/finance/_components/wallet.tsx",
-        "src/app/(main)/dashboard/gallery/_components/gallery.tsx",
-        "src/app/(main)/dashboard/hr/_components/attendance-overview.tsx",
-        "src/app/(main)/dashboard/hr/_components/employee-tenure.tsx",
-        "src/app/(main)/dashboard/hr/_components/gender-distribution.tsx",
-        "src/app/(main)/dashboard/hr/_components/hiring-pipeline.tsx",
-        "src/app/(main)/dashboard/hr/_components/kpi-cards.tsx",
-        "src/app/(main)/dashboard/hr/_components/overtime-overview.tsx",
-        "src/app/(main)/dashboard/infrastructure/_components/infrastructure-data.ts",
-        "src/app/(main)/dashboard/infrastructure/_components/infrastructure-header.tsx",
-        "src/app/(main)/dashboard/infrastructure/_components/project-environments.tsx",
-        "src/app/(main)/dashboard/invoice/_components/client-selector.tsx",
-        "src/app/(main)/dashboard/invoice/_components/data.ts",
-        "src/app/(main)/dashboard/invoice/_components/invoice-adjustments.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice-details.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice-form.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice-items.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice-paper.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice-preview.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice.tsx",
-        "src/app/(main)/dashboard/invoice/_components/print-invoice.tsx",
-        "src/app/(main)/dashboard/invoice/_components/use-visible-center-position.ts",
-        "src/app/(main)/dashboard/kanban/_components/data.ts",
-        "src/app/(main)/dashboard/kanban/_components/kanban-column.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban-list-dnd.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban-list.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban-table-columns.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban-table-dnd.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban-table.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban.tsx",
-        "src/app/(main)/dashboard/kanban/_components/sortable-task-card.tsx",
-        "src/app/(main)/dashboard/kanban/_components/task-card.tsx",
-        "src/app/(main)/dashboard/kanban/_components/task-priority.ts",
-        "src/app/(main)/dashboard/kanban/_components/task-status.ts",
-        "src/app/(main)/dashboard/kanban/_components/types.ts",
-        "src/app/(main)/dashboard/kanban/_components/utils.ts",
-        "src/app/(main)/dashboard/logistics/_components/logistics.tsx",
-        "src/app/(main)/dashboard/logistics/_components/shipment-data.ts",
-        "src/app/(main)/dashboard/logistics/_components/shipment-details.tsx",
-        "src/app/(main)/dashboard/logistics/_components/shipment-list.tsx",
-        "src/app/(main)/dashboard/logistics/_components/shipment-route-map.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/chart-grid.ts",
-        "src/app/(main)/dashboard/patient-monitoring/_components/data.ts",
-        "src/app/(main)/dashboard/patient-monitoring/_components/patient-card.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/patient-detail.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/patient-monitoring.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/patient-trends.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/realtime-utils.ts",
-        "src/app/(main)/dashboard/patient-monitoring/_components/use-patient-vital-series.ts",
-        "src/app/(main)/dashboard/patient-monitoring/_components/use-realtime-tick.ts",
-        "src/app/(main)/dashboard/patient-monitoring/_components/vital-waveform.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/waveform-data.ts",
-        "src/app/(main)/dashboard/productivity/_components/calendar-panel.tsx",
-        "src/app/(main)/dashboard/productivity/_components/focus-card.tsx",
-        "src/app/(main)/dashboard/productivity/_components/projects-section.tsx",
-        "src/app/(main)/dashboard/productivity/_components/quick-actions.tsx",
-        "src/app/(main)/dashboard/productivity/_components/quote-card.tsx",
-        "src/app/(main)/dashboard/productivity/_components/recent-notes-card.tsx",
-        "src/app/(main)/dashboard/productivity/_components/summary-cards.tsx",
-        "src/app/(main)/dashboard/productivity/_components/tasks-section.tsx",
-        "src/app/(main)/dashboard/productivity/_components/weekly-summary-card.tsx",
-        "src/app/(main)/dashboard/products/_components/add-product-drawer.tsx",
-        "src/app/(main)/dashboard/products/_components/product-form.tsx",
-        "src/app/(main)/dashboard/products/_components/product-images-field.tsx",
-        "src/app/(main)/dashboard/products/_components/products-columns.tsx",
-        "src/app/(main)/dashboard/products/_components/products-table.tsx",
-        "src/app/(main)/dashboard/products/_components/products.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-data.ts",
-        "src/app/(main)/dashboard/profile/_components/profile-documents.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-employment-details.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-header.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-overview.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-personal-details.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-status-sidebar.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-time-off-details.tsx",
-        "src/app/(main)/dashboard/roles/_components/roles-table/columns.tsx",
-        "src/app/(main)/dashboard/roles/_components/roles-table/data.ts",
-        "src/app/(main)/dashboard/roles/_components/roles-table/table.tsx",
-        "src/app/(main)/dashboard/roles/_components/roles.tsx",
-        "src/app/(main)/dashboard/tasks/_components/columns.tsx",
-        "src/app/(main)/dashboard/tasks/_components/data.ts",
-        "src/app/(main)/dashboard/tasks/_components/task-priority-filter.tsx",
-        "src/app/(main)/dashboard/tasks/_components/task-status-filter.tsx",
-        "src/app/(main)/dashboard/tasks/_components/tasks-toolbar.tsx",
-        "src/app/(main)/dashboard/tasks/_components/tasks.tsx",
-        "src/app/(main)/dashboard/users/_components/data.tsx",
-        "src/app/(main)/dashboard/users/_components/users-columns.tsx",
-        "src/app/(main)/dashboard/users/_components/users-table.tsx",
-        "src/app/(main)/dashboard/users/_components/users.tsx"
-      ],
-      "patterns": [
-        "packages/patterns/src/dashboards/activity-feed.tsx",
-        "packages/patterns/src/dashboards/chart-container.tsx",
-        "packages/patterns/src/dashboards/dashboard-grid.tsx",
-        "packages/patterns/src/dashboards/date-period-selector.tsx",
-        "packages/patterns/src/dashboards/metric-card.tsx",
-        "packages/patterns/src/dashboards/stat-card.tsx",
-        "packages/patterns/src/structure/section.tsx"
-      ],
-      "skills": [
-        "studio-dashboard",
-        "studio-components"
-      ],
-      "registryItems": [
-        "@studio/patterns"
-      ]
-    },
-    {
-      "id": "next-main-dashboard-academy",
-      "stack": "next",
-      "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/academy/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/academy/page.tsx",
-      "components": [
-        "src/app/(main)/dashboard/academy/_components/assignment-status.tsx",
-        "src/app/(main)/dashboard/academy/_components/class-schedule.tsx",
-        "src/app/(main)/dashboard/academy/_components/kpi-cards.tsx",
-        "src/app/(main)/dashboard/academy/_components/performance-highlights.tsx",
-        "src/app/(main)/dashboard/academy/_components/upcoming-events.tsx"
-      ],
-      "patterns": [
-        "packages/patterns/src/dashboards/activity-feed.tsx",
-        "packages/patterns/src/dashboards/chart-container.tsx",
-        "packages/patterns/src/dashboards/dashboard-grid.tsx",
-        "packages/patterns/src/dashboards/date-period-selector.tsx",
-        "packages/patterns/src/dashboards/metric-card.tsx",
-        "packages/patterns/src/dashboards/stat-card.tsx"
-      ],
-      "skills": [
-        "studio-dashboard",
-        "studio-components"
-      ],
-      "registryItems": [
-        "@studio/patterns"
-      ]
-    },
-    {
-      "id": "next-main-dashboard-analytics",
-      "stack": "next",
-      "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/analytics/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/analytics/page.tsx",
-      "components": [
-        "src/app/(main)/dashboard/analytics/_components/analytics-kpi-strip.tsx",
-        "src/app/(main)/dashboard/analytics/_components/analytics-toolbar.tsx",
-        "src/app/(main)/dashboard/analytics/_components/realtime-visitors.tsx",
-        "src/app/(main)/dashboard/analytics/_components/top-pages.tsx",
-        "src/app/(main)/dashboard/analytics/_components/top-traffic-sources.tsx",
-        "src/app/(main)/dashboard/analytics/_components/traffic-quality.tsx"
-      ],
-      "patterns": [
-        "packages/patterns/src/dashboards/activity-feed.tsx",
-        "packages/patterns/src/dashboards/chart-container.tsx",
-        "packages/patterns/src/dashboards/dashboard-grid.tsx",
-        "packages/patterns/src/dashboards/date-period-selector.tsx",
-        "packages/patterns/src/dashboards/metric-card.tsx",
-        "packages/patterns/src/dashboards/stat-card.tsx"
-      ],
-      "skills": [
-        "studio-dashboard",
-        "studio-components"
-      ],
-      "registryItems": [
-        "@studio/patterns"
-      ]
-    },
-    {
-      "id": "next-main-dashboard-calendar",
-      "stack": "next",
-      "category": "calendar",
-      "canonicalFile": "src/app/(main)/dashboard/calendar/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/calendar/page.tsx",
-      "components": [
-        "src/app/(main)/dashboard/calendar/_components/calendar.tsx",
-        "src/app/(main)/dashboard/calendar/_components/events-data.ts"
-      ],
-      "patterns": [],
-      "skills": [
-        "studio-framework",
-        "studio-dashboard"
-      ],
-      "registryItems": []
-    },
-    {
-      "id": "next-main-dashboard-chat",
-      "stack": "next",
-      "category": "messaging",
-      "canonicalFile": "src/app/(main)/dashboard/chat/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/chat/page.tsx",
-      "components": [],
-      "patterns": [],
-      "skills": [
-        "studio-framework",
-        "studio-layout"
-      ],
-      "registryItems": []
-    },
-    {
-      "id": "next-main-dashboard-coming-soon",
-      "stack": "next",
-      "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/coming-soon/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/coming-soon/page.tsx",
-      "components": [],
-      "patterns": [
-        "packages/patterns/src/dashboards/activity-feed.tsx",
-        "packages/patterns/src/dashboards/chart-container.tsx",
-        "packages/patterns/src/dashboards/dashboard-grid.tsx",
-        "packages/patterns/src/dashboards/date-period-selector.tsx",
-        "packages/patterns/src/dashboards/metric-card.tsx",
-        "packages/patterns/src/dashboards/stat-card.tsx"
-      ],
-      "skills": [
-        "studio-dashboard",
-        "studio-components"
-      ],
-      "registryItems": [
-        "@studio/patterns"
-      ]
-    },
-    {
-      "id": "next-main-dashboard-crm",
-      "stack": "next",
-      "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/crm/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/crm/page.tsx",
-      "components": [
-        "src/app/(main)/dashboard/crm/_components/kpi-cards.tsx",
-        "src/app/(main)/dashboard/crm/_components/opportunities-section.tsx",
-        "src/app/(main)/dashboard/crm/_components/opportunities-table/columns.tsx",
-        "src/app/(main)/dashboard/crm/_components/opportunities-table/schema.ts",
-        "src/app/(main)/dashboard/crm/_components/pipeline-activity.tsx",
-        "src/app/(main)/dashboard/crm/_components/task-reminders.tsx"
-      ],
-      "patterns": [
-        "packages/patterns/src/dashboards/activity-feed.tsx",
-        "packages/patterns/src/dashboards/chart-container.tsx",
-        "packages/patterns/src/dashboards/dashboard-grid.tsx",
-        "packages/patterns/src/dashboards/date-period-selector.tsx",
-        "packages/patterns/src/dashboards/metric-card.tsx",
-        "packages/patterns/src/dashboards/stat-card.tsx",
-        "packages/patterns/src/structure/section.tsx"
-      ],
-      "skills": [
-        "studio-dashboard",
-        "studio-components"
-      ],
-      "registryItems": [
-        "@studio/patterns"
-      ]
-    },
-    {
-      "id": "next-main-dashboard-crypto",
-      "stack": "next",
-      "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/crypto/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/crypto/page.tsx",
-      "components": [
-        "src/app/(main)/dashboard/crypto/_components/account-activity.tsx",
-        "src/app/(main)/dashboard/crypto/_components/activity-columns.tsx",
-        "src/app/(main)/dashboard/crypto/_components/exchange-allocation.tsx",
-        "src/app/(main)/dashboard/crypto/_components/exchange-card.tsx",
-        "src/app/(main)/dashboard/crypto/_components/monthly-pnl.tsx",
-        "src/app/(main)/dashboard/crypto/_components/portfolio-holdings.tsx",
-        "src/app/(main)/dashboard/crypto/_components/price-chart.tsx"
-      ],
-      "patterns": [
-        "packages/patterns/src/dashboards/activity-feed.tsx",
-        "packages/patterns/src/dashboards/chart-container.tsx",
-        "packages/patterns/src/dashboards/dashboard-grid.tsx",
-        "packages/patterns/src/dashboards/date-period-selector.tsx",
-        "packages/patterns/src/dashboards/metric-card.tsx",
-        "packages/patterns/src/dashboards/stat-card.tsx"
-      ],
-      "skills": [
-        "studio-dashboard",
-        "studio-components"
       ],
       "registryItems": [
         "@studio/patterns"
@@ -781,8 +259,8 @@
       "stack": "next",
       "category": "crud-resource",
       "canonicalFile": "src/app/(main)/dashboard/customers/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/customers/page.tsx",
+      "commit": "6d850424769588818da6213fc821b1c5e8b6a34e",
+      "url": "https://github.com/JhonMA82/studio-admin-next/blob/6d850424769588818da6213fc821b1c5e8b6a34e/src/app/(main)/dashboard/customers/page.tsx",
       "components": [
         "src/app/(main)/dashboard/customers/_components/customer-form.tsx",
         "src/app/(main)/dashboard/customers/_components/customers-columns.tsx",
@@ -790,6 +268,9 @@
         "src/app/(main)/dashboard/customers/_components/customers-page.tsx"
       ],
       "patterns": [
+        "packages/patterns/src/communication/inline-alert.tsx",
+        "packages/patterns/src/communication/notification-center.tsx",
+        "packages/patterns/src/communication/toast.ts",
         "packages/patterns/src/data/bulk-actions.tsx",
         "packages/patterns/src/data/column-visibility.tsx",
         "packages/patterns/src/data/data-export-action.tsx",
@@ -797,7 +278,16 @@
         "packages/patterns/src/data/filter-bar.tsx",
         "packages/patterns/src/data/pagination.tsx",
         "packages/patterns/src/data/search-input.tsx",
-        "packages/patterns/src/data/table-features.ts"
+        "packages/patterns/src/data/table-features.ts",
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx",
+        "packages/patterns/src/states/confirm-dialog.tsx"
       ],
       "skills": [
         "studio-resource",
@@ -813,16 +303,9 @@
       "stack": "next",
       "category": "dashboard",
       "canonicalFile": "src/app/(main)/dashboard/default/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/default/page.tsx",
-      "components": [
-        "src/app/(main)/dashboard/default/_components/metric-cards.tsx",
-        "src/app/(main)/dashboard/default/_components/performance-overview.tsx",
-        "src/app/(main)/dashboard/default/_components/recent-customers-table/columns.tsx",
-        "src/app/(main)/dashboard/default/_components/recent-customers-table/schema.ts",
-        "src/app/(main)/dashboard/default/_components/recent-customers-table/table.tsx",
-        "src/app/(main)/dashboard/default/_components/subscriber-overview.tsx"
-      ],
+      "commit": "6d850424769588818da6213fc821b1c5e8b6a34e",
+      "url": "https://github.com/JhonMA82/studio-admin-next/blob/6d850424769588818da6213fc821b1c5e8b6a34e/src/app/(main)/dashboard/default/page.tsx",
+      "components": [],
       "patterns": [
         "packages/patterns/src/dashboards/activity-feed.tsx",
         "packages/patterns/src/dashboards/chart-container.tsx",
@@ -840,23 +323,539 @@
       ]
     },
     {
-      "id": "next-main-dashboard-ecommerce",
+      "id": "next-main-dashboard-theme-studio",
       "stack": "next",
+      "category": "theme",
+      "canonicalFile": "src/app/(main)/dashboard/theme-studio/page.tsx",
+      "commit": "6d850424769588818da6213fc821b1c5e8b6a34e",
+      "url": "https://github.com/JhonMA82/studio-admin-next/blob/6d850424769588818da6213fc821b1c5e8b6a34e/src/app/(main)/dashboard/theme-studio/page.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/states/empty-state.tsx",
+        "packages/patterns/src/structure/responsive-navigation.tsx"
+      ],
+      "skills": [
+        "studio-theme",
+        "studio-design-system",
+        "studio-accessibility"
+      ],
+      "registryItems": [
+        "@studio/theme-studio",
+        "@studio/theme-engine",
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "next-main-unauthorized",
+      "stack": "next",
+      "category": "authentication",
+      "canonicalFile": "src/app/(main)/unauthorized/page.tsx",
+      "commit": "6d850424769588818da6213fc821b1c5e8b6a34e",
+      "url": "https://github.com/JhonMA82/studio-admin-next/blob/6d850424769588818da6213fc821b1c5e8b6a34e/src/app/(main)/unauthorized/page.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx"
+      ],
+      "skills": [
+        "studio-framework",
+        "studio-accessibility"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "rust-reference-auth-v1-login",
+      "stack": "rust",
+      "category": "authentication",
+      "canonicalFile": "resources/js/pages/Reference/auth/v1/login.tsx",
+      "commit": "fea6a44e91066e7e1f11cd5b7fe2457af9e7ca94",
+      "url": "https://github.com/JhonMA82/studio-admin-rust/blob/fea6a44e91066e7e1f11cd5b7fe2457af9e7ca94/resources/js/pages/Reference/auth/v1/login.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx"
+      ],
+      "skills": [
+        "studio-framework",
+        "studio-forms",
+        "studio-accessibility"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "rust-reference-dashboard-customers",
+      "stack": "rust",
+      "category": "crud-resource",
+      "canonicalFile": "resources/js/pages/Reference/dashboard/customers.tsx",
+      "commit": "fea6a44e91066e7e1f11cd5b7fe2457af9e7ca94",
+      "url": "https://github.com/JhonMA82/studio-admin-rust/blob/fea6a44e91066e7e1f11cd5b7fe2457af9e7ca94/resources/js/pages/Reference/dashboard/customers.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/communication/inline-alert.tsx",
+        "packages/patterns/src/communication/notification-center.tsx",
+        "packages/patterns/src/communication/toast.ts",
+        "packages/patterns/src/data/bulk-actions.tsx",
+        "packages/patterns/src/data/column-visibility.tsx",
+        "packages/patterns/src/data/data-export-action.tsx",
+        "packages/patterns/src/data/data-table.tsx",
+        "packages/patterns/src/data/filter-bar.tsx",
+        "packages/patterns/src/data/pagination.tsx",
+        "packages/patterns/src/data/search-input.tsx",
+        "packages/patterns/src/data/table-features.ts",
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx",
+        "packages/patterns/src/states/confirm-dialog.tsx"
+      ],
+      "skills": [
+        "studio-resource",
+        "studio-data-table",
+        "studio-forms"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "rust-reference-dashboard-default",
+      "stack": "rust",
       "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/ecommerce/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/ecommerce/page.tsx",
+      "canonicalFile": "resources/js/pages/Reference/dashboard/default.tsx",
+      "commit": "fea6a44e91066e7e1f11cd5b7fe2457af9e7ca94",
+      "url": "https://github.com/JhonMA82/studio-admin-rust/blob/fea6a44e91066e7e1f11cd5b7fe2457af9e7ca94/resources/js/pages/Reference/dashboard/default.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/dashboards/activity-feed.tsx",
+        "packages/patterns/src/dashboards/chart-container.tsx",
+        "packages/patterns/src/dashboards/dashboard-grid.tsx",
+        "packages/patterns/src/dashboards/date-period-selector.tsx",
+        "packages/patterns/src/dashboards/metric-card.tsx",
+        "packages/patterns/src/dashboards/stat-card.tsx"
+      ],
+      "skills": [
+        "studio-dashboard",
+        "studio-components"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "rust-reference-dashboard-theme-studio",
+      "stack": "rust",
+      "category": "theme",
+      "canonicalFile": "resources/js/pages/Reference/dashboard/theme-studio.tsx",
+      "commit": "fea6a44e91066e7e1f11cd5b7fe2457af9e7ca94",
+      "url": "https://github.com/JhonMA82/studio-admin-rust/blob/fea6a44e91066e7e1f11cd5b7fe2457af9e7ca94/resources/js/pages/Reference/dashboard/theme-studio.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/states/empty-state.tsx",
+        "packages/patterns/src/structure/responsive-navigation.tsx"
+      ],
+      "skills": [
+        "studio-theme",
+        "studio-design-system",
+        "studio-accessibility"
+      ],
+      "registryItems": [
+        "@studio/theme-studio",
+        "@studio/theme-engine",
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "showcase-routes-external",
+      "stack": "showcase",
+      "category": "landing",
+      "canonicalFile": "apps/showcase/src/routes/(external)/index.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(external)/index.tsx",
+      "components": [],
+      "patterns": [],
+      "skills": [
+        "studio-layout",
+        "studio-components"
+      ],
+      "registryItems": []
+    },
+    {
+      "id": "showcase-routes-main-auth-v1-login",
+      "stack": "showcase",
+      "category": "authentication",
+      "canonicalFile": "apps/showcase/src/routes/(main)/auth/v1/login/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/auth/v1/login/route.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx"
+      ],
+      "skills": [
+        "studio-framework",
+        "studio-forms",
+        "studio-accessibility"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "showcase-routes-main-auth-v1-register",
+      "stack": "showcase",
+      "category": "authentication",
+      "canonicalFile": "apps/showcase/src/routes/(main)/auth/v1/register/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/auth/v1/register/route.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx"
+      ],
+      "skills": [
+        "studio-framework",
+        "studio-forms",
+        "studio-accessibility"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "showcase-routes-main-auth-v2-login",
+      "stack": "showcase",
+      "category": "authentication",
+      "canonicalFile": "apps/showcase/src/routes/(main)/auth/v2/login/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/auth/v2/login/route.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx"
+      ],
+      "skills": [
+        "studio-framework",
+        "studio-forms",
+        "studio-accessibility"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "showcase-routes-main-auth-v2-register",
+      "stack": "showcase",
+      "category": "authentication",
+      "canonicalFile": "apps/showcase/src/routes/(main)/auth/v2/register/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/auth/v2/register/route.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx"
+      ],
+      "skills": [
+        "studio-framework",
+        "studio-forms",
+        "studio-accessibility"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "showcase-routes-main-chat",
+      "stack": "showcase",
+      "category": "messaging",
+      "canonicalFile": "apps/showcase/src/routes/(main)/chat/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/chat/route.tsx",
       "components": [
-        "src/app/(main)/dashboard/ecommerce/_components/customer-reviews.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/inventory.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/kpi-strip.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/recent-orders-table/columns.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/recent-orders-table/formatters.ts",
-        "src/app/(main)/dashboard/ecommerce/_components/recent-orders-table/schema.ts",
-        "src/app/(main)/dashboard/ecommerce/_components/recent-orders.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/store-traffic.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/top-products.tsx",
-        "src/app/(main)/dashboard/ecommerce/_components/traffic-sources.tsx"
+        "apps/showcase/src/routes/(main)/chat/-components/chat-conversation-list.tsx",
+        "apps/showcase/src/routes/(main)/chat/-components/chat-header.tsx",
+        "apps/showcase/src/routes/(main)/chat/-components/chat-profile-details.tsx",
+        "apps/showcase/src/routes/(main)/chat/-components/chat-sidebar.tsx",
+        "apps/showcase/src/routes/(main)/chat/-components/chat-thread.tsx",
+        "apps/showcase/src/routes/(main)/chat/-components/chat.tsx",
+        "apps/showcase/src/routes/(main)/chat/-components/data.ts",
+        "apps/showcase/src/routes/(main)/chat/-components/use-chat.ts"
+      ],
+      "patterns": [],
+      "skills": [
+        "studio-framework",
+        "studio-layout"
+      ],
+      "registryItems": []
+    },
+    {
+      "id": "showcase-routes-main-dashboard",
+      "stack": "showcase",
+      "category": "dashboard",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/index.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/index.tsx",
+      "components": [
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/analytics-v1/-components/analytics-actions-manager-queue.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/analytics-v1/-components/analytics-actions-risk-ledger.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/analytics-v1/-components/analytics-drivers-coverage-triage.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/analytics-v1/-components/analytics-drivers-forecast-target.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/analytics-v1/-components/analytics-overview.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/crm-v1/-components/crm.config.ts",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/crm-v1/-components/insight-cards.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/crm-v1/-components/operational-cards.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/crm-v1/-components/overview-cards.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/crm-v1/-components/recent-leads-table/columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/crm-v1/-components/recent-leads-table/schema.ts",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/crm-v1/-components/recent-leads-table/table.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/default-v1/-components/chart-area-interactive.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/default-v1/-components/proposal-sections-table/columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/default-v1/-components/proposal-sections-table/schema.ts",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/default-v1/-components/proposal-sections-table/table.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/default-v1/-components/section-cards.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/finance-v1/-components/card-overview.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/finance-v1/-components/cash-flow-overview.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/finance-v1/-components/income-reliability.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/finance-v1/-components/kpis/monthly-cash-flow.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/finance-v1/-components/kpis/net-worth.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/finance-v1/-components/kpis/primary-account.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/finance-v1/-components/kpis/savings-rate.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/(legacy)/finance-v1/-components/spending-breakdown.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/-components/header/account-switcher.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/-components/header/github-repositories-menu.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/-components/header/layout-controls.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/-components/header/search-dialog.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/-components/header/theme-switcher.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/-components/header/top-nav.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/-components/sidebar/app-sidebar.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/-components/sidebar/nav-main.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/-components/sidebar/nav-user.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/-components/sidebar/support-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/academy/-components/assignment-status.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/academy/-components/class-schedule.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/academy/-components/kpi-cards.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/academy/-components/performance-highlights.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/academy/-components/upcoming-events.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/analytics/-components/analytics-kpi-strip.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/analytics/-components/analytics-toolbar.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/analytics/-components/realtime-visitors.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/analytics/-components/top-pages.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/analytics/-components/top-traffic-sources.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/analytics/-components/traffic-quality.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/calendar/-components/calendar.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/calendar/-components/events-data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/crm/-components/kpi-cards.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crm/-components/opportunities-section.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crm/-components/opportunities-table/columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crm/-components/opportunities-table/schema.ts",
+        "apps/showcase/src/routes/(main)/dashboard/crm/-components/pipeline-activity.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crm/-components/task-reminders.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crypto/-components/account-activity.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crypto/-components/activity-columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crypto/-components/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/crypto/-components/exchange-allocation.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crypto/-components/exchange-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crypto/-components/monthly-pnl.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crypto/-components/portfolio-holdings.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crypto/-components/price-chart.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/customers/-components/customer-form.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/customers/-components/customers-columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/customers/-components/customers-data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/customers/-components/customers-page.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/default/-components/metric-cards.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/default/-components/performance-overview.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/default/-components/recent-customers-table/columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/default/-components/recent-customers-table/schema.ts",
+        "apps/showcase/src/routes/(main)/dashboard/default/-components/recent-customers-table/table.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/default/-components/subscriber-overview.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/customer-reviews.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/inventory.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/kpi-strip.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/recent-orders-table/columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/recent-orders-table/formatters.ts",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/recent-orders-table/schema.ts",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/recent-orders.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/store-traffic.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/top-products.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/traffic-sources.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/file-manager/-components/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/file-manager/-components/file-actions.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/file-manager/-components/file-grid-view.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/file-manager/-components/file-list-view.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/file-manager/-components/file-manager-toolbar.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/file-manager/-components/folders-section.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/finance/-components/balance-distribution-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/finance/-components/finance-notification.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/finance/-components/income-breakdown.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/finance/-components/overview-kpis.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/finance/-components/quick-actions.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/finance/-components/transactions-overview-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/finance/-components/upcoming-transactions.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/finance/-components/wallet.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/gallery/-components/gallery.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/hr/-components/attendance-overview.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/hr/-components/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/hr/-components/employee-tenure.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/hr/-components/gender-distribution.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/hr/-components/hiring-pipeline.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/hr/-components/kpi-cards.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/hr/-components/overtime-overview.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/infrastructure/-components/infrastructure-data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/infrastructure/-components/infrastructure-header.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/infrastructure/-components/project-environments.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/client-selector.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/invoice-adjustments.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/invoice-details.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/invoice-form.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/invoice-items.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/invoice-paper.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/invoice-preview.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/invoice.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/print-invoice.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/use-visible-center-position.ts",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/kanban-column.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/kanban-list-dnd.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/kanban-list.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/kanban-table-columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/kanban-table-dnd.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/kanban-table.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/kanban.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/sortable-task-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/task-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/task-priority.ts",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/task-status.ts",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/types.ts",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/utils.ts",
+        "apps/showcase/src/routes/(main)/dashboard/logistics/-components/logistics.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/logistics/-components/shipment-data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/logistics/-components/shipment-details.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/logistics/-components/shipment-list.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/logistics/-components/shipment-route-map.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/chart-grid.ts",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/patient-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/patient-detail.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/patient-monitoring.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/patient-trends.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/realtime-utils.ts",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/use-patient-vital-series.ts",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/use-realtime-tick.ts",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/vital-waveform.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/waveform-data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/calendar-panel.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/focus-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/projects-section.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/quick-actions.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/quote-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/recent-notes-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/summary-cards.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/tasks-section.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/weekly-summary-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/products/-components/add-product-drawer.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/products/-components/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/products/-components/product-form.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/products/-components/product-images-field.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/products/-components/products-columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/products/-components/products-table.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/products/-components/products.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/profile/-components/profile-data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/profile/-components/profile-documents.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/profile/-components/profile-employment-details.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/profile/-components/profile-header.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/profile/-components/profile-overview.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/profile/-components/profile-personal-details.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/profile/-components/profile-status-sidebar.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/profile/-components/profile-time-off-details.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/roles/-components/roles-table/columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/roles/-components/roles-table/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/roles/-components/roles-table/table.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/roles/-components/roles.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/tasks/-components/columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/tasks/-components/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/tasks/-components/task-priority-filter.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/tasks/-components/task-status-filter.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/tasks/-components/tasks-toolbar.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/tasks/-components/tasks.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/users/-components/data.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/users/-components/users-columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/users/-components/users-table.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/users/-components/users.tsx"
+      ],
+      "patterns": [
+        "packages/patterns/src/dashboards/activity-feed.tsx",
+        "packages/patterns/src/dashboards/chart-container.tsx",
+        "packages/patterns/src/dashboards/dashboard-grid.tsx",
+        "packages/patterns/src/dashboards/date-period-selector.tsx",
+        "packages/patterns/src/dashboards/metric-card.tsx",
+        "packages/patterns/src/dashboards/stat-card.tsx",
+        "packages/patterns/src/structure/section.tsx"
+      ],
+      "skills": [
+        "studio-dashboard",
+        "studio-components"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "showcase-routes-main-dashboard-academy",
+      "stack": "showcase",
+      "category": "dashboard",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/academy/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/academy/route.tsx",
+      "components": [
+        "apps/showcase/src/routes/(main)/dashboard/academy/-components/assignment-status.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/academy/-components/class-schedule.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/academy/-components/kpi-cards.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/academy/-components/performance-highlights.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/academy/-components/upcoming-events.tsx"
       ],
       "patterns": [
         "packages/patterns/src/dashboards/activity-feed.tsx",
@@ -875,19 +874,282 @@
       ]
     },
     {
-      "id": "next-main-dashboard-file-manager",
-      "stack": "next",
-      "category": "file-manager",
-      "canonicalFile": "src/app/(main)/dashboard/file-manager/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/file-manager/page.tsx",
+      "id": "showcase-routes-main-dashboard-analytics",
+      "stack": "showcase",
+      "category": "dashboard",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/analytics/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/analytics/route.tsx",
       "components": [
-        "src/app/(main)/dashboard/file-manager/_components/data.ts",
-        "src/app/(main)/dashboard/file-manager/_components/file-actions.tsx",
-        "src/app/(main)/dashboard/file-manager/_components/file-grid-view.tsx",
-        "src/app/(main)/dashboard/file-manager/_components/file-list-view.tsx",
-        "src/app/(main)/dashboard/file-manager/_components/file-manager-toolbar.tsx",
-        "src/app/(main)/dashboard/file-manager/_components/folders-section.tsx"
+        "apps/showcase/src/routes/(main)/dashboard/analytics/-components/analytics-kpi-strip.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/analytics/-components/analytics-toolbar.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/analytics/-components/realtime-visitors.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/analytics/-components/top-pages.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/analytics/-components/top-traffic-sources.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/analytics/-components/traffic-quality.tsx"
+      ],
+      "patterns": [
+        "packages/patterns/src/dashboards/activity-feed.tsx",
+        "packages/patterns/src/dashboards/chart-container.tsx",
+        "packages/patterns/src/dashboards/dashboard-grid.tsx",
+        "packages/patterns/src/dashboards/date-period-selector.tsx",
+        "packages/patterns/src/dashboards/metric-card.tsx",
+        "packages/patterns/src/dashboards/stat-card.tsx"
+      ],
+      "skills": [
+        "studio-dashboard",
+        "studio-components"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "showcase-routes-main-dashboard-calendar",
+      "stack": "showcase",
+      "category": "calendar",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/calendar/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/calendar/route.tsx",
+      "components": [
+        "apps/showcase/src/routes/(main)/dashboard/calendar/-components/calendar.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/calendar/-components/events-data.ts"
+      ],
+      "patterns": [],
+      "skills": [
+        "studio-framework",
+        "studio-dashboard"
+      ],
+      "registryItems": []
+    },
+    {
+      "id": "showcase-routes-main-dashboard-chat",
+      "stack": "showcase",
+      "category": "messaging",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/chat/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/chat/route.tsx",
+      "components": [],
+      "patterns": [],
+      "skills": [
+        "studio-framework",
+        "studio-layout"
+      ],
+      "registryItems": []
+    },
+    {
+      "id": "showcase-routes-main-dashboard-coming-soon",
+      "stack": "showcase",
+      "category": "dashboard",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/coming-soon/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/coming-soon/route.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/dashboards/activity-feed.tsx",
+        "packages/patterns/src/dashboards/chart-container.tsx",
+        "packages/patterns/src/dashboards/dashboard-grid.tsx",
+        "packages/patterns/src/dashboards/date-period-selector.tsx",
+        "packages/patterns/src/dashboards/metric-card.tsx",
+        "packages/patterns/src/dashboards/stat-card.tsx"
+      ],
+      "skills": [
+        "studio-dashboard",
+        "studio-components"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "showcase-routes-main-dashboard-crm",
+      "stack": "showcase",
+      "category": "dashboard",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/crm/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/crm/route.tsx",
+      "components": [
+        "apps/showcase/src/routes/(main)/dashboard/crm/-components/kpi-cards.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crm/-components/opportunities-section.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crm/-components/opportunities-table/columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crm/-components/opportunities-table/schema.ts",
+        "apps/showcase/src/routes/(main)/dashboard/crm/-components/pipeline-activity.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crm/-components/task-reminders.tsx"
+      ],
+      "patterns": [
+        "packages/patterns/src/dashboards/activity-feed.tsx",
+        "packages/patterns/src/dashboards/chart-container.tsx",
+        "packages/patterns/src/dashboards/dashboard-grid.tsx",
+        "packages/patterns/src/dashboards/date-period-selector.tsx",
+        "packages/patterns/src/dashboards/metric-card.tsx",
+        "packages/patterns/src/dashboards/stat-card.tsx",
+        "packages/patterns/src/structure/section.tsx"
+      ],
+      "skills": [
+        "studio-dashboard",
+        "studio-components"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "showcase-routes-main-dashboard-crypto",
+      "stack": "showcase",
+      "category": "dashboard",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/crypto/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/crypto/route.tsx",
+      "components": [
+        "apps/showcase/src/routes/(main)/dashboard/crypto/-components/account-activity.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crypto/-components/activity-columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crypto/-components/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/crypto/-components/exchange-allocation.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crypto/-components/exchange-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crypto/-components/monthly-pnl.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crypto/-components/portfolio-holdings.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/crypto/-components/price-chart.tsx"
+      ],
+      "patterns": [
+        "packages/patterns/src/dashboards/activity-feed.tsx",
+        "packages/patterns/src/dashboards/chart-container.tsx",
+        "packages/patterns/src/dashboards/dashboard-grid.tsx",
+        "packages/patterns/src/dashboards/date-period-selector.tsx",
+        "packages/patterns/src/dashboards/metric-card.tsx",
+        "packages/patterns/src/dashboards/stat-card.tsx"
+      ],
+      "skills": [
+        "studio-dashboard",
+        "studio-components"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "showcase-routes-main-dashboard-customers",
+      "stack": "showcase",
+      "category": "crud-resource",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/customers/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/customers/route.tsx",
+      "components": [
+        "apps/showcase/src/routes/(main)/dashboard/customers/-components/customer-form.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/customers/-components/customers-columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/customers/-components/customers-data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/customers/-components/customers-page.tsx"
+      ],
+      "patterns": [
+        "packages/patterns/src/communication/inline-alert.tsx",
+        "packages/patterns/src/communication/notification-center.tsx",
+        "packages/patterns/src/communication/toast.ts",
+        "packages/patterns/src/data/bulk-actions.tsx",
+        "packages/patterns/src/data/column-visibility.tsx",
+        "packages/patterns/src/data/data-export-action.tsx",
+        "packages/patterns/src/data/data-table.tsx",
+        "packages/patterns/src/data/filter-bar.tsx",
+        "packages/patterns/src/data/pagination.tsx",
+        "packages/patterns/src/data/search-input.tsx",
+        "packages/patterns/src/data/table-features.ts",
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx",
+        "packages/patterns/src/states/confirm-dialog.tsx"
+      ],
+      "skills": [
+        "studio-resource",
+        "studio-data-table",
+        "studio-forms"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "showcase-routes-main-dashboard-default",
+      "stack": "showcase",
+      "category": "dashboard",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/default/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/default/route.tsx",
+      "components": [
+        "apps/showcase/src/routes/(main)/dashboard/default/-components/metric-cards.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/default/-components/performance-overview.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/default/-components/recent-customers-table/columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/default/-components/recent-customers-table/schema.ts",
+        "apps/showcase/src/routes/(main)/dashboard/default/-components/recent-customers-table/table.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/default/-components/subscriber-overview.tsx"
+      ],
+      "patterns": [
+        "packages/patterns/src/dashboards/activity-feed.tsx",
+        "packages/patterns/src/dashboards/chart-container.tsx",
+        "packages/patterns/src/dashboards/dashboard-grid.tsx",
+        "packages/patterns/src/dashboards/date-period-selector.tsx",
+        "packages/patterns/src/dashboards/metric-card.tsx",
+        "packages/patterns/src/dashboards/stat-card.tsx"
+      ],
+      "skills": [
+        "studio-dashboard",
+        "studio-components"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "showcase-routes-main-dashboard-ecommerce",
+      "stack": "showcase",
+      "category": "dashboard",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/ecommerce/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/ecommerce/route.tsx",
+      "components": [
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/customer-reviews.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/inventory.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/kpi-strip.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/recent-orders-table/columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/recent-orders-table/formatters.ts",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/recent-orders-table/schema.ts",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/recent-orders.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/store-traffic.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/top-products.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/ecommerce/-components/traffic-sources.tsx"
+      ],
+      "patterns": [
+        "packages/patterns/src/dashboards/activity-feed.tsx",
+        "packages/patterns/src/dashboards/chart-container.tsx",
+        "packages/patterns/src/dashboards/dashboard-grid.tsx",
+        "packages/patterns/src/dashboards/date-period-selector.tsx",
+        "packages/patterns/src/dashboards/metric-card.tsx",
+        "packages/patterns/src/dashboards/stat-card.tsx"
+      ],
+      "skills": [
+        "studio-dashboard",
+        "studio-components"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "showcase-routes-main-dashboard-file-manager",
+      "stack": "showcase",
+      "category": "file-manager",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/file-manager/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/file-manager/route.tsx",
+      "components": [
+        "apps/showcase/src/routes/(main)/dashboard/file-manager/-components/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/file-manager/-components/file-actions.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/file-manager/-components/file-grid-view.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/file-manager/-components/file-list-view.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/file-manager/-components/file-manager-toolbar.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/file-manager/-components/folders-section.tsx"
       ],
       "patterns": [
         "packages/patterns/src/structure/section.tsx"
@@ -901,21 +1163,21 @@
       ]
     },
     {
-      "id": "next-main-dashboard-finance",
-      "stack": "next",
+      "id": "showcase-routes-main-dashboard-finance",
+      "stack": "showcase",
       "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/finance/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/finance/page.tsx",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/finance/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/finance/route.tsx",
       "components": [
-        "src/app/(main)/dashboard/finance/_components/balance-distribution-card.tsx",
-        "src/app/(main)/dashboard/finance/_components/finance-notification.tsx",
-        "src/app/(main)/dashboard/finance/_components/income-breakdown.tsx",
-        "src/app/(main)/dashboard/finance/_components/overview-kpis.tsx",
-        "src/app/(main)/dashboard/finance/_components/quick-actions.tsx",
-        "src/app/(main)/dashboard/finance/_components/transactions-overview-card.tsx",
-        "src/app/(main)/dashboard/finance/_components/upcoming-transactions.tsx",
-        "src/app/(main)/dashboard/finance/_components/wallet.tsx"
+        "apps/showcase/src/routes/(main)/dashboard/finance/-components/balance-distribution-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/finance/-components/finance-notification.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/finance/-components/income-breakdown.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/finance/-components/overview-kpis.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/finance/-components/quick-actions.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/finance/-components/transactions-overview-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/finance/-components/upcoming-transactions.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/finance/-components/wallet.tsx"
       ],
       "patterns": [
         "packages/patterns/src/dashboards/activity-feed.tsx",
@@ -934,14 +1196,37 @@
       ]
     },
     {
-      "id": "next-main-dashboard-gallery",
-      "stack": "next",
-      "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/gallery/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/gallery/page.tsx",
+      "id": "showcase-routes-main-dashboard-gallery",
+      "stack": "showcase",
+      "category": "gallery",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/gallery/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/gallery/route.tsx",
       "components": [
-        "src/app/(main)/dashboard/gallery/_components/gallery.tsx"
+        "apps/showcase/src/routes/(main)/dashboard/gallery/-components/gallery.tsx"
+      ],
+      "patterns": [],
+      "skills": [
+        "studio-components",
+        "studio-accessibility"
+      ],
+      "registryItems": []
+    },
+    {
+      "id": "showcase-routes-main-dashboard-hr",
+      "stack": "showcase",
+      "category": "dashboard",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/hr/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/hr/route.tsx",
+      "components": [
+        "apps/showcase/src/routes/(main)/dashboard/hr/-components/attendance-overview.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/hr/-components/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/hr/-components/employee-tenure.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/hr/-components/gender-distribution.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/hr/-components/hiring-pipeline.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/hr/-components/kpi-cards.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/hr/-components/overtime-overview.tsx"
       ],
       "patterns": [
         "packages/patterns/src/dashboards/activity-feed.tsx",
@@ -960,19 +1245,16 @@
       ]
     },
     {
-      "id": "next-main-dashboard-hr",
-      "stack": "next",
+      "id": "showcase-routes-main-dashboard-infrastructure",
+      "stack": "showcase",
       "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/hr/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/hr/page.tsx",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/infrastructure/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/infrastructure/route.tsx",
       "components": [
-        "src/app/(main)/dashboard/hr/_components/attendance-overview.tsx",
-        "src/app/(main)/dashboard/hr/_components/employee-tenure.tsx",
-        "src/app/(main)/dashboard/hr/_components/gender-distribution.tsx",
-        "src/app/(main)/dashboard/hr/_components/hiring-pipeline.tsx",
-        "src/app/(main)/dashboard/hr/_components/kpi-cards.tsx",
-        "src/app/(main)/dashboard/hr/_components/overtime-overview.tsx"
+        "apps/showcase/src/routes/(main)/dashboard/infrastructure/-components/infrastructure-data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/infrastructure/-components/infrastructure-header.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/infrastructure/-components/project-environments.tsx"
       ],
       "patterns": [
         "packages/patterns/src/dashboards/activity-feed.tsx",
@@ -991,16 +1273,24 @@
       ]
     },
     {
-      "id": "next-main-dashboard-infrastructure",
-      "stack": "next",
+      "id": "showcase-routes-main-dashboard-invoice",
+      "stack": "showcase",
       "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/infrastructure/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/infrastructure/page.tsx",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/invoice/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/invoice/route.tsx",
       "components": [
-        "src/app/(main)/dashboard/infrastructure/_components/infrastructure-data.ts",
-        "src/app/(main)/dashboard/infrastructure/_components/infrastructure-header.tsx",
-        "src/app/(main)/dashboard/infrastructure/_components/project-environments.tsx"
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/client-selector.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/invoice-adjustments.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/invoice-details.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/invoice-form.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/invoice-items.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/invoice-paper.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/invoice-preview.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/invoice.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/print-invoice.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/invoice/-components/use-visible-center-position.ts"
       ],
       "patterns": [
         "packages/patterns/src/dashboards/activity-feed.tsx",
@@ -1019,63 +1309,27 @@
       ]
     },
     {
-      "id": "next-main-dashboard-invoice",
-      "stack": "next",
-      "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/invoice/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/invoice/page.tsx",
-      "components": [
-        "src/app/(main)/dashboard/invoice/_components/client-selector.tsx",
-        "src/app/(main)/dashboard/invoice/_components/data.ts",
-        "src/app/(main)/dashboard/invoice/_components/invoice-adjustments.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice-details.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice-form.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice-items.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice-paper.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice-preview.tsx",
-        "src/app/(main)/dashboard/invoice/_components/invoice.tsx",
-        "src/app/(main)/dashboard/invoice/_components/print-invoice.tsx",
-        "src/app/(main)/dashboard/invoice/_components/use-visible-center-position.ts"
-      ],
-      "patterns": [
-        "packages/patterns/src/dashboards/activity-feed.tsx",
-        "packages/patterns/src/dashboards/chart-container.tsx",
-        "packages/patterns/src/dashboards/dashboard-grid.tsx",
-        "packages/patterns/src/dashboards/date-period-selector.tsx",
-        "packages/patterns/src/dashboards/metric-card.tsx",
-        "packages/patterns/src/dashboards/stat-card.tsx"
-      ],
-      "skills": [
-        "studio-dashboard",
-        "studio-components"
-      ],
-      "registryItems": [
-        "@studio/patterns"
-      ]
-    },
-    {
-      "id": "next-main-dashboard-kanban",
-      "stack": "next",
+      "id": "showcase-routes-main-dashboard-kanban",
+      "stack": "showcase",
       "category": "kanban",
-      "canonicalFile": "src/app/(main)/dashboard/kanban/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/kanban/page.tsx",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/kanban/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/kanban/route.tsx",
       "components": [
-        "src/app/(main)/dashboard/kanban/_components/data.ts",
-        "src/app/(main)/dashboard/kanban/_components/kanban-column.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban-list-dnd.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban-list.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban-table-columns.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban-table-dnd.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban-table.tsx",
-        "src/app/(main)/dashboard/kanban/_components/kanban.tsx",
-        "src/app/(main)/dashboard/kanban/_components/sortable-task-card.tsx",
-        "src/app/(main)/dashboard/kanban/_components/task-card.tsx",
-        "src/app/(main)/dashboard/kanban/_components/task-priority.ts",
-        "src/app/(main)/dashboard/kanban/_components/task-status.ts",
-        "src/app/(main)/dashboard/kanban/_components/types.ts",
-        "src/app/(main)/dashboard/kanban/_components/utils.ts"
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/kanban-column.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/kanban-list-dnd.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/kanban-list.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/kanban-table-columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/kanban-table-dnd.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/kanban-table.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/kanban.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/sortable-task-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/task-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/task-priority.ts",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/task-status.ts",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/types.ts",
+        "apps/showcase/src/routes/(main)/dashboard/kanban/-components/utils.ts"
       ],
       "patterns": [],
       "skills": [
@@ -1085,18 +1339,18 @@
       "registryItems": []
     },
     {
-      "id": "next-main-dashboard-legacy-analytics-v1",
-      "stack": "next",
+      "id": "showcase-routes-main-dashboard-logistics",
+      "stack": "showcase",
       "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/(legacy)/analytics-v1/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/(legacy)/analytics-v1/page.tsx",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/logistics/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/logistics/route.tsx",
       "components": [
-        "src/app/(main)/dashboard/(legacy)/analytics-v1/_components/analytics-actions-manager-queue.tsx",
-        "src/app/(main)/dashboard/(legacy)/analytics-v1/_components/analytics-actions-risk-ledger.tsx",
-        "src/app/(main)/dashboard/(legacy)/analytics-v1/_components/analytics-drivers-coverage-triage.tsx",
-        "src/app/(main)/dashboard/(legacy)/analytics-v1/_components/analytics-drivers-forecast-target.tsx",
-        "src/app/(main)/dashboard/(legacy)/analytics-v1/_components/analytics-overview.tsx"
+        "apps/showcase/src/routes/(main)/dashboard/logistics/-components/logistics.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/logistics/-components/shipment-data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/logistics/-components/shipment-details.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/logistics/-components/shipment-list.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/logistics/-components/shipment-route-map.tsx"
       ],
       "patterns": [
         "packages/patterns/src/dashboards/activity-feed.tsx",
@@ -1115,138 +1369,12 @@
       ]
     },
     {
-      "id": "next-main-dashboard-legacy-crm-v1",
-      "stack": "next",
-      "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/(legacy)/crm-v1/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/(legacy)/crm-v1/page.tsx",
-      "components": [
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/crm.config.ts",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/insight-cards.tsx",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/operational-cards.tsx",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/overview-cards.tsx",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/recent-leads-table/columns.tsx",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/recent-leads-table/schema.ts",
-        "src/app/(main)/dashboard/(legacy)/crm-v1/_components/recent-leads-table/table.tsx"
-      ],
-      "patterns": [
-        "packages/patterns/src/dashboards/activity-feed.tsx",
-        "packages/patterns/src/dashboards/chart-container.tsx",
-        "packages/patterns/src/dashboards/dashboard-grid.tsx",
-        "packages/patterns/src/dashboards/date-period-selector.tsx",
-        "packages/patterns/src/dashboards/metric-card.tsx",
-        "packages/patterns/src/dashboards/stat-card.tsx"
-      ],
-      "skills": [
-        "studio-dashboard",
-        "studio-components"
-      ],
-      "registryItems": [
-        "@studio/patterns"
-      ]
-    },
-    {
-      "id": "next-main-dashboard-legacy-default-v1",
-      "stack": "next",
-      "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/(legacy)/default-v1/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/(legacy)/default-v1/page.tsx",
-      "components": [
-        "src/app/(main)/dashboard/(legacy)/default-v1/_components/chart-area-interactive.tsx",
-        "src/app/(main)/dashboard/(legacy)/default-v1/_components/proposal-sections-table/columns.tsx",
-        "src/app/(main)/dashboard/(legacy)/default-v1/_components/proposal-sections-table/schema.ts",
-        "src/app/(main)/dashboard/(legacy)/default-v1/_components/proposal-sections-table/table.tsx",
-        "src/app/(main)/dashboard/(legacy)/default-v1/_components/section-cards.tsx"
-      ],
-      "patterns": [
-        "packages/patterns/src/dashboards/activity-feed.tsx",
-        "packages/patterns/src/dashboards/chart-container.tsx",
-        "packages/patterns/src/dashboards/dashboard-grid.tsx",
-        "packages/patterns/src/dashboards/date-period-selector.tsx",
-        "packages/patterns/src/dashboards/metric-card.tsx",
-        "packages/patterns/src/dashboards/stat-card.tsx",
-        "packages/patterns/src/structure/section.tsx"
-      ],
-      "skills": [
-        "studio-dashboard",
-        "studio-components"
-      ],
-      "registryItems": [
-        "@studio/patterns"
-      ]
-    },
-    {
-      "id": "next-main-dashboard-legacy-finance-v1",
-      "stack": "next",
-      "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/(legacy)/finance-v1/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/(legacy)/finance-v1/page.tsx",
-      "components": [
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/card-overview.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/cash-flow-overview.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/income-reliability.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/kpis/monthly-cash-flow.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/kpis/net-worth.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/kpis/primary-account.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/kpis/savings-rate.tsx",
-        "src/app/(main)/dashboard/(legacy)/finance-v1/_components/spending-breakdown.tsx"
-      ],
-      "patterns": [
-        "packages/patterns/src/dashboards/activity-feed.tsx",
-        "packages/patterns/src/dashboards/chart-container.tsx",
-        "packages/patterns/src/dashboards/dashboard-grid.tsx",
-        "packages/patterns/src/dashboards/date-period-selector.tsx",
-        "packages/patterns/src/dashboards/metric-card.tsx",
-        "packages/patterns/src/dashboards/stat-card.tsx"
-      ],
-      "skills": [
-        "studio-dashboard",
-        "studio-components"
-      ],
-      "registryItems": [
-        "@studio/patterns"
-      ]
-    },
-    {
-      "id": "next-main-dashboard-logistics",
-      "stack": "next",
-      "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/logistics/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/logistics/page.tsx",
-      "components": [
-        "src/app/(main)/dashboard/logistics/_components/logistics.tsx",
-        "src/app/(main)/dashboard/logistics/_components/shipment-data.ts",
-        "src/app/(main)/dashboard/logistics/_components/shipment-details.tsx",
-        "src/app/(main)/dashboard/logistics/_components/shipment-list.tsx",
-        "src/app/(main)/dashboard/logistics/_components/shipment-route-map.tsx"
-      ],
-      "patterns": [
-        "packages/patterns/src/dashboards/activity-feed.tsx",
-        "packages/patterns/src/dashboards/chart-container.tsx",
-        "packages/patterns/src/dashboards/dashboard-grid.tsx",
-        "packages/patterns/src/dashboards/date-period-selector.tsx",
-        "packages/patterns/src/dashboards/metric-card.tsx",
-        "packages/patterns/src/dashboards/stat-card.tsx"
-      ],
-      "skills": [
-        "studio-dashboard",
-        "studio-components"
-      ],
-      "registryItems": [
-        "@studio/patterns"
-      ]
-    },
-    {
-      "id": "next-main-dashboard-mail",
-      "stack": "next",
+      "id": "showcase-routes-main-dashboard-mail",
+      "stack": "showcase",
       "category": "inbox",
-      "canonicalFile": "src/app/(main)/dashboard/mail/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/mail/page.tsx",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/mail/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/mail/route.tsx",
       "components": [],
       "patterns": [],
       "skills": [
@@ -1256,48 +1384,24 @@
       "registryItems": []
     },
     {
-      "id": "next-main-dashboard-not-found",
-      "stack": "next",
+      "id": "showcase-routes-main-dashboard-patient-monitoring",
+      "stack": "showcase",
       "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/[...not-found]/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/[...not-found]/page.tsx",
-      "components": [],
-      "patterns": [
-        "packages/patterns/src/dashboards/activity-feed.tsx",
-        "packages/patterns/src/dashboards/chart-container.tsx",
-        "packages/patterns/src/dashboards/dashboard-grid.tsx",
-        "packages/patterns/src/dashboards/date-period-selector.tsx",
-        "packages/patterns/src/dashboards/metric-card.tsx",
-        "packages/patterns/src/dashboards/stat-card.tsx"
-      ],
-      "skills": [
-        "studio-dashboard",
-        "studio-components"
-      ],
-      "registryItems": [
-        "@studio/patterns"
-      ]
-    },
-    {
-      "id": "next-main-dashboard-patient-monitoring",
-      "stack": "next",
-      "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/patient-monitoring/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/patient-monitoring/page.tsx",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/patient-monitoring/route.tsx",
       "components": [
-        "src/app/(main)/dashboard/patient-monitoring/_components/chart-grid.ts",
-        "src/app/(main)/dashboard/patient-monitoring/_components/data.ts",
-        "src/app/(main)/dashboard/patient-monitoring/_components/patient-card.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/patient-detail.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/patient-monitoring.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/patient-trends.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/realtime-utils.ts",
-        "src/app/(main)/dashboard/patient-monitoring/_components/use-patient-vital-series.ts",
-        "src/app/(main)/dashboard/patient-monitoring/_components/use-realtime-tick.ts",
-        "src/app/(main)/dashboard/patient-monitoring/_components/vital-waveform.tsx",
-        "src/app/(main)/dashboard/patient-monitoring/_components/waveform-data.ts"
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/chart-grid.ts",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/patient-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/patient-detail.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/patient-monitoring.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/patient-trends.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/realtime-utils.ts",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/use-patient-vital-series.ts",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/use-realtime-tick.ts",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/vital-waveform.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/patient-monitoring/-components/waveform-data.ts"
       ],
       "patterns": [
         "packages/patterns/src/dashboards/activity-feed.tsx",
@@ -1316,22 +1420,22 @@
       ]
     },
     {
-      "id": "next-main-dashboard-productivity",
-      "stack": "next",
+      "id": "showcase-routes-main-dashboard-productivity",
+      "stack": "showcase",
       "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/productivity/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/productivity/page.tsx",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/productivity/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/productivity/route.tsx",
       "components": [
-        "src/app/(main)/dashboard/productivity/_components/calendar-panel.tsx",
-        "src/app/(main)/dashboard/productivity/_components/focus-card.tsx",
-        "src/app/(main)/dashboard/productivity/_components/projects-section.tsx",
-        "src/app/(main)/dashboard/productivity/_components/quick-actions.tsx",
-        "src/app/(main)/dashboard/productivity/_components/quote-card.tsx",
-        "src/app/(main)/dashboard/productivity/_components/recent-notes-card.tsx",
-        "src/app/(main)/dashboard/productivity/_components/summary-cards.tsx",
-        "src/app/(main)/dashboard/productivity/_components/tasks-section.tsx",
-        "src/app/(main)/dashboard/productivity/_components/weekly-summary-card.tsx"
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/calendar-panel.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/focus-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/projects-section.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/quick-actions.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/quote-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/recent-notes-card.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/summary-cards.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/tasks-section.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/productivity/-components/weekly-summary-card.tsx"
       ],
       "patterns": [
         "packages/patterns/src/dashboards/activity-feed.tsx",
@@ -1351,21 +1455,25 @@
       ]
     },
     {
-      "id": "next-main-dashboard-products",
-      "stack": "next",
+      "id": "showcase-routes-main-dashboard-products",
+      "stack": "showcase",
       "category": "crud-resource",
-      "canonicalFile": "src/app/(main)/dashboard/products/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/products/page.tsx",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/products/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/products/route.tsx",
       "components": [
-        "src/app/(main)/dashboard/products/_components/add-product-drawer.tsx",
-        "src/app/(main)/dashboard/products/_components/product-form.tsx",
-        "src/app/(main)/dashboard/products/_components/product-images-field.tsx",
-        "src/app/(main)/dashboard/products/_components/products-columns.tsx",
-        "src/app/(main)/dashboard/products/_components/products-table.tsx",
-        "src/app/(main)/dashboard/products/_components/products.tsx"
+        "apps/showcase/src/routes/(main)/dashboard/products/-components/add-product-drawer.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/products/-components/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/products/-components/product-form.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/products/-components/product-images-field.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/products/-components/products-columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/products/-components/products-table.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/products/-components/products.tsx"
       ],
       "patterns": [
+        "packages/patterns/src/communication/inline-alert.tsx",
+        "packages/patterns/src/communication/notification-center.tsx",
+        "packages/patterns/src/communication/toast.ts",
         "packages/patterns/src/data/bulk-actions.tsx",
         "packages/patterns/src/data/column-visibility.tsx",
         "packages/patterns/src/data/data-export-action.tsx",
@@ -1373,7 +1481,16 @@
         "packages/patterns/src/data/filter-bar.tsx",
         "packages/patterns/src/data/pagination.tsx",
         "packages/patterns/src/data/search-input.tsx",
-        "packages/patterns/src/data/table-features.ts"
+        "packages/patterns/src/data/table-features.ts",
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx",
+        "packages/patterns/src/states/confirm-dialog.tsx"
       ],
       "skills": [
         "studio-resource",
@@ -1385,21 +1502,21 @@
       ]
     },
     {
-      "id": "next-main-dashboard-profile",
-      "stack": "next",
+      "id": "showcase-routes-main-dashboard-profile",
+      "stack": "showcase",
       "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/profile/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/profile/page.tsx",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/profile/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/profile/route.tsx",
       "components": [
-        "src/app/(main)/dashboard/profile/_components/profile-data.ts",
-        "src/app/(main)/dashboard/profile/_components/profile-documents.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-employment-details.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-header.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-overview.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-personal-details.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-status-sidebar.tsx",
-        "src/app/(main)/dashboard/profile/_components/profile-time-off-details.tsx"
+        "apps/showcase/src/routes/(main)/dashboard/profile/-components/profile-data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/profile/-components/profile-documents.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/profile/-components/profile-employment-details.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/profile/-components/profile-header.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/profile/-components/profile-overview.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/profile/-components/profile-personal-details.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/profile/-components/profile-status-sidebar.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/profile/-components/profile-time-off-details.tsx"
       ],
       "patterns": [
         "packages/patterns/src/dashboards/activity-feed.tsx",
@@ -1418,19 +1535,22 @@
       ]
     },
     {
-      "id": "next-main-dashboard-roles",
-      "stack": "next",
+      "id": "showcase-routes-main-dashboard-roles",
+      "stack": "showcase",
       "category": "crud-resource",
-      "canonicalFile": "src/app/(main)/dashboard/roles/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/roles/page.tsx",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/roles/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/roles/route.tsx",
       "components": [
-        "src/app/(main)/dashboard/roles/_components/roles-table/columns.tsx",
-        "src/app/(main)/dashboard/roles/_components/roles-table/data.ts",
-        "src/app/(main)/dashboard/roles/_components/roles-table/table.tsx",
-        "src/app/(main)/dashboard/roles/_components/roles.tsx"
+        "apps/showcase/src/routes/(main)/dashboard/roles/-components/roles-table/columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/roles/-components/roles-table/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/roles/-components/roles-table/table.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/roles/-components/roles.tsx"
       ],
       "patterns": [
+        "packages/patterns/src/communication/inline-alert.tsx",
+        "packages/patterns/src/communication/notification-center.tsx",
+        "packages/patterns/src/communication/toast.ts",
         "packages/patterns/src/data/bulk-actions.tsx",
         "packages/patterns/src/data/column-visibility.tsx",
         "packages/patterns/src/data/data-export-action.tsx",
@@ -1438,7 +1558,16 @@
         "packages/patterns/src/data/filter-bar.tsx",
         "packages/patterns/src/data/pagination.tsx",
         "packages/patterns/src/data/search-input.tsx",
-        "packages/patterns/src/data/table-features.ts"
+        "packages/patterns/src/data/table-features.ts",
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx",
+        "packages/patterns/src/states/confirm-dialog.tsx"
       ],
       "skills": [
         "studio-resource",
@@ -1450,21 +1579,24 @@
       ]
     },
     {
-      "id": "next-main-dashboard-tasks",
-      "stack": "next",
+      "id": "showcase-routes-main-dashboard-tasks",
+      "stack": "showcase",
       "category": "crud-resource",
-      "canonicalFile": "src/app/(main)/dashboard/tasks/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/tasks/page.tsx",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/tasks/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/tasks/route.tsx",
       "components": [
-        "src/app/(main)/dashboard/tasks/_components/columns.tsx",
-        "src/app/(main)/dashboard/tasks/_components/data.ts",
-        "src/app/(main)/dashboard/tasks/_components/task-priority-filter.tsx",
-        "src/app/(main)/dashboard/tasks/_components/task-status-filter.tsx",
-        "src/app/(main)/dashboard/tasks/_components/tasks-toolbar.tsx",
-        "src/app/(main)/dashboard/tasks/_components/tasks.tsx"
+        "apps/showcase/src/routes/(main)/dashboard/tasks/-components/columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/tasks/-components/data.ts",
+        "apps/showcase/src/routes/(main)/dashboard/tasks/-components/task-priority-filter.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/tasks/-components/task-status-filter.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/tasks/-components/tasks-toolbar.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/tasks/-components/tasks.tsx"
       ],
       "patterns": [
+        "packages/patterns/src/communication/inline-alert.tsx",
+        "packages/patterns/src/communication/notification-center.tsx",
+        "packages/patterns/src/communication/toast.ts",
         "packages/patterns/src/data/bulk-actions.tsx",
         "packages/patterns/src/data/column-visibility.tsx",
         "packages/patterns/src/data/data-export-action.tsx",
@@ -1472,7 +1604,16 @@
         "packages/patterns/src/data/filter-bar.tsx",
         "packages/patterns/src/data/pagination.tsx",
         "packages/patterns/src/data/search-input.tsx",
-        "packages/patterns/src/data/table-features.ts"
+        "packages/patterns/src/data/table-features.ts",
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx",
+        "packages/patterns/src/states/confirm-dialog.tsx"
       ],
       "skills": [
         "studio-resource",
@@ -1484,33 +1625,40 @@
       ]
     },
     {
-      "id": "next-main-dashboard-theme-studio",
-      "stack": "next",
+      "id": "showcase-routes-main-dashboard-theme-studio",
+      "stack": "showcase",
       "category": "theme",
-      "canonicalFile": "src/app/(main)/dashboard/theme-studio/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/theme-studio/page.tsx",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/theme-studio/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/theme-studio/route.tsx",
       "components": [],
-      "patterns": [],
+      "patterns": [
+        "packages/patterns/src/states/empty-state.tsx",
+        "packages/patterns/src/structure/responsive-navigation.tsx"
+      ],
       "skills": [
         "studio-theme",
         "studio-design-system",
         "studio-accessibility"
       ],
-      "registryItems": []
+      "registryItems": [
+        "@studio/theme-studio",
+        "@studio/theme-engine",
+        "@studio/patterns"
+      ]
     },
     {
-      "id": "next-main-dashboard-users",
-      "stack": "next",
+      "id": "showcase-routes-main-dashboard-users",
+      "stack": "showcase",
       "category": "dashboard",
-      "canonicalFile": "src/app/(main)/dashboard/users/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/dashboard/users/page.tsx",
+      "canonicalFile": "apps/showcase/src/routes/(main)/dashboard/users/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/dashboard/users/route.tsx",
       "components": [
-        "src/app/(main)/dashboard/users/_components/data.tsx",
-        "src/app/(main)/dashboard/users/_components/users-columns.tsx",
-        "src/app/(main)/dashboard/users/_components/users-table.tsx",
-        "src/app/(main)/dashboard/users/_components/users.tsx"
+        "apps/showcase/src/routes/(main)/dashboard/users/-components/data.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/users/-components/users-columns.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/users/-components/users-table.tsx",
+        "apps/showcase/src/routes/(main)/dashboard/users/-components/users.tsx"
       ],
       "patterns": [
         "packages/patterns/src/dashboards/activity-feed.tsx",
@@ -1529,21 +1677,21 @@
       ]
     },
     {
-      "id": "next-main-mail",
-      "stack": "next",
+      "id": "showcase-routes-main-mail",
+      "stack": "showcase",
       "category": "inbox",
-      "canonicalFile": "src/app/(main)/mail/layout.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/mail/layout.tsx",
+      "canonicalFile": "apps/showcase/src/routes/(main)/mail/route.tsx",
+      "commit": "edc6fb0da28d98ae53c549cef56aa11a8e6643d7",
+      "url": "https://github.com/JhonMA82/studio-design-system/blob/edc6fb0da28d98ae53c549cef56aa11a8e6643d7/apps/showcase/src/routes/(main)/mail/route.tsx",
       "components": [
-        "src/app/(main)/mail/_components/data.tsx",
-        "src/app/(main)/mail/_components/mail-inbox.tsx",
-        "src/app/(main)/mail/_components/mail-layout-config.ts",
-        "src/app/(main)/mail/_components/mail-list.tsx",
-        "src/app/(main)/mail/_components/mail-sidebar.tsx",
-        "src/app/(main)/mail/_components/mail-view.tsx",
-        "src/app/(main)/mail/_components/mail.tsx",
-        "src/app/(main)/mail/_components/use-mail.ts"
+        "apps/showcase/src/routes/(main)/mail/-components/data.tsx",
+        "apps/showcase/src/routes/(main)/mail/-components/mail-inbox.tsx",
+        "apps/showcase/src/routes/(main)/mail/-components/mail-layout-config.ts",
+        "apps/showcase/src/routes/(main)/mail/-components/mail-list.tsx",
+        "apps/showcase/src/routes/(main)/mail/-components/mail-sidebar.tsx",
+        "apps/showcase/src/routes/(main)/mail/-components/mail-view.tsx",
+        "apps/showcase/src/routes/(main)/mail/-components/mail.tsx",
+        "apps/showcase/src/routes/(main)/mail/-components/use-mail.ts"
       ],
       "patterns": [],
       "skills": [
@@ -1553,58 +1701,257 @@
       "registryItems": []
     },
     {
-      "id": "next-main-mail",
-      "stack": "next",
-      "category": "inbox",
-      "canonicalFile": "src/app/(main)/mail/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/mail/page.tsx",
+      "id": "tanstack-external",
+      "stack": "tanstack",
+      "category": "landing",
+      "canonicalFile": "src/routes/(external)/index.tsx",
+      "commit": "47b7b4657b2c3a631858d43ce62bb86abd9d7316",
+      "url": "https://github.com/JhonMA82/studio-admin-tanstack/blob/47b7b4657b2c3a631858d43ce62bb86abd9d7316/src/routes/(external)/index.tsx",
+      "components": [],
+      "patterns": [],
+      "skills": [
+        "studio-layout",
+        "studio-components"
+      ],
+      "registryItems": []
+    },
+    {
+      "id": "tanstack-main-auth-v1-login",
+      "stack": "tanstack",
+      "category": "authentication",
+      "canonicalFile": "src/routes/(main)/auth/v1/login/route.tsx",
+      "commit": "47b7b4657b2c3a631858d43ce62bb86abd9d7316",
+      "url": "https://github.com/JhonMA82/studio-admin-tanstack/blob/47b7b4657b2c3a631858d43ce62bb86abd9d7316/src/routes/(main)/auth/v1/login/route.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx"
+      ],
+      "skills": [
+        "studio-framework",
+        "studio-forms",
+        "studio-accessibility"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "tanstack-main-auth-v1-register",
+      "stack": "tanstack",
+      "category": "authentication",
+      "canonicalFile": "src/routes/(main)/auth/v1/register/route.tsx",
+      "commit": "47b7b4657b2c3a631858d43ce62bb86abd9d7316",
+      "url": "https://github.com/JhonMA82/studio-admin-tanstack/blob/47b7b4657b2c3a631858d43ce62bb86abd9d7316/src/routes/(main)/auth/v1/register/route.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx"
+      ],
+      "skills": [
+        "studio-framework",
+        "studio-forms",
+        "studio-accessibility"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "tanstack-main-auth-v2-login",
+      "stack": "tanstack",
+      "category": "authentication",
+      "canonicalFile": "src/routes/(main)/auth/v2/login/route.tsx",
+      "commit": "47b7b4657b2c3a631858d43ce62bb86abd9d7316",
+      "url": "https://github.com/JhonMA82/studio-admin-tanstack/blob/47b7b4657b2c3a631858d43ce62bb86abd9d7316/src/routes/(main)/auth/v2/login/route.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx"
+      ],
+      "skills": [
+        "studio-framework",
+        "studio-forms",
+        "studio-accessibility"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "tanstack-main-auth-v2-register",
+      "stack": "tanstack",
+      "category": "authentication",
+      "canonicalFile": "src/routes/(main)/auth/v2/register/route.tsx",
+      "commit": "47b7b4657b2c3a631858d43ce62bb86abd9d7316",
+      "url": "https://github.com/JhonMA82/studio-admin-tanstack/blob/47b7b4657b2c3a631858d43ce62bb86abd9d7316/src/routes/(main)/auth/v2/register/route.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx"
+      ],
+      "skills": [
+        "studio-framework",
+        "studio-forms",
+        "studio-accessibility"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "tanstack-main-dashboard",
+      "stack": "tanstack",
+      "category": "dashboard",
+      "canonicalFile": "src/routes/(main)/dashboard/index.tsx",
+      "commit": "47b7b4657b2c3a631858d43ce62bb86abd9d7316",
+      "url": "https://github.com/JhonMA82/studio-admin-tanstack/blob/47b7b4657b2c3a631858d43ce62bb86abd9d7316/src/routes/(main)/dashboard/index.tsx",
       "components": [
-        "src/app/(main)/mail/_components/data.tsx",
-        "src/app/(main)/mail/_components/mail-inbox.tsx",
-        "src/app/(main)/mail/_components/mail-layout-config.ts",
-        "src/app/(main)/mail/_components/mail-list.tsx",
-        "src/app/(main)/mail/_components/mail-sidebar.tsx",
-        "src/app/(main)/mail/_components/mail-view.tsx",
-        "src/app/(main)/mail/_components/mail.tsx",
-        "src/app/(main)/mail/_components/use-mail.ts"
+        "src/routes/(main)/dashboard/-components/header/account-switcher.tsx",
+        "src/routes/(main)/dashboard/-components/header/github-repositories-menu.tsx",
+        "src/routes/(main)/dashboard/-components/header/layout-controls.tsx",
+        "src/routes/(main)/dashboard/-components/header/search-dialog.tsx",
+        "src/routes/(main)/dashboard/-components/header/theme-switcher.tsx",
+        "src/routes/(main)/dashboard/-components/header/top-nav.tsx",
+        "src/routes/(main)/dashboard/-components/sidebar/app-sidebar.tsx",
+        "src/routes/(main)/dashboard/-components/sidebar/nav-main.tsx",
+        "src/routes/(main)/dashboard/-components/sidebar/nav-user.tsx",
+        "src/routes/(main)/dashboard/-components/sidebar/support-card.tsx",
+        "src/routes/(main)/dashboard/customers/-components/customer-form.tsx",
+        "src/routes/(main)/dashboard/customers/-components/customers-columns.tsx",
+        "src/routes/(main)/dashboard/customers/-components/customers-data.ts",
+        "src/routes/(main)/dashboard/customers/-components/customers-page.tsx"
       ],
-      "patterns": [],
-      "skills": [
-        "studio-framework",
-        "studio-layout"
+      "patterns": [
+        "packages/patterns/src/dashboards/activity-feed.tsx",
+        "packages/patterns/src/dashboards/chart-container.tsx",
+        "packages/patterns/src/dashboards/dashboard-grid.tsx",
+        "packages/patterns/src/dashboards/date-period-selector.tsx",
+        "packages/patterns/src/dashboards/metric-card.tsx",
+        "packages/patterns/src/dashboards/stat-card.tsx"
       ],
-      "registryItems": []
-    },
-    {
-      "id": "next-main-unauthorized",
-      "stack": "next",
-      "category": "screen",
-      "canonicalFile": "src/app/(main)/unauthorized/page.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/(main)/unauthorized/page.tsx",
-      "components": [],
-      "patterns": [],
       "skills": [
-        "studio-framework",
+        "studio-dashboard",
         "studio-components"
       ],
-      "registryItems": []
+      "registryItems": [
+        "@studio/patterns"
+      ]
     },
     {
-      "id": "next-not-foundtsx",
-      "stack": "next",
-      "category": "screen",
-      "canonicalFile": "src/app/not-found.tsx",
-      "commit": "934f7cea6e870a190e82dedcfd684095d3e01efa",
-      "url": "https://github.com/JhonMA82/studio-admin-next/blob/934f7cea6e870a190e82dedcfd684095d3e01efa/src/app/not-found.tsx",
-      "components": [],
-      "patterns": [],
+      "id": "tanstack-main-dashboard-customers",
+      "stack": "tanstack",
+      "category": "crud-resource",
+      "canonicalFile": "src/routes/(main)/dashboard/customers/route.tsx",
+      "commit": "47b7b4657b2c3a631858d43ce62bb86abd9d7316",
+      "url": "https://github.com/JhonMA82/studio-admin-tanstack/blob/47b7b4657b2c3a631858d43ce62bb86abd9d7316/src/routes/(main)/dashboard/customers/route.tsx",
+      "components": [
+        "src/routes/(main)/dashboard/customers/-components/customer-form.tsx",
+        "src/routes/(main)/dashboard/customers/-components/customers-columns.tsx",
+        "src/routes/(main)/dashboard/customers/-components/customers-data.ts",
+        "src/routes/(main)/dashboard/customers/-components/customers-page.tsx"
+      ],
+      "patterns": [
+        "packages/patterns/src/communication/inline-alert.tsx",
+        "packages/patterns/src/communication/notification-center.tsx",
+        "packages/patterns/src/communication/toast.ts",
+        "packages/patterns/src/data/bulk-actions.tsx",
+        "packages/patterns/src/data/column-visibility.tsx",
+        "packages/patterns/src/data/data-export-action.tsx",
+        "packages/patterns/src/data/data-table.tsx",
+        "packages/patterns/src/data/filter-bar.tsx",
+        "packages/patterns/src/data/pagination.tsx",
+        "packages/patterns/src/data/search-input.tsx",
+        "packages/patterns/src/data/table-features.ts",
+        "packages/patterns/src/forms/date-picker.tsx",
+        "packages/patterns/src/forms/date-range-picker.tsx",
+        "packages/patterns/src/forms/file-uploader.tsx",
+        "packages/patterns/src/forms/form-field.tsx",
+        "packages/patterns/src/forms/form-section.tsx",
+        "packages/patterns/src/forms/multi-select.tsx",
+        "packages/patterns/src/forms/resource-form.tsx",
+        "packages/patterns/src/forms/searchable-select.tsx",
+        "packages/patterns/src/states/confirm-dialog.tsx"
+      ],
       "skills": [
-        "studio-framework",
+        "studio-resource",
+        "studio-data-table",
+        "studio-forms"
+      ],
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "tanstack-main-dashboard-default",
+      "stack": "tanstack",
+      "category": "dashboard",
+      "canonicalFile": "src/routes/(main)/dashboard/default/route.tsx",
+      "commit": "47b7b4657b2c3a631858d43ce62bb86abd9d7316",
+      "url": "https://github.com/JhonMA82/studio-admin-tanstack/blob/47b7b4657b2c3a631858d43ce62bb86abd9d7316/src/routes/(main)/dashboard/default/route.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/dashboards/activity-feed.tsx",
+        "packages/patterns/src/dashboards/chart-container.tsx",
+        "packages/patterns/src/dashboards/dashboard-grid.tsx",
+        "packages/patterns/src/dashboards/date-period-selector.tsx",
+        "packages/patterns/src/dashboards/metric-card.tsx",
+        "packages/patterns/src/dashboards/stat-card.tsx"
+      ],
+      "skills": [
+        "studio-dashboard",
         "studio-components"
       ],
-      "registryItems": []
+      "registryItems": [
+        "@studio/patterns"
+      ]
+    },
+    {
+      "id": "tanstack-main-dashboard-theme-studio",
+      "stack": "tanstack",
+      "category": "theme",
+      "canonicalFile": "src/routes/(main)/dashboard/theme-studio/route.tsx",
+      "commit": "47b7b4657b2c3a631858d43ce62bb86abd9d7316",
+      "url": "https://github.com/JhonMA82/studio-admin-tanstack/blob/47b7b4657b2c3a631858d43ce62bb86abd9d7316/src/routes/(main)/dashboard/theme-studio/route.tsx",
+      "components": [],
+      "patterns": [
+        "packages/patterns/src/states/empty-state.tsx",
+        "packages/patterns/src/structure/responsive-navigation.tsx"
+      ],
+      "skills": [
+        "studio-theme",
+        "studio-design-system",
+        "studio-accessibility"
+      ],
+      "registryItems": [
+        "@studio/theme-studio",
+        "@studio/theme-engine",
+        "@studio/patterns"
+      ]
     }
   ]
 }

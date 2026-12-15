@@ -6,7 +6,7 @@ Studio Design System releases use Semantic Versioning 2.0.0 per artifact. The de
 
 | Artifact | Version source | Current | Compatibility promise |
 |---|---|---|---|
-| Design token contract | THEME_TOKEN_NAMES + DEFAULT_TOKENS in packages/theme-engine/src/contracts/themes.ts | 1.2.0 | Token names are stable within a major. Removing/renaming a token is a breaking change. |
+| Design token contract | THEME_TOKEN_NAMES + DEFAULT_TOKENS in packages/theme-engine/src/contracts/tokens.ts (re-exported by themes.ts) | 1.2.0 | Token names are stable within a major. Removing/renaming a token is a breaking change. |
 | Theme format (JSON/CSS exchange) | ThemeDefinition.schemaVersion + validateThemeDefinition | schemaVersion 1 | Readers accept v1; writers emit v1. A new schemaVersion requires a migration in resolver/migrateStoredPreferences. |
 | Theme Engine | packages/theme-engine/package.json + STUDIO_THEME_ENGINE_VERSION | 1.2.0 | Preference keys/defaults/attributes are stable within a major. New keys with safe defaults are minor. |
 | Patterns | packages/patterns/package.json | 1.2.0 | Component props are stable within a major; DataTable server/client prop contract is part of it. |

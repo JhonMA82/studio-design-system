@@ -43,6 +43,11 @@
           "type": "registry:file"
         },
         {
+          "path": "../packages/theme-engine/src/contracts/presets.ts",
+          "target": "src/studio-theme-engine/contracts/presets.ts",
+          "type": "registry:file"
+        },
+        {
           "path": "../packages/theme-engine/src/contracts/profiles.ts",
           "target": "src/studio-theme-engine/contracts/profiles.ts",
           "type": "registry:file"
@@ -135,7 +140,22 @@
       "title": "Studio Patterns",
       "description": "Composite patterns: AppShell, DataTable, forms, dashboards, states and communication components built on shadcn/ui primitives.",
       "dependencies": [
-        "@tanstack/react-table"
+        "@tanstack/react-table",
+        "lucide-react",
+        "cn"
+      ],
+      "registryDependencies": [
+        "alert",
+        "badge",
+        "button",
+        "card",
+        "command",
+        "dialog",
+        "input",
+        "label",
+        "native-select",
+        "skeleton",
+        "table"
       ],
       "files": [
         {
@@ -339,9 +359,24 @@
       "name": "theme-studio",
       "type": "registry:component",
       "title": "Theme Studio",
-      "description": "Visual theme editor with dynamic themes, density, layouts, branding and real preview gallery. Requires @studio/theme-engine.",
+      "description": "Visual theme editor with dynamic themes, density, layouts, branding and real preview gallery. Requires @studio/theme-engine, @studio/patterns and shadcn/ui primitives.",
+      "dependencies": [
+        "lucide-react",
+        "zustand"
+      ],
       "registryDependencies": [
-        "@studio/theme-engine"
+        "@studio/theme-engine",
+        "@studio/patterns",
+        "alert",
+        "badge",
+        "button",
+        "card",
+        "dialog",
+        "input",
+        "label",
+        "native-select",
+        "table",
+        "tooltip"
       ],
       "files": [
         {
@@ -527,6 +562,11 @@
           "type": "registry:file"
         },
         {
+          "path": "../packages/theme-engine/src/contracts/presets.ts",
+          "target": "resources/js/studio-theme-engine/contracts/presets.ts",
+          "type": "registry:file"
+        },
+        {
           "path": "../packages/theme-engine/src/contracts/profiles.ts",
           "target": "resources/js/studio-theme-engine/contracts/profiles.ts",
           "type": "registry:file"
@@ -619,201 +659,216 @@
       "title": "Studio Patterns (Laravel)",
       "description": "Composite patterns: AppShell, DataTable, forms, dashboards, states and communication components built on shadcn/ui primitives. Targets resources/js/ for Laravel Go/Rust ports.",
       "dependencies": [
-        "@tanstack/react-table"
+        "@tanstack/react-table",
+        "lucide-react",
+        "cn"
+      ],
+      "registryDependencies": [
+        "alert",
+        "badge",
+        "button",
+        "card",
+        "command",
+        "dialog",
+        "input",
+        "label",
+        "native-select",
+        "skeleton",
+        "table"
       ],
       "files": [
         {
-          "path": "../packages/patterns/src/communication/inline-alert.tsx",
+          "path": ".staging/patterns-laravel/communication/inline-alert.tsx",
           "target": "resources/js/studio-patterns/communication/inline-alert.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/communication/notification-center.tsx",
+          "path": ".staging/patterns-laravel/communication/notification-center.tsx",
           "target": "resources/js/studio-patterns/communication/notification-center.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/communication/toast.ts",
+          "path": ".staging/patterns-laravel/communication/toast.ts",
           "target": "resources/js/studio-patterns/communication/toast.ts",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/dashboards/activity-feed.tsx",
+          "path": ".staging/patterns-laravel/dashboards/activity-feed.tsx",
           "target": "resources/js/studio-patterns/dashboards/activity-feed.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/dashboards/chart-container.tsx",
+          "path": ".staging/patterns-laravel/dashboards/chart-container.tsx",
           "target": "resources/js/studio-patterns/dashboards/chart-container.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/dashboards/dashboard-grid.tsx",
+          "path": ".staging/patterns-laravel/dashboards/dashboard-grid.tsx",
           "target": "resources/js/studio-patterns/dashboards/dashboard-grid.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/dashboards/date-period-selector.tsx",
+          "path": ".staging/patterns-laravel/dashboards/date-period-selector.tsx",
           "target": "resources/js/studio-patterns/dashboards/date-period-selector.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/dashboards/metric-card.tsx",
+          "path": ".staging/patterns-laravel/dashboards/metric-card.tsx",
           "target": "resources/js/studio-patterns/dashboards/metric-card.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/dashboards/stat-card.tsx",
+          "path": ".staging/patterns-laravel/dashboards/stat-card.tsx",
           "target": "resources/js/studio-patterns/dashboards/stat-card.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/data/bulk-actions.tsx",
+          "path": ".staging/patterns-laravel/data/bulk-actions.tsx",
           "target": "resources/js/studio-patterns/data/bulk-actions.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/data/column-visibility.tsx",
+          "path": ".staging/patterns-laravel/data/column-visibility.tsx",
           "target": "resources/js/studio-patterns/data/column-visibility.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/data/data-export-action.tsx",
+          "path": ".staging/patterns-laravel/data/data-export-action.tsx",
           "target": "resources/js/studio-patterns/data/data-export-action.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/data/data-table.tsx",
+          "path": ".staging/patterns-laravel/data/data-table.tsx",
           "target": "resources/js/studio-patterns/data/data-table.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/data/filter-bar.tsx",
+          "path": ".staging/patterns-laravel/data/filter-bar.tsx",
           "target": "resources/js/studio-patterns/data/filter-bar.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/data/pagination.tsx",
+          "path": ".staging/patterns-laravel/data/pagination.tsx",
           "target": "resources/js/studio-patterns/data/pagination.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/data/search-input.tsx",
+          "path": ".staging/patterns-laravel/data/search-input.tsx",
           "target": "resources/js/studio-patterns/data/search-input.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/data/table-features.ts",
+          "path": ".staging/patterns-laravel/data/table-features.ts",
           "target": "resources/js/studio-patterns/data/table-features.ts",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/forms/date-picker.tsx",
+          "path": ".staging/patterns-laravel/forms/date-picker.tsx",
           "target": "resources/js/studio-patterns/forms/date-picker.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/forms/date-range-picker.tsx",
+          "path": ".staging/patterns-laravel/forms/date-range-picker.tsx",
           "target": "resources/js/studio-patterns/forms/date-range-picker.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/forms/file-uploader.tsx",
+          "path": ".staging/patterns-laravel/forms/file-uploader.tsx",
           "target": "resources/js/studio-patterns/forms/file-uploader.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/forms/form-field.tsx",
+          "path": ".staging/patterns-laravel/forms/form-field.tsx",
           "target": "resources/js/studio-patterns/forms/form-field.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/forms/form-section.tsx",
+          "path": ".staging/patterns-laravel/forms/form-section.tsx",
           "target": "resources/js/studio-patterns/forms/form-section.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/forms/multi-select.tsx",
+          "path": ".staging/patterns-laravel/forms/multi-select.tsx",
           "target": "resources/js/studio-patterns/forms/multi-select.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/forms/resource-form.tsx",
+          "path": ".staging/patterns-laravel/forms/resource-form.tsx",
           "target": "resources/js/studio-patterns/forms/resource-form.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/forms/searchable-select.tsx",
+          "path": ".staging/patterns-laravel/forms/searchable-select.tsx",
           "target": "resources/js/studio-patterns/forms/searchable-select.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/index.ts",
+          "path": ".staging/patterns-laravel/index.ts",
           "target": "resources/js/studio-patterns/index.ts",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/states/confirm-dialog.tsx",
+          "path": ".staging/patterns-laravel/states/confirm-dialog.tsx",
           "target": "resources/js/studio-patterns/states/confirm-dialog.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/states/empty-state.tsx",
+          "path": ".staging/patterns-laravel/states/empty-state.tsx",
           "target": "resources/js/studio-patterns/states/empty-state.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/states/error-state.tsx",
+          "path": ".staging/patterns-laravel/states/error-state.tsx",
           "target": "resources/js/studio-patterns/states/error-state.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/states/loading-state.tsx",
+          "path": ".staging/patterns-laravel/states/loading-state.tsx",
           "target": "resources/js/studio-patterns/states/loading-state.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/states/permission-gate.tsx",
+          "path": ".staging/patterns-laravel/states/permission-gate.tsx",
           "target": "resources/js/studio-patterns/states/permission-gate.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/states/skeleton.tsx",
+          "path": ".staging/patterns-laravel/states/skeleton.tsx",
           "target": "resources/js/studio-patterns/states/skeleton.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/structure/app-shell.tsx",
+          "path": ".staging/patterns-laravel/structure/app-shell.tsx",
           "target": "resources/js/studio-patterns/structure/app-shell.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/structure/breadcrumbs.tsx",
+          "path": ".staging/patterns-laravel/structure/breadcrumbs.tsx",
           "target": "resources/js/studio-patterns/structure/breadcrumbs.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/structure/command-palette.tsx",
+          "path": ".staging/patterns-laravel/structure/command-palette.tsx",
           "target": "resources/js/studio-patterns/structure/command-palette.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/structure/page-container.tsx",
+          "path": ".staging/patterns-laravel/structure/page-container.tsx",
           "target": "resources/js/studio-patterns/structure/page-container.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/structure/page-header.tsx",
+          "path": ".staging/patterns-laravel/structure/page-header.tsx",
           "target": "resources/js/studio-patterns/structure/page-header.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/structure/responsive-navigation.tsx",
+          "path": ".staging/patterns-laravel/structure/responsive-navigation.tsx",
           "target": "resources/js/studio-patterns/structure/responsive-navigation.tsx",
           "type": "registry:file"
         },
         {
-          "path": "../packages/patterns/src/structure/section.tsx",
+          "path": ".staging/patterns-laravel/structure/section.tsx",
           "target": "resources/js/studio-patterns/structure/section.tsx",
           "type": "registry:file"
         }
@@ -823,18 +878,33 @@
       "name": "theme-studio-laravel",
       "type": "registry:component",
       "title": "Theme Studio (Laravel)",
-      "description": "Visual theme editor with dynamic themes, density, layouts, branding and real preview gallery. Requires @studio/theme-engine. Targets resources/js/ for Laravel Go/Rust ports.",
+      "description": "Visual theme editor with dynamic themes, density, layouts, branding and real preview gallery. Requires @studio/theme-engine, @studio/patterns and shadcn/ui primitives. Targets resources/js/ for Laravel Go/Rust ports.",
+      "dependencies": [
+        "lucide-react",
+        "zustand"
+      ],
       "registryDependencies": [
-        "@studio/theme-engine-laravel"
+        "@studio/theme-engine-laravel",
+        "@studio/patterns-laravel",
+        "alert",
+        "badge",
+        "button",
+        "card",
+        "dialog",
+        "input",
+        "label",
+        "native-select",
+        "table",
+        "tooltip"
       ],
       "files": [
         {
-          "path": ".staging/theme-editor/ThemeStudio.tsx",
+          "path": ".staging/theme-editor-laravel/ThemeStudio.tsx",
           "target": "resources/js/studio-theme-editor/ThemeStudio.tsx",
           "type": "registry:file"
         },
         {
-          "path": ".staging/theme-editor/index.ts",
+          "path": ".staging/theme-editor-laravel/index.ts",
           "target": "resources/js/studio-theme-editor/index.ts",
           "type": "registry:file"
         }

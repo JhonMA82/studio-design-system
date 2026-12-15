@@ -21,8 +21,8 @@ Compose dashboards from StatCard/MetricCard/ChartContainer/DashboardGrid/Activit
 - Responsive: grids collapse (DashboardGrid), tables scroll horizontally inside cards (host table-container).
 
 ## Reference files
-- Upstream screens: dashboard/finance, dashboard/crm, dashboard/analytics, dashboard/default (and their _components). Never (legacy) routes for new work.
-- Gallery (dashboard/gallery) demonstrates each dashboard pattern standalone.
+- Demo screens live in Showcase: apps/showcase/src/routes/(main)/dashboard/{default,finance,crm,analytics,infrastructure} (and their -components). Clean starters keep /dashboard/default as the only dashboard example.
+- Gallery (apps/showcase/src/routes/(main)/dashboard/gallery/route.tsx) demonstrates each dashboard pattern standalone. Never use (legacy) routes for new work.
 
 ## Anti-patterns
 - Hardcoded hex chart colors, summary cards duplicating StatCard markup per screen, animations that cannot be disabled (respect prefers-reduced-motion in new code).

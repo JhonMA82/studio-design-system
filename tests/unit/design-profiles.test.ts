@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { validateDesignProfile, parseDesignProfileJson, serializeDesignProfile } from "../../packages/theme-engine/src/validation/profiles";
-import { resolveThemeDefinition } from "../../packages/theme-engine/src/resolver/resolve";
+import { fullyResolvedThemeDefinition, resolveThemeDefinition, resolveThemeWithBuiltins } from "../../packages/theme-engine/src/resolver/resolve";
 import type { ThemeDefinition } from "../../packages/theme-engine/src/contracts/themes";
 
 function readExample(name: string): unknown {
@@ -30,6 +30,28 @@ test("profile theme resolves standalone against its builtin parent definition", 
   assert.equal(resolved.tokens.light.primary, "#1e3a5f");
   assert.equal(resolved.tokens.light.background, "#ffffff");
   assert.equal(resolved.extends, undefined);
+});
+
+test("example profiles resolve against real builtin presets and export fully standalone", () => {
+  const playful = validateDesignProfile(readExample("playful-pop.json")).value!;
+  const resolved = resolveThemeWithBuiltins(playful.theme!);
+  assert.equal(resolved.extends, undefined);
+  assert.equal(resolved.tokens.light.primary, "#ff5d8f");
+  assert.equal(resolved.tokens.light.background, "oklch(0.9789 0.0082 121.6272)");
+  assert.equal(resolved.tokens.light.secondary, "oklch(0.7038 0.123 182.5025)");
+  assert.equal(resolved.tokens.dark.primary, "#ff8fab");
+  assert.equal(resolved.tokens.dark.background, "oklch(0 0 0)");
+  assert.equal(resolved.tokens.dark.secondary, "oklch(0.7845 0.1325 181.912)");
+  const standalone = fullyResolvedThemeDefinition(playful.theme!);
+  assert.equal(standalone.extends, undefined);
+  assert.deepEqual(standalone.tokens.shared, {});
+  assert.equal(standalone.tokens.light.background, "oklch(0.9789 0.0082 121.6272)");
+  assert.equal(standalone.tokens.light.success, "oklch(0.45 0.13 163.293)");
+  const consulting = validateDesignProfile(readExample("consulting-navy.json")).value!;
+  const consultingResolved = fullyResolvedThemeDefinition(consulting.theme!);
+  assert.equal(consultingResolved.tokens.light.background, "oklch(1 0 0)");
+  assert.equal(consultingResolved.tokens.light.primary, "#1e3a5f");
+  assert.equal(consultingResolved.tokens.light.tracking, "-0.01em");
 });
 
 test("invalid profiles are rejected with reasons", () => {

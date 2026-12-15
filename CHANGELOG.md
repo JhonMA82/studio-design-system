@@ -2,6 +2,20 @@
 
 All notable changes to Studio Design System are documented here. Versioning policy: docs/versioning.md.
 
+## [Unreleased]
+
+### Fixed
+- Theme inheritance (`extends`) now resolves builtin presets and custom parents in runtime, boot script, Theme Studio preview and export; exported themes/Design Profiles are standalone and fully resolved. Child shared tokens override inherited mode-specific values.
+- Theme validation rejects off-contract color references and cross-bucket circular references in persistence/import/bootstrap flows.
+- Branding apply/clear restores previous inline tokens, title and favicon; ServerTransport retry honours retryDelayMs; contrast parser handles comma alpha syntax.
+- Theme Studio: profile id length cap, CSS import id collisions with builtins, duplicate of inherited themes, reset/cancel state, profile import applies appearance.
+- Patterns: SearchableSelect/MultiSelect/ColumnVisibility/NotificationCenter close on Escape/outside click and restore focus; DataTable rows support keyboard activation and ignore interactive-child clicks; FormField wires aria-describedby/aria-invalid.
+
+### Changed
+- Registry declares npm and shadcn/ui registry dependencies and emits corrected Laravel variants (UI alias and Radix trigger syntax) for patterns and Theme Studio; `registry/README.md` documents them.
+- Reference Matrix regenerated across clean starters + Showcase (61 entries, all canonical files verified); skills updated to current starter/Showcase paths and verification flow; builtin preset overrides mirrored in `contracts/presets.ts` with CSS parity tests.
+- Engine manifest generator and reference matrix generator use relative/env-configured paths; G09 postcondition validates matrix canonical files/patterns/skills exist. Next starter ignores `.env`.
+
 ## [1.2.0] - 2026-12-11
 
 Consolidación G01-G11 del encargo maestro (quality gates secuenciales G01-G12 en scripts/verify/gates.mjs, evidencia automática en reports/gates/).

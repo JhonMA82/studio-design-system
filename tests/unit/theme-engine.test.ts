@@ -152,6 +152,18 @@ test("server transport adapter retries once then succeeds; load failure returns 
   assert.equal(calls, 2);
 });
 
+test("server transport adapter honours the configured retry delay", async function () {
+  let calls = 0;
+  const adapter = new ServerTransportAdapter({
+    load: async function () { return null; },
+    save: async function () { calls += 1; if (calls === 1) throw new Error("flaky"); },
+  }, { retries: 1, retryDelayMs: 35 });
+  const started = Date.now();
+  await adapter.save({ theme_mode: "dark" });
+  assert.equal(calls, 2);
+  assert.ok(Date.now() - started >= 30, "retry should wait for retryDelayMs");
+});
+
 function runBoot(options: { cookie: string; local: Record<string, string>; prefersDark: boolean }) {
   const attrs = new Map<string, string>();
   const classes = new Set<string>();

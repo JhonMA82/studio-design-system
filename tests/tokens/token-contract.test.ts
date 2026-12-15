@@ -52,6 +52,30 @@ test("future schemas and reserved builtin ids are rejected in the real theme flo
   assert.equal(assertNotBuiltinThemeId("my-brand"), true);
 });
 
+test("theme definitions drop off-contract color references and cross-bucket cycles", () => {
+  const dangling = validateThemeDefinition({
+    schemaVersion: 1, id: "dangling", name: "Dangling",
+    tokens: { light: { primary: "var(--radius)", background: "#ffffff" }, dark: {}, shared: {} },
+  });
+  assert.ok(dangling.value);
+  assert.equal(dangling.value.tokens.light.primary, undefined);
+  assert.equal(dangling.value.tokens.light.background, "#ffffff");
+  assert.ok(dangling.issues.some((i) => i.includes("invalid color reference")));
+  const cross = validateThemeDefinition({
+    schemaVersion: 1, id: "cross", name: "Cross",
+    tokens: {
+      light: { background: "#ffffff", secondary: "var(--primary)" },
+      dark: {},
+      shared: { primary: "var(--secondary)" },
+    },
+  });
+  assert.ok(cross.value);
+  assert.equal(cross.value.tokens.light.secondary, undefined);
+  assert.equal(cross.value.tokens.shared.primary, undefined);
+  assert.equal(cross.value.tokens.light.background, "#ffffff");
+  assert.ok(cross.issues.some((i) => i.includes("circular token reference")));
+});
+
 test("stored-data tampering is sanitized, circular references dropped with an issue", () => {
   const tampered = validateThemeDefinition({
     schemaVersion: 1, id: "tampered", name: "Tampered",

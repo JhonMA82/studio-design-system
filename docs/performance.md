@@ -1,5 +1,7 @@
 # Performance (measured 2026-12-10, release run)
 
+> Historical 1.1-era measurement: taken before the G10 clean-starter reduction removed demo routes from the starters (preserved in Showcase). Re-run `npm run verify:perf` after rebuilding to refresh the raw report and confirm current budgets.
+
 Measured locally on a 2-core / 3.7 GiB machine (headless Chromium, production builds, servers on localhost) by npm run verify:perf (scripts/verify/stage-05/checks.mjs perf mode; raw data in reports/stage-05/performance.json). Absolute numbers are machine-dependent; budgets are regression guards derived from these measurements.
 
 ## Bundle sizes (gzip, all static JS/CSS on disk)

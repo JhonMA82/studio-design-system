@@ -151,8 +151,32 @@ function postRegistryTargets() {
   return { id: "registry-alias-targets", status: laravelOk ? "PASSED" : "FAILED", reason: laravelOk ? "" : "all registry targets are src/-only; Laravel (resources/js) destinations missing" };
 }
 function postReferenceMatrix() {
-  const ok = existsSync(path.join(ROOT, "docs/reference-matrix.json"));
-  return { id: "reference-matrix", status: ok ? "PASSED" : "FAILED", reason: ok ? "" : "docs/reference-matrix.json missing" };
+  const file = path.join(ROOT, "docs/reference-matrix.json");
+  if (!existsSync(file)) return { id: "reference-matrix", status: "FAILED", reason: "docs/reference-matrix.json missing" };
+  let matrix;
+  try { matrix = JSON.parse(readFileSync(file, "utf8")); } catch { return { id: "reference-matrix", status: "FAILED", reason: "docs/reference-matrix.json is corrupt" }; }
+  const entries = Array.isArray(matrix.entries) ? matrix.entries : [];
+  const reasons = [];
+  if (!entries.length) reasons.push("reference matrix has no entries");
+  const roots = {
+    showcase: ROOT,
+    next: projects["studio-admin-next"],
+    tanstack: projects["studio-admin-tanstack"],
+    go: projects["studio-admin-go"],
+    rust: projects["studio-admin-rust"],
+  };
+  for (const entry of entries) {
+    const base = roots[entry.stack];
+    if (!base) { reasons.push("unknown stack " + entry.stack + " in " + entry.id); continue; }
+    if (!entry.canonicalFile || !existsSync(path.join(base, entry.canonicalFile))) reasons.push("missing canonical file " + entry.stack + "/" + entry.canonicalFile);
+    for (const pattern of entry.patterns || []) {
+      if (!existsSync(path.join(ROOT, pattern))) reasons.push("missing pattern " + pattern + " in " + entry.id);
+    }
+    for (const skill of entry.skills || []) {
+      if (!existsSync(path.join(ROOT, "skills", skill, "SKILL.md"))) reasons.push("missing skill " + skill + " in " + entry.id);
+    }
+  }
+  return { id: "reference-matrix", status: reasons.length ? "FAILED" : "PASSED", reason: reasons.slice(0, 5).join("; ") };
 }
 const DEMO_ROUTES = ["academy","analytics","calendar","chat","coming-soon","crm","crypto","ecommerce","file-manager","finance","gallery","hr","infrastructure","invoice","kanban","logistics","mail","patient-monitoring","productivity","products","profile","roles","tasks","users","(legacy)"];
 function postCleanStarters() {

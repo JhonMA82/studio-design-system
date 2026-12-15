@@ -22,7 +22,7 @@ Keep visual identity consistent: semantic tokens, presets, density, typography.
 - Fonts: semantic ids in packages/theme-engine/src/contracts/fonts.ts (19). Loading is adapter-specific: next/font (Next), stylesheet links (TanStack), @fontsource variables (Laravel). Font registry in each app must satisfy Record of FontId.
 
 ## Reference files
-- Engine tokens: packages/theme-engine/src/contracts/themes.ts (DEFAULT_TOKENS_LIGHT/DARK).
+- Engine tokens: packages/theme-engine/src/contracts/tokens.ts (DEFAULT_TOKENS_LIGHT/DARK, re-exported by themes.ts); builtin preset overrides in contracts/presets.ts.
 - App styles: Next src/app/globals.css; TanStack src/styles/styles.css; Laravel resources/js/studio/styles/studio.css (+ presets in styles/presets).
 
 ## Anti-patterns

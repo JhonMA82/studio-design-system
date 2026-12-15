@@ -22,8 +22,8 @@ Build forms with ResourceForm/FormField that validate and report errors clearly.
 - File uploads (FileUploader pattern): client-side list only in demos; real uploads need a backend endpoint with type/size validation (Stage 6 assets). Signalling "uploaded" without a request is prohibited.
 
 ## Reference files
-- Login forms: auth/_components/login-form.tsx per app (host patterns).
-- Customers form: <module>/_components/customer-form.tsx using ResourceForm.
+- Login forms: src/app/(main)/auth/_components/login-form.tsx (Next) or src/routes/(main)/auth/-components/login-form.tsx (TanStack/showcase).
+- Customers form: dashboard/customers/_components/customer-form.tsx (Next) or dashboard/customers/-components/customer-form.tsx (TanStack/showcase), using ResourceForm + FormField (aria-describedby/aria-invalid wired automatically).
 
 ## Anti-patterns
 - Placeholder-only labels, errors only in red text without words, submit buttons that close without saving, any-typed form values.

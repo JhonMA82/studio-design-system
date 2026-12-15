@@ -15,7 +15,8 @@ Theme Engine preferences, dynamic themes, Theme Studio, import/export.
 - Structural layout changes (studio-layout) or branding storage backend (Stage 6).
 
 ## Mandatory rules
-- Engine source of truth: packages/theme-engine (copied verbatim into each app; verify with docs/stage-02-engine-manifest.json hashes). Never edit only one app copy.
+- Engine source of truth: packages/theme-engine (copied verbatim into each app plus Showcase; verify with docs/stage-02-engine-manifest.json hashes). Never edit only one app copy.
+- Builtin presets are immutable seeds defined as override maps in contracts/presets.ts (parity with app preset CSS tested). Theme inheritance (extends) resolves against builtin + custom parents in runtime, boot, Theme Studio preview and export; exported themes/profiles are fully resolved and standalone.
 - Preference keys (9): theme_mode, theme_preset, font, density, layout, content_layout, navbar_style, sidebar_variant, sidebar_collapsible. Defaults in contracts/preferences.ts.
 - Custom themes: localStorage key studio:themes, JSON schemaVersion 1, tokens validated against allowlist (validation/theme-definition.ts). Builtin ids cannot be registered as custom.
 - Theme Studio route: /dashboard/theme-studio in all stacks (packages/theme-editor copied to src/studio-theme-editor or resources/js/studio-theme-editor). Draft edits never persist until Save; Cancel reverts to snapshot.
@@ -23,7 +24,7 @@ Theme Engine preferences, dynamic themes, Theme Studio, import/export.
 - Import CSS only through parseThemeCssImport allowlist; never insert unsanitized CSS.
 
 ## Reference files
-- Theme files: packages/theme-engine/src/contracts/themes.ts, io/theme-io.ts, persistence/custom-themes.ts, accessibility/contrast.ts.
+- Theme files: packages/theme-engine/src/contracts/tokens.ts, contracts/presets.ts, resolver/resolve.ts, io/theme-io.ts, persistence/custom-themes.ts, accessibility/contrast.ts.
 - UI: packages/theme-editor/src/ThemeStudio.tsx.
 
 ## Anti-patterns

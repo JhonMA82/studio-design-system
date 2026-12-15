@@ -7,8 +7,9 @@ import { resolvePreferences } from "../../packages/theme-engine/src/resolver/res
 import { registerCustomThemeId } from "../../packages/theme-engine/src/contracts/themes";
 import { validateThemeDefinition } from "../../packages/theme-engine/src/validation/theme-definition";
 import { parseThemeCssImport, parseThemeJsonImport, exportThemeCss, serializeTheme } from "../../packages/theme-engine/src/io/theme-io";
-import { contrastRatio, checkContrast } from "../../packages/theme-engine/src/accessibility/contrast";
-import { validateBranding } from "../../packages/theme-engine/src/branding/branding";
+import { contrastRatio, checkContrast, parseColor } from "../../packages/theme-engine/src/accessibility/contrast";
+import { applyBranding, validateBranding } from "../../packages/theme-engine/src/branding/branding";
+import { applyActiveTheme } from "../../packages/theme-engine/src/runtime/apply";
 import { loadCustomThemesSync, upsertCustomTheme } from "../../packages/theme-engine/src/persistence/custom-themes";
 import { buildBootScriptCode } from "../../packages/theme-engine/src/bootstrap/boot-script";
 import { DEFAULT_TOKENS_LIGHT } from "../../packages/theme-engine/src/contracts/themes";
@@ -86,6 +87,42 @@ test("contrast known ratios", function () {
   const broken = checkContrast({ ...DEFAULT_TOKENS_LIGHT, foreground: DEFAULT_TOKENS_LIGHT.background });
   const brokenCheck = broken.find(function (c) { return c.pair === "foreground/background"; });
   assert.ok(brokenCheck && brokenCheck.passesAA === false);
+  const commaAlpha = parseColor("rgba(0, 0, 0, 0.5)");
+  assert.ok(commaAlpha && Math.abs(commaAlpha.alpha - 0.5) < 0.001);
+  const slashAlpha = parseColor("rgb(0 0 0 / 25%)");
+  assert.ok(slashAlpha && Math.abs(slashAlpha.alpha - 0.25) < 0.001);
+});
+
+test("branding apply/clear restores previous inline tokens, title and favicon", function () {
+  const styleProps = new Map<string, string>([
+    ["--primary", "oklch(0.205 0 0)"],
+    ["--primary-foreground", "oklch(0.985 0 0)"],
+  ]);
+  const style = {
+    getPropertyValue: function (name: string) { return styleProps.get(name) || ""; },
+    getPropertyPriority: function () { return ""; },
+    setProperty: function (name: string, value: string) { styleProps.set(name, value); },
+    removeProperty: function (name: string) { styleProps.delete(name); },
+  };
+  let linkRemoved = false;
+  const link = { rel: "icon", href: "/favicon.ico", remove: function () { linkRemoved = true; } };
+  const doc = {
+    title: "Original title",
+    documentElement: { style: style },
+    querySelector: function () { return link; },
+    createElement: function () { return { rel: "icon", href: "", remove: function () {} }; },
+    head: { appendChild: function () {} },
+  } as unknown as Document;
+  applyBranding({ name: "Acme", primaryColor: "#123456", usePrimaryColor: true, favicon: "data:image/png;base64,AAAA" }, doc);
+  assert.equal(styleProps.get("--primary"), "#123456");
+  assert.equal(doc.title, "Acme");
+  assert.equal(link.href, "data:image/png;base64,AAAA");
+  applyBranding({ name: "" }, doc);
+  assert.equal(styleProps.get("--primary"), "oklch(0.205 0 0)");
+  assert.equal(styleProps.get("--primary-foreground"), "oklch(0.985 0 0)");
+  assert.equal(doc.title, "Original title");
+  assert.equal(link.href, "/favicon.ico");
+  assert.equal(linkRemoved, false);
 });
 
 test("branding validation: logo data urls and primary color", function () {
@@ -163,6 +200,76 @@ test("boot applies custom theme tokens and accepts custom id, rejects hostile to
   assert.equal(h.styleProps.has("--primary"), false);
   assert.equal(h.styleProps.get("--background"), "#ffffff");
 });
+test("boot resolves extends chains against builtin presets and custom parents before hydration", function () {
+  const themes = JSON.stringify([
+    { schemaVersion: 1, id: "pop-child", name: "Pop Child", extends: "soft-pop", tokens: { light: { primary: "#ff5d8f" }, dark: { primary: "#ff8fab" }, shared: {} } },
+    { schemaVersion: 1, id: "grandchild", name: "Grandchild", extends: "pop-child", tokens: { light: { background: "#010203" }, dark: {}, shared: {} } },
+  ]);
+  const light = runBoot({ cookie: "theme_preset=grandchild; theme_mode=light", local: { "studio:themes": themes }, prefersDark: false });
+  assert.equal(light.styleProps.get("--background"), "#010203");
+  assert.equal(light.styleProps.get("--primary"), "#ff5d8f");
+  assert.equal(light.styleProps.get("--secondary"), "oklch(0.7038 0.123 182.5025)");
+  const dark = runBoot({ cookie: "theme_preset=grandchild; theme_mode=dark", local: { "studio:themes": themes }, prefersDark: false });
+  assert.equal(dark.styleProps.get("--background"), "oklch(0 0 0)");
+  assert.equal(dark.styleProps.get("--primary"), "#ff8fab");
+  assert.equal(dark.styleProps.get("--secondary"), "oklch(0.7845 0.1325 181.912)");
+});
+
+test("runtime applies builtin preset inheritance and custom parent chains", function () {
+  const storage = new FakeStorage();
+  storage.setItem("studio:themes", JSON.stringify([
+    { schemaVersion: 1, id: "pop-child", name: "Pop Child", extends: "soft-pop", tokens: { light: { primary: "#ff5d8f" }, dark: { primary: "#ff8fab" }, shared: {} } },
+    { schemaVersion: 1, id: "grandchild", name: "Grandchild", extends: "pop-child", tokens: { light: { background: "#010203" }, dark: {}, shared: {} } },
+  ]));
+  loadCustomThemesSync(storage);
+  const css = new Map<string, string>();
+  const attrs = new Map<string, string>();
+  const style = {
+    setProperty: function (name: string, value: string) { css.set(name, value); },
+    removeProperty: function (name: string) { css.delete(name); },
+    getPropertyValue: function (name: string) { return css.get(name) || ""; },
+    getPropertyPriority: function () { return ""; },
+  };
+  const doc = {
+    title: "",
+    documentElement: {
+      style: style,
+      getAttribute: function (name: string) { return attrs.get(name) ?? null; },
+      setAttribute: function (name: string, value: string) { attrs.set(name, value); },
+      removeAttribute: function (name: string) { attrs.delete(name); },
+    },
+    querySelector: function () { return null; },
+    createElement: function () { return {}; },
+    head: { appendChild: function () {} },
+  };
+  const g = globalThis as Record<string, unknown>;
+  const previousWindow = g.window;
+  const previousDocument = g.document;
+  g.window = { localStorage: storage, matchMedia: function () { return { matches: false }; } };
+  g.document = doc;
+  try {
+    const lightPrefs = resolvePreferences([{ theme_preset: "grandchild", theme_mode: "light" }]);
+    applyActiveTheme(lightPrefs, "light");
+    assert.equal(css.get("--background"), "#010203");
+    assert.equal(css.get("--primary"), "#ff5d8f");
+    assert.equal(css.get("--secondary"), "oklch(0.7038 0.123 182.5025)");
+    const darkPrefs = resolvePreferences([{ theme_preset: "grandchild", theme_mode: "dark" }]);
+    applyActiveTheme(darkPrefs, "dark");
+    assert.equal(css.get("--background"), "oklch(0 0 0)");
+    assert.equal(css.get("--primary"), "#ff8fab");
+    assert.equal(css.get("--secondary"), "oklch(0.7845 0.1325 181.912)");
+    storage.setItem("studio:branding", JSON.stringify({ name: "Acme", primaryColor: "#123456", usePrimaryColor: true }));
+    applyActiveTheme(darkPrefs, "dark");
+    assert.equal(css.get("--primary"), "#123456");
+    storage.removeItem("studio:branding");
+    applyActiveTheme(darkPrefs, "dark");
+    assert.equal(css.get("--primary"), "#ff8fab");
+  } finally {
+    if (previousWindow === undefined) delete g.window; else g.window = previousWindow;
+    if (previousDocument === undefined) delete g.document; else g.document = previousDocument;
+  }
+});
+
 test("stage 3.1 tokens: numeric validation, pending/chart defaults, motion preference migration", function () {
   const ok = validateThemeDefinition({ schemaVersion: 1, id: "numeric", name: "Numeric", tokens: { light: { "text-scale": "1.15", "motion-duration": "200ms", "disabled-opacity": "0.4", "font-weight-medium": "600", pending: "#123456" }, dark: {}, shared: {} } });
   assert.ok(ok.value);

@@ -23,11 +23,11 @@ Use or extend the universal DataTable pattern correctly (client vs server modes)
 ## Mandatory rules
 - Keep sorting/filter state in one place: either internal (client) or server props — never both.
 - Bulk/export honesty: export only rows the client legitimately has; for full-dataset export use a backend endpoint (DataExportAction only exports provided rows).
-- Row actions (view/edit/delete) are buttons inside cells with aria-labels including the record name; stopPropagation not needed when onRowClick is unused.
+- Row actions (view/edit/delete) are buttons inside cells with aria-labels including the record name; DataTable guards onRowClick against interactive children (buttons/inputs/links) and supports Enter/Space on clickable rows.
 - Headers with getCanSort render sort buttons with aria-sort on th.
 
 ## Reference files
-- Customers columns: dashboard/customers/_components/customers-columns.tsx (Next) as the canonical example.
+- Customers columns: Next dashboard/customers/_components/customers-columns.tsx; TanStack/Showcase dashboard/customers/-components/customers-columns.tsx as canonical examples.
 - Existing per-screen tables (users-table.tsx) remain valid references but new screens should use the pattern.
 
 ## Anti-patterns
