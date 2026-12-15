@@ -10,6 +10,25 @@ La idea es simple: **tú describes tu dominio** (productos, clientes, pedidos…
 
 ---
 
+## Capturas
+
+Capturas reales del template limpio (starter común; el sistema visual es idéntico en los cuatro stacks). El Showcase incluye además las demos completas de dashboards, tablas, formularios y autenticación.
+
+| Panel | Clientes |
+| --- | --- |
+| <img src="media/dashboard.png" alt="Panel limpio" width="100%" /> | <img src="media/customers.png" alt="Clientes" width="100%" /> |
+| **Theme Studio** | **Login** |
+| <img src="media/theme-studio.png" alt="Theme Studio" width="100%" /> | <img src="media/login.png" alt="Login" width="100%" /> |
+
+<details>
+<summary>Modo oscuro</summary>
+
+![Panel en modo oscuro](media/dashboard-dark.png)
+
+</details>
+
+---
+
 ## Características
 
 - **Cuatro stacks, una sola identidad visual.** El mismo tema se ve igual en Next.js, TanStack Start y Laravel (Go y Rust). Cada app funciona de forma autónoma: sin servicios centrales ni dependencias en tiempo de ejecución del repositorio central.
