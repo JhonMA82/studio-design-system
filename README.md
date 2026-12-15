@@ -215,6 +215,17 @@ studio-design-system/
 - [Plan maestro y estado](docs/implementation/master-plan.md) · [Criterios de aceptación](docs/implementation/acceptance-criteria.md)
 - [Procedencia y auditoría upstream](docs/audit/upstream-provenance.md) · [Licencias de terceros](docs/licenses.md)
 
+## Créditos
+
+Studio Design System se construye sobre **Studio Admin**, la familia de templates de **Mohammed Arham Khan** ([@arhamkhnz](https://github.com/arhamkhnz)), publicada bajo licencia MIT.
+
+- Plantilla original Next.js: [next-shadcn-admin-dashboard](https://github.com/arhamkhnz/next-shadcn-admin-dashboard)
+- Núcleo visual Base UI: [next-shadcn-admin-dashboard-baseui](https://github.com/arhamkhnz/next-shadcn-admin-dashboard-baseui)
+- Variante React Aria: [next-shadcn-admin-dashboard-aria](https://github.com/arhamkhnz/next-shadcn-admin-dashboard-aria)
+- Plantilla TanStack Start: [tanstack-shadcn-admin-dashboard](https://github.com/arhamkhnz/tanstack-shadcn-admin-dashboard)
+
+Copyright (c) Mohammed Arham Khan. Los commits y la atribución completa están fijados en [docs/audit/upstream-provenance.md](docs/audit/upstream-provenance.md); cada repositorio conserva su aviso de licencia MIT.
+
 ## Licencia y procedencia
 
 Studio Design System se distribuye bajo la licencia MIT incluida en [LICENSE](LICENSE). Las aplicaciones base derivan de la familia abierta Studio Admin (MIT), fijada por commit en [docs/audit/upstream.json](docs/audit/upstream.json) y acreditada en [docs/licenses.md](docs/licenses.md); cada repositorio conserva su aviso de licencia.
